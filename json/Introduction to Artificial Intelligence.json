@@ -1,0 +1,1207 @@
+{
+  "courseName": "Introduction to Artificial Intelligence",
+  "theme": "Intelligent Systems",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "An autonomous taxi is designed to drive safely and minimize fuel consumption. Which type of agent architecture is most appropriate if the taxi must maintain an internal history of the traffic conditions it passed 5 minutes ago?",
+      "options": {
+        "A": "Simple Reflex Agent",
+        "B": "Model-Based Reflex Agent",
+        "C": "Goal-Based Agent",
+        "D": "Passive Agent"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Model-based agents maintain an internal state (history) to handle partially observable environments, unlike Simple Reflex agents which only react to the current percept."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "In the context of the PEAS description for an 'Automated Medical Diagnosis System', which of the following represents the Environment?",
+      "options": {
+        "A": "Display screen, alerts",
+        "B": "Patient, Hospital staff, Database",
+        "C": "Keyboard entry of symptoms",
+        "D": "Maximizing healthy patients"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Environment is what the agent interacts with. In medical diagnosis, this includes the patient, staff, and medical records. A is Actuators, C is Sensors, D is Performance."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "A chess-playing AI operates in an environment that is:",
+      "options": {
+        "A": "Stochastic, Dynamic, Continuous",
+        "B": "Deterministic, Static, Discrete",
+        "C": "Partially Observable, Strategic, Sequential",
+        "D": "Dynamic, Single-agent, Episodic"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Chess is Deterministic (no randomness like dice), Static (board doesn't change while thinking), and Discrete (fixed number of moves). It is strategic, but the best fit description is B."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "According to the MoE curriculum, the 'Rational Agent' approach to AI focuses on:",
+      "options": {
+        "A": "Thinking exactly like a human brain",
+        "B": "Acting in a way that maximizes the expected performance measure",
+        "C": "Passing the Turing Test",
+        "D": "Simulating consciousness"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Rationality in AI is defined as acting to achieve the best outcome (maximizing performance) given the available information, distinct from merely mimicking human behavior."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Which agent type uses a 'utility function' to make decisions?",
+      "options": {
+        "A": "An agent that only knows the goal state",
+        "B": "An agent that compares different ways to reach the goal to find the best one",
+        "C": "An agent that reacts immediately to percepts",
+        "D": "An agent that uses condition-action rules"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Utility-based agents measure 'how happy' or efficient a state is, allowing them to choose the *best* way to reach a goal, not just *any* way."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "An environment where the next state is completely determined by the current state and the action executed by the agent is called:",
+      "options": {
+        "A": "Stochastic",
+        "B": "Deterministic",
+        "C": "Episodic",
+        "D": "Uncertain"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Deterministic means there is no randomness; if you do action X in state Y, the result is always Z. Stochastic implies randomness."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "In the Turing Test, a computer passes if:",
+      "options": {
+        "A": "It calculates math faster than a human",
+        "B": "It acts rationally in a maze",
+        "C": "An interrogator cannot distinguish it from a human based on text responses",
+        "D": "It can recognize images better than a human"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Turing Test measures the ability of a machine to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human through conversation."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Which component of a learning agent is responsible for making improvements?",
+      "options": {
+        "A": "The Critic",
+        "B": "The Performance Element",
+        "C": "The Learning Element",
+        "D": "The Actuator"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Learning Element uses feedback to make improvements. The Performance Element selects actions, and the Critic evaluates them."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "A 'Simple Reflex Agent' operates based on:",
+      "options": {
+        "A": "Current percepts only, ignoring history",
+        "B": "A complex plan of future actions",
+        "C": "A utility function",
+        "D": "Probability theory"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Simple Reflex Agents use Condition-Action rules (If Condition then Action) based solely on the current percept, without memory."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "In a Partially Observable environment:",
+      "options": {
+        "A": "The agent has access to the complete state of the world",
+        "B": "Sensors detect all relevant aspects of the environment",
+        "C": "The agent must maintain an internal state to track the world",
+        "D": "The environment never changes"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Because the sensors cannot see everything (Partial), the agent needs an internal model (memory) to keep track of what it saw previously to make decisions."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which of the following is NOT a property of a 'Task Environment'?",
+      "options": {
+        "A": "Observable",
+        "B": "Deterministic",
+        "C": "Programmable",
+        "D": "Episodic"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Task environments are characterized by Observable, Deterministic, Episodic, Static, Discrete, and Single-agent properties. 'Programmable' is not a classification of the environment itself."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "An agent that cleans a room (Vacuum World) essentially solves a problem using:",
+      "options": {
+        "A": "Natural Language Processing",
+        "B": "Sequence of actions (Search/Planning)",
+        "C": "Computer Vision",
+        "D": "Unsupervised Clustering"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The vacuum agent must determine a sequence of moves (Left, Right, Suck) to clean the room, which is a search/planning problem."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "If an agent's current action does not affect future decisions (like classifying an image), the environment is:",
+      "options": {
+        "A": "Sequential",
+        "B": "Episodic",
+        "C": "Dynamic",
+        "D": "Continuous"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In an Episodic environment, the agent's experience is divided into atomic episodes; the choice of action in each episode depends only on the episode itself."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Self-driving cars operate in which type of environment?",
+      "options": {
+        "A": "Discrete and Static",
+        "B": "Continuous and Dynamic",
+        "C": "Fully Observable and Deterministic",
+        "D": "Episodic and Known"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Driving involves continuous variables (speed, steering angle) and a dynamic environment (other cars move, lights change)."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "The 'Critic' in a Learning Agent:",
+      "options": {
+        "A": "Generates new problems",
+        "B": "Selects external actions",
+        "C": "Provides feedback on how the agent is doing against a standard",
+        "D": "Executes the physical movement"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Critic evaluates the agent's performance based on a fixed performance standard and sends feedback to the learning element."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "In a search tree, the set of all leaf nodes available for expansion is called:",
+      "options": {
+        "A": "The Root",
+        "B": "The Fringe (or Frontier)",
+        "C": "The Path",
+        "D": "The Solution"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Fringe (or Frontier/Open List) contains all nodes that have been generated but not yet expanded."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Which uninformed search algorithm uses a LIFO (Last In, First Out) data structure (Stack)?",
+      "options": {
+        "A": "Breadth-First Search (BFS)",
+        "B": "Depth-First Search (DFS)",
+        "C": "Uniform Cost Search",
+        "D": "Bidirectional Search"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "DFS explores the deepest node first, which requires a LIFO Stack. BFS uses a FIFO Queue."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "You have limited memory (RAM) available. Which search strategy is best?",
+      "options": {
+        "A": "BFS",
+        "B": "A*",
+        "C": "DFS",
+        "D": "Bidirectional Search"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "DFS has linear space complexity O(bm), whereas BFS has exponential space complexity O(b^d). DFS is much more memory efficient."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "BFS is guaranteed to be Optimal if:",
+      "options": {
+        "A": "The branching factor is infinite",
+        "B": "All step costs are equal (e.g., 1)",
+        "C": "The heuristic is admissible",
+        "D": "The graph has loops"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "BFS finds the shallowest goal. This is only optimal (lowest cost) if all steps have the same cost."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "The time complexity of Breadth-First Search with branching factor b and depth d is:",
+      "options": {
+        "A": "O(b * d)",
+        "B": "O(b^d)",
+        "C": "O(d^b)",
+        "D": "O(b)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "BFS expands every node at every level, resulting in exponential time complexity O(b^d)."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Which search algorithm combines the space efficiency of DFS with the completeness of BFS?",
+      "options": {
+        "A": "A* Search",
+        "B": "Iterative Deepening Search (IDS)",
+        "C": "Greedy Best-First Search",
+        "D": "Uniform Cost Search"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "IDS runs DFS with increasing depth limits. It avoids the infinite loop problem of DFS (completeness) while maintaining linear memory usage (efficiency)."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "In A* search, the function f(n) is defined as:",
+      "options": {
+        "A": "f(n) = h(n)",
+        "B": "f(n) = g(n)",
+        "C": "f(n) = g(n) + h(n)",
+        "D": "f(n) = g(n) - h(n)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "f(n) represents the total estimated cost of the path through node n: g(n) is the cost so far, and h(n) is the estimated cost to the goal."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "For A* to be optimal, the heuristic h(n) must be admissible. This means:",
+      "options": {
+        "A": "h(n) must always overestimate the cost to the goal",
+        "B": "h(n) must never overestimate the cost to the goal",
+        "C": "h(n) must equal g(n)",
+        "D": "h(n) must be zero"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "An admissible heuristic never overestimates the true cost to reach the goal. This ensures A* doesn't skip the actual shortest path."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "In the 8-puzzle problem, which is a valid heuristic?",
+      "options": {
+        "A": "The number of moves made so far",
+        "B": "The number of misplaced tiles (Hamming distance)",
+        "C": "The square of the number of tiles",
+        "D": "The timestamp of the move"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The number of misplaced tiles provides an estimate of how far the state is from the goal, which is a valid heuristic for the 8-puzzle."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Greedy Best-First search expands the node that:",
+      "options": {
+        "A": "Has the lowest path cost g(n)",
+        "B": "Has the lowest estimated cost to goal h(n)",
+        "C": "Is deepest in the tree",
+        "D": "Has the highest utility"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Greedy search tries to get as close to the goal as possible in the current step, minimizing h(n), ignoring the cost already traveled g(n)."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "If h(n) = 0 for all nodes, A* search behaves exactly like:",
+      "options": {
+        "A": "DFS",
+        "B": "Uniform Cost Search (or BFS if costs are equal)",
+        "C": "Greedy Search",
+        "D": "Random Search"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "If h(n)=0, then f(n) = g(n). Searching by minimizing g(n) (cost so far) is Uniform Cost Search."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Which algorithm is prone to getting stuck in infinite loops in a cyclic graph if not implemented with a 'visited' list?",
+      "options": {
+        "A": "DFS",
+        "B": "BFS",
+        "C": "A*",
+        "D": "Uniform Cost"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Depth-First Search will keep going deeper. If a cycle exists (A->B->A), DFS will traverse it infinitely unless a depth limit or visited list is used."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "In the 'Missionaries and Cannibals' problem, the state space is represented by:",
+      "options": {
+        "A": "A genetic algorithm",
+        "B": "(M, C, B) tuples representing numbers on one bank",
+        "C": "A semantic network",
+        "D": "Continuous variables"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The state is discrete and defined by the number of Missionaries, Cannibals, and the Boat location on a specific bank (e.g., Left)."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Local search algorithms like Hill Climbing:",
+      "options": {
+        "A": "Keep track of the entire search history",
+        "B": "Use very little memory and only look at immediate neighbors",
+        "C": "Guarantee finding the global maximum",
+        "D": "Use a FIFO queue"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Local search algorithms operate on a single current state and move only to neighbors, making them very memory efficient but not guaranteed to find the global optimum."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "What is the main problem with simple Hill Climbing?",
+      "options": {
+        "A": "It uses too much memory",
+        "B": "It gets stuck at Local Maxima",
+        "C": "It is too slow",
+        "D": "It requires a heuristic"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Hill climbing blindly moves up. If it reaches a peak that is lower than the highest peak (Local Maximum), it stops, failing to find the Global Maximum."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "In a 'Bidirectional Search', the algorithm stops when:",
+      "options": {
+        "A": "The forward search reaches the goal",
+        "B": "The backward search reaches the start",
+        "C": "The two search frontiers intersect",
+        "D": "Memory runs out"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Bidirectional search runs two simultaneous searches (one from start, one from goal). Success is when they meet in the middle."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Which search algorithm is used in GPS navigation to find the shortest route?",
+      "options": {
+        "A": "DFS",
+        "B": "A* (or Dijkstra variant)",
+        "C": "Random Walk",
+        "D": "Depth Limited Search"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A* is preferred for routing because it finds the optimal (shortest) path efficiently using heuristics (distance to destination)."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "If step costs are non-uniform (e.g., travel distances between cities), which uninformed search is optimal?",
+      "options": {
+        "A": "BFS",
+        "B": "Uniform Cost Search",
+        "C": "DFS",
+        "D": "IDS"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Uniform Cost Search expands the node with the lowest path cost g(n), guaranteeing optimality even with varying step costs."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "The 'Manhattan Distance' is a heuristic often used in:",
+      "options": {
+        "A": "Grid-based problems (like 8-puzzle)",
+        "B": "Chess",
+        "C": "Voice Recognition",
+        "D": "Medical Diagnosis"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Manhattan distance calculates the distance between points on a grid based on strictly horizontal and vertical paths, ideal for sliding tile puzzles."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "What does a 'Completeness' property of a search algorithm mean?",
+      "options": {
+        "A": "It finds the cheapest solution",
+        "B": "It finds a solution if one exists",
+        "C": "It uses minimal memory",
+        "D": "It finishes in 1 second"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Completeness is the guarantee that the algorithm will find a solution if at least one solution exists in the search space."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "What is the 'Branching Factor' (b)?",
+      "options": {
+        "A": "The depth of the tree",
+        "B": "The average number of successors per node",
+        "C": "The cost of the path",
+        "D": "The number of goal states"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The branching factor determines the width of the search tree; it is the number of children/successors a node has."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Depth Limited Search (DLS) solves which problem of DFS?",
+      "options": {
+        "A": "High memory usage",
+        "B": "Infinite paths/loops",
+        "C": "High computational cost",
+        "D": "Finding the optimal solution"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Standard DFS can go down an infinite path. DLS sets a maximum depth limit to force the algorithm to backtrack, preventing infinite loops."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "In the Water Jug problem (4L and 3L jugs), the action 'Fill 4L jug' is an example of:",
+      "options": {
+        "A": "A Goal Test",
+        "B": "An Operator/Transition",
+        "C": "A Heuristic",
+        "D": "A Cost Function"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Operators (or actions/transitions) define how the agent can move from one state to another."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Which search strategy uses a Priority Queue?",
+      "options": {
+        "A": "DFS",
+        "B": "BFS",
+        "C": "Uniform Cost Search / A*",
+        "D": "Depth Limited Search"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Uniform Cost Search and A* sort the nodes in the frontier based on cost (g or f), which requires a Priority Queue."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "Adversarial Search (like Minimax) is primarily used in:",
+      "options": {
+        "A": "Route Planning",
+        "B": "Game Playing (Chess, Tic-Tac-Toe)",
+        "C": "Medical Diagnosis",
+        "D": "Image Classification"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Adversarial search handles environments with opponents (agents with conflicting goals), which is the definition of games like Chess."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "Which logic assumes the world consists of facts that are either True or False?",
+      "options": {
+        "A": "First-Order Logic",
+        "B": "Propositional Logic",
+        "C": "Fuzzy Logic",
+        "D": "Modal Logic"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Propositional logic deals with simple declarative propositions that evaluate to True or False, without variables or quantifiers."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "Translate 'It is raining' (P) and 'The street is wet' (Q) into: 'If it is raining, then the street is wet.'",
+      "options": {
+        "A": "P AND Q",
+        "B": "P OR Q",
+        "C": "P -> Q",
+        "D": "P <-> Q"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The 'If... Then...' structure is represented by the Implication arrow (->)."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "The inference rule Modus Ponens states:",
+      "options": {
+        "A": "If P -> Q and P, then Q",
+        "B": "If P -> Q and NOT Q, then NOT P",
+        "C": "If P -> Q and Q, then P",
+        "D": "If P OR Q and NOT P, then Q"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Modus Ponens is the fundamental rule of deduction: If 'P implies Q' is true, and 'P' is true, then 'Q' must be true."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "In First-Order Logic (FOL), the symbol ∀ stands for:",
+      "options": {
+        "A": "There exists",
+        "B": "For all / Universal Quantifier",
+        "C": "Implication",
+        "D": "Conjunction"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The inverted 'A' symbol (∀) is the Universal Quantifier, meaning 'For All' or 'For Every'."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "Translate: 'All birds fly' into FOL.",
+      "options": {
+        "A": "Exists x (Bird(x) AND Fly(x))",
+        "B": "For all x (Bird(x) AND Fly(x))",
+        "C": "For all x (Bird(x) -> Fly(x))",
+        "D": "Bird(x) -> Fly(x)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Universal quantifiers ('All') are typically paired with Implication (->). It reads: 'For any x, if x is a bird, then x flies'."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "What is the Contrapositive of P -> Q?",
+      "options": {
+        "A": "Q -> P",
+        "B": "NOT P -> NOT Q",
+        "C": "NOT Q -> NOT P",
+        "D": "NOT P OR Q"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The contrapositive switches the hypothesis and conclusion and negates both. It is logically equivalent to the original statement."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "Which type of reasoning moves from specific observations to general conclusions?",
+      "options": {
+        "A": "Deductive",
+        "B": "Inductive",
+        "C": "Abductive",
+        "D": "Monotonic"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Inductive reasoning builds general rules from specific data (bottom-up), though the conclusion is probable, not guaranteed."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "Monotonic Reasoning means:",
+      "options": {
+        "A": "Adding new facts invalidates old conclusions",
+        "B": "Adding new facts never invalidates old conclusions",
+        "C": "Reasoning is based on probability",
+        "D": "Reasoning changes with time"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In monotonic logic, once a fact is proven true, adding more information cannot make it false. (Unlike Non-monotonic, where 'Birds fly' becomes false if we add 'Tweety is a Penguin')."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "'If it rains, the grass gets wet. The grass is wet. Therefore, it rained.' This is an example of:",
+      "options": {
+        "A": "Modus Ponens (Valid)",
+        "B": "Abductive Reasoning (Likely explanation, not guaranteed)",
+        "C": "Modus Tollens",
+        "D": "Deductive Reasoning"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is inferring the cause from the effect. The grass could be wet due to a sprinkler. This is Abductive reasoning (inference to the best explanation)."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "A Knowledge Base (KB) contains:",
+      "options": {
+        "A": "Algorithms for search",
+        "B": "A set of sentences/facts representing knowledge about the world",
+        "C": "Neural network weights",
+        "D": "Unlabeled data"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In logical agents, the KB stores the assertions, axioms, and facts that the agent knows to be true."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "Semantic Networks represent knowledge using:",
+      "options": {
+        "A": "If-Then rules",
+        "B": "Nodes (objects) and Arcs (relationships)",
+        "C": "Truth tables",
+        "D": "Probabilities"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Semantic networks are graphical representations where nodes are concepts and edges (arcs) represent relationships (like 'Is-A' or 'Has-A')."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "Which KR technique uses 'Slots' and 'Fillers' to describe objects (like a class/struct in programming)?",
+      "options": {
+        "A": "Propositional Logic",
+        "B": "Frames",
+        "C": "Production Rules",
+        "D": "Resolution"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Frames are data structures for representing stereotypical situations or objects using slots (attributes) and fillers (values)."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "The sentence P OR NOT P is a:",
+      "options": {
+        "A": "Contradiction",
+        "B": "Tautology (Always True)",
+        "C": "Contingency",
+        "D": "Invalid Sentence"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Tautology is a formula that is always true regardless of the truth values of its variables. P or NOT P covers all possibilities."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "Forward Chaining is a data-driven method that starts with:",
+      "options": {
+        "A": "The goal and works backward",
+        "B": "The available facts and applies rules to infer new facts",
+        "C": "Random guesses",
+        "D": "A heuristic function"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Forward chaining starts with known data/facts and applies rules to derive new conclusions until the goal is reached."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "Backward Chaining is commonly used in:",
+      "options": {
+        "A": "Diagnostic systems (Goal-driven)",
+        "B": "Monitoring systems (Data-driven)",
+        "C": "Image recognition",
+        "D": "Clustering"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Diagnostic systems often start with a hypothesis (Goal) like 'Does the patient have Flu?' and look backward for symptoms (evidence) to support it."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "Which statement is TRUE about Fuzzy Logic?",
+      "options": {
+        "A": "Variables are only 0 or 1",
+        "B": "It handles partial truth (values between 0 and 1)",
+        "C": "It is the same as Probability",
+        "D": "It cannot handle uncertainty"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Fuzzy logic allows for degrees of truth (e.g., 'somewhat tall' = 0.7), unlike Boolean logic which is strict 0 or 1."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "What is the probability P(A|B) given via Bayes' Theorem?",
+      "options": {
+        "A": "P(B|A)P(A) / P(B)",
+        "B": "P(A|B)P(B)",
+        "C": "P(A) + P(B)",
+        "D": "P(A)P(B)"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Bayes' Theorem states P(A|B) = P(B|A)P(A) / P(B). It links the posterior probability to the likelihood and prior."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "A Bayesian Network is:",
+      "options": {
+        "A": "A cyclic graph of dependencies",
+        "B": "A Directed Acyclic Graph (DAG) representing conditional dependencies",
+        "C": "A neural network",
+        "D": "A flowchart for code"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Bayesian Networks use DAGs to model probabilistic relationships (dependencies) between variables."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "If events A and B are independent, then P(A AND B) =",
+      "options": {
+        "A": "P(A) + P(B)",
+        "B": "P(A) * P(B)",
+        "C": "P(A) / P(B)",
+        "D": "0"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "For independent events, the joint probability is simply the product of their individual probabilities."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "The problem with Propositional Logic is:",
+      "options": {
+        "A": "It is undecidable",
+        "B": "It lacks expressiveness (cannot say 'All students' without listing every student)",
+        "C": "It is too complex",
+        "D": "It cannot handle True/False values"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Propositional logic handles facts well but fails to handle relationships and generalities over groups of objects (expressiveness), necessitating First-Order Logic."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "Supervised Learning requires:",
+      "options": {
+        "A": "Unlabeled data",
+        "B": "Labeled data (Input-Output pairs)",
+        "C": "Reward signals",
+        "D": "Only input data"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Supervised learning trains a model on data where the correct answer (label) is provided."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "Which of the following is a Classification problem?",
+      "options": {
+        "A": "Predicting the price of a house",
+        "B": "Predicting the temperature for tomorrow",
+        "C": "Identifying if an email is 'Spam' or 'Not Spam'",
+        "D": "Grouping customers by shopping habits"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Classification involves predicting discrete categories (labels) like Spam vs. Not Spam. A and B are Regression; D is Clustering."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "Which of the following is a Regression problem?",
+      "options": {
+        "A": "Predicting the amount of rainfall (in mm)",
+        "B": "Recognizing a face",
+        "C": "Diagnosing a disease (Yes/No)",
+        "D": "Classifying a flower type"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Regression involves predicting continuous numerical values, such as the amount of rainfall."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "K-Nearest Neighbors (KNN) is a 'Lazy Learner' because:",
+      "options": {
+        "A": "It is slow",
+        "B": "It does not learn a discriminative function/model during training; it stores data and calculates at query time",
+        "C": "It requires small data",
+        "D": "It only works with 2 classes"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "KNN doesn't build a model during the training phase. It waits until a query comes in to compute distances to neighbors (Lazy)."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "In K-NN, if K=1, the model is sensitive to:",
+      "options": {
+        "A": "The global average",
+        "B": "Noise / Outliers",
+        "C": "Missing data",
+        "D": "Linear relationships"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "If K=1, the prediction depends on just a single neighbor. If that neighbor is an outlier or noise, the prediction will be wrong."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "K-Means is an algorithm for:",
+      "options": {
+        "A": "Classification",
+        "B": "Clustering (Unsupervised)",
+        "C": "Regression",
+        "D": "Reinforcement Learning"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "K-Means is a popular unsupervised algorithm used to group similar data points into K clusters."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "In Reinforcement Learning, the agent learns by:",
+      "options": {
+        "A": "Maximizing a Reward signal through trial and error",
+        "B": "Minimizing error on a labeled dataset",
+        "C": "Grouping similar items",
+        "D": "Following fixed rules"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "RL relies on an agent interacting with an environment and learning from the feedback (rewards or punishments) of its actions."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "Which algorithm draws a decision boundary (hyperplane) to separate classes?",
+      "options": {
+        "A": "K-Means",
+        "B": "Support Vector Machine (SVM)",
+        "C": "Apriori",
+        "D": "Breadth First Search"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SVMs work by finding the optimal hyperplane that separates data points of different classes with the maximum margin."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "Overfitting in Machine Learning means:",
+      "options": {
+        "A": "The model performs poorly on training data",
+        "B": "The model learns the training data (and noise) too well but fails on new test data",
+        "C": "The model is too simple",
+        "D": "The dataset is too small"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Overfitting happens when a model memorizes the training data, including noise, rather than learning the underlying pattern, leading to poor generalization."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "Which step is NOT part of the ML Life Cycle?",
+      "options": {
+        "A": "Data Gathering",
+        "B": "Data Wrangling (Cleaning)",
+        "C": "Model Training",
+        "D": "Manual Execution of every rule"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "ML automates the learning of rules. Manually executing every rule is contrary to the purpose of Machine Learning."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "Deep Learning is distinguished from standard ML by:",
+      "options": {
+        "A": "Using small datasets",
+        "B": "Using multi-layered Neural Networks to automate feature extraction",
+        "C": "Requiring human intervention for feature selection",
+        "D": "Being rule-based"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Deep learning uses deep neural networks (many hidden layers) which can automatically learn features from raw data (like pixels), unlike traditional ML where features are often manually engineered."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "In a Neural Network, the Input Layer:",
+      "options": {
+        "A": "Makes the final prediction",
+        "B": "Processes the logic",
+        "C": "Passes raw data into the network (passive nodes)",
+        "D": "Calculates the error"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The input layer consists of passive nodes that simply receive the data and pass it to the hidden layers for processing."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "Which learning type is used for 'Market Basket Analysis' (People who buy bread also buy milk)?",
+      "options": {
+        "A": "Association Rule Learning (Unsupervised)",
+        "B": "Linear Regression",
+        "C": "Reinforcement Learning",
+        "D": "Classification"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Association rule learning (like Apriori) identifies relationships between variables in a database, such as items bought together."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "The split of data into Training and Testing sets is usually done to:",
+      "options": {
+        "A": "Save memory",
+        "B": "Evaluate how well the model generalizes to unseen data",
+        "C": "Make the code run faster",
+        "D": "Remove outliers"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "We test on data the model has never seen (Test set) to ensure it isn't just memorizing the training data (Overfitting)."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "Linear Regression tries to find:",
+      "options": {
+        "A": "The nearest neighbors",
+        "B": "The best-fit line that minimizes error between predicted and actual values",
+        "C": "Clusters of data",
+        "D": "Logic rules"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Linear regression fits a straight line to the data to predict numerical values by minimizing the difference (error) between the line and data points."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "What is the role of the Hidden Layer in a Neural Network?",
+      "options": {
+        "A": "To accept input",
+        "B": "To extract features and transform inputs into useful representations",
+        "C": "To display the result",
+        "D": "To store the dataset"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Hidden layers perform the computations, identifying features and patterns in the data as it moves from input to output."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "Semi-Supervised Learning uses:",
+      "options": {
+        "A": "Only labeled data",
+        "B": "Only unlabeled data",
+        "C": "A small amount of labeled data and a large amount of unlabeled data",
+        "D": "No data"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Semi-supervised learning combines a small set of labeled data with a large set of unlabeled data, useful when labeling is expensive."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "Which is an application of Computer Vision?",
+      "options": {
+        "A": "Spam filtering",
+        "B": "Stock price prediction",
+        "C": "Face Recognition",
+        "D": "Speech to Text"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Computer Vision deals with how computers see and understand images. Face recognition is a classic visual task."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "Euclidean Distance is commonly used in which algorithm?",
+      "options": {
+        "A": "Decision Trees",
+        "B": "K-Nearest Neighbors (KNN) & K-Means",
+        "C": "Naive Bayes",
+        "D": "Apriori"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Both KNN and K-Means rely on calculating the physical distance between data points to determine similarity."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "If an ML model outputs 'Yes/No', the output layer likely has:",
+      "options": {
+        "A": "100 nodes",
+        "B": "2 nodes (or 1 with a threshold)",
+        "C": "0 nodes",
+        "D": "Continuous nodes"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Binary classification requires two output nodes (probability of Yes, probability of No) or a single node outputting 0 or 1."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "NLP stands for:",
+      "options": {
+        "A": "Neural Language Programming",
+        "B": "Natural Language Processing",
+        "C": "New Learning Protocol",
+        "D": "Network Layer Protocol"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "NLP stands for Natural Language Processing, the field of AI focused on the interaction between computers and human language."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "Tokenization in NLP refers to:",
+      "options": {
+        "A": "Translating a sentence",
+        "B": "Splitting text into individual words or units (tokens)",
+        "C": "Correcting grammar",
+        "D": "Understanding emotion"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Tokenization is the first step in NLP, breaking a stream of text into words, phrases, symbols, or other meaningful elements called tokens."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "Which phase of NLP deals with the dictionary meaning of words?",
+      "options": {
+        "A": "Pragmatic",
+        "B": "Semantic",
+        "C": "Syntactic",
+        "D": "Discourse"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Semantic analysis focuses on the meaning of words and sentences. Syntax focuses on grammar/structure."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "Stemming converts 'Running' to:",
+      "options": {
+        "A": "Ran",
+        "B": "Run (by removing the suffix)",
+        "C": "Runner",
+        "D": "Walk"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Stemming is a crude process that chops off endings. It reduces 'Running' to 'Run' by removing 'ning' or 'ing'."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "Lemmatization differs from Stemming because:",
+      "options": {
+        "A": "It is faster",
+        "B": "It uses a dictionary/morphological analysis to return the base word (Lemma)",
+        "C": "It just chops off the end of the word",
+        "D": "It only works on nouns"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Lemmatization is smarter; it considers context and vocabulary to return the dictionary root (e.g., 'Better' -> 'Good'), whereas stemming just cuts characters."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "'Time flies like an arrow.' A computer confusing 'flies' (the insect) with 'flies' (the verb) is an example of:",
+      "options": {
+        "A": "Ambiguity",
+        "B": "Syntax error",
+        "C": "Tokenization error",
+        "D": "Speech recognition"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "This is semantic/lexical ambiguity. The same word has multiple meanings depending on context."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "Syntactic Analysis checks:",
+      "options": {
+        "A": "The meaning of the sentence",
+        "B": "The grammar and structure of the sentence",
+        "C": "The context of the conversation",
+        "D": "The spelling only"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Syntax refers to the arrangement of words and phrases to create well-formed sentences (Grammar)."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "Which application uses NLP?",
+      "options": {
+        "A": "Chatbots",
+        "B": "Traffic light control",
+        "C": "Calculator",
+        "D": "Temperature sensor"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Chatbots use NLP to understand and respond to human user queries."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "Pragmatic Analysis in NLP deals with:",
+      "options": {
+        "A": "Dictionary definitions",
+        "B": "The actual intent/effect of the text in a specific context",
+        "C": "Identifying nouns and verbs",
+        "D": "Splitting paragraphs"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Pragmatics deals with the intended meaning or effect (e.g., interpreting 'It's cold in here' as a request to close the window)."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "Stop words in NLP (like 'is', 'the', 'at') are usually:",
+      "options": {
+        "A": "Given high importance",
+        "B": "Removed to focus on meaningful words",
+        "C": "Translated first",
+        "D": "Used for clustering"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Stop words appear frequently but carry little unique meaning, so they are often filtered out to save processing time and focus on keywords."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "Which is a characteristic of Weak AI (Narrow AI)?",
+      "options": {
+        "A": "It possesses consciousness",
+        "B": "It solves a specific problem (e.g., Chess) efficiently",
+        "C": "It can apply knowledge to any domain",
+        "D": "It has emotions"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Weak/Narrow AI is designed for a specific task (like Siri or AlphaGo) and cannot transfer its intelligence to unrelated fields."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "The 'Singularity' in AI refers to:",
+      "options": {
+        "A": "AI failing to work",
+        "B": "A point where AI becomes self-aware and surpasses human intelligence",
+        "C": "Using a single algorithm",
+        "D": "A compilation error"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Singularity is the hypothetical point in time when artificial intelligence growth becomes uncontrollable and irreversible, surpassing human intelligence."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "In 8-puzzle, if the heuristic h(n) is 'number of misplaced tiles', and the current state has 3 misplaced tiles, what is h(n)?",
+      "options": {
+        "A": "3",
+        "B": "8",
+        "C": "0",
+        "D": "1"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The heuristic value h(n) simply counts the tiles not in their goal position. If 3 are misplaced, h(n) = 3."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "Which logic allows for degrees of belief (e.g., '0.7 true')?",
+      "options": {
+        "A": "Propositional Logic",
+        "B": "Fuzzy Logic",
+        "C": "First Order Logic",
+        "D": "Boolean Logic"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Fuzzy logic allows truth values to be any real number between 0 and 1, representing partial truth."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "Image Segmentation in Computer Vision means:",
+      "options": {
+        "A": "Making the image brighter",
+        "B": "Partitioning an image into multiple segments (sets of pixels)",
+        "C": "Deleting the image",
+        "D": "Compressing the image"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Segmentation divides an image into parts (like separating the foreground object from the background) to make analysis easier."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "An agent that cannot improve its performance through experience lacks:",
+      "options": {
+        "A": "Sensors",
+        "B": "Learning Element",
+        "C": "Actuators",
+        "D": "Environment"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Learning Element is the component responsible for analyzing performance and making improvements to the agent's logic."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "Data Wrangling involves:",
+      "options": {
+        "A": "Cleaning and transforming raw data",
+        "B": "Drawing graphs",
+        "C": "Deleting the database",
+        "D": "Writing the final report"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Data wrangling is the process of converting raw, messy data into a clean, structured format suitable for analysis/ML."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "Which is a Non-Monotonic reasoning example?",
+      "options": {
+        "A": "2+2=4 (Always true)",
+        "B": "'Birds fly.' (True, until we learn the bird is a Penguin, then it's false)",
+        "C": "Gravity pulls down",
+        "D": "A square has 4 sides"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In non-monotonic reasoning, new information (it's a penguin) can invalidate previous conclusions (it flies). Standard logic doesn't allow this."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "Pattern Recognition is a key capability of:",
+      "options": {
+        "A": "Neural Networks",
+        "B": "Databases",
+        "C": "Operating Systems",
+        "D": "Web Servers"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Neural networks are designed to recognize patterns (in images, text, sound) by learning from examples."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "The ultimate goal of the 'Knowledge Representation' phase is to:",
+      "options": {
+        "A": "Create nice graphics",
+        "B": "Store information in a form the computer can use to reason and solve problems",
+        "C": "Translate English to Amharic",
+        "D": "Increase hard drive space"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "KR is about structuring information so that AI algorithms can process it to deduce new facts or make decisions."
+    }
+  ]
+}

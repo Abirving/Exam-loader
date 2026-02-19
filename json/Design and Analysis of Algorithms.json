@@ -1,0 +1,1207 @@
+{
+  "courseName": "Design and Analysis of Algorithms",
+  "theme": "Programming & Algorithms",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Which data structure is primarily used to implement Breadth-First Search (BFS)?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Priority Queue",
+        "D": "Hash Map"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "BFS uses a Queue to explore nodes in a First-In-First-Out (FIFO) manner, ensuring level-by-level traversal."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "In a Depth-First Search (DFS), when a vertex has no unvisited adjacent vertices, the algorithm performs which action?",
+      "options": {
+        "A": "Relaxation",
+        "B": "Rotation",
+        "C": "Backtracking",
+        "D": "Pruning"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "DFS moves forward until it hits a dead end, at which point it backtracks to the previous node to explore other paths."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Which algorithm guarantees the shortest path in an unweighted graph?",
+      "options": {
+        "A": "DFS",
+        "B": "BFS",
+        "C": "Prim's",
+        "D": "Backtracking"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In an unweighted graph, BFS finds the shortest path because it explores nodes in increasing order of their distance (edges) from the source."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "A graph with N vertices and N-1 edges that is connected and has no cycles is known as:",
+      "options": {
+        "A": "Strongly Connected Component",
+        "B": "Tree",
+        "C": "Complete Graph",
+        "D": "Bipartite Graph"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is the mathematical definition of a Tree structure in graph theory."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "What is the time complexity of BFS on a graph represented by an Adjacency List?",
+      "options": {
+        "A": "O(V)",
+        "B": "O(E)",
+        "C": "O(V + E)",
+        "D": "O(V^2)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "BFS visits every vertex V once and checks every edge E once in an adjacency list representation."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "If a graph contains a cycle, which traversal is most easily adapted to detect it during the process?",
+      "options": {
+        "A": "BFS",
+        "B": "DFS",
+        "C": "Level Order",
+        "D": "Dijkstra"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "DFS is excellent for cycle detection by checking for 'back edges' (edges pointing to an ancestor in the DFS tree)."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "In the context of graph theory, the 'degree' of a vertex in an undirected graph is:",
+      "options": {
+        "A": "The number of paths through it",
+        "B": "The cost of edges connected to it",
+        "C": "The number of edges touching it",
+        "D": "The distance from the source"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Degree is defined as the count of incident edges connected to a vertex."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Which of the following is TRUE regarding adjacency matrices vs. adjacency lists?",
+      "options": {
+        "A": "Matrices save space for sparse graphs",
+        "B": "Lists are faster for checking if edge (u,v) exists",
+        "C": "Lists save space for sparse graphs",
+        "D": "Matrices are O(V) space"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Adjacency Lists use O(V+E) space, making them much more efficient than Matrices (O(V^2)) for sparse graphs where E << V^2."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "What is the maximum number of edges in a directed graph with V vertices (allowing self-loops)?",
+      "options": {
+        "A": "V",
+        "B": "V(V-1)/2",
+        "C": "V^2",
+        "D": "2V"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "In a directed graph, every node can have an edge to every other node (V) plus itself, totaling V*V edges."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Which algorithm would you use to find the topological sort of a Directed Acyclic Graph (DAG)?",
+      "options": {
+        "A": "DFS",
+        "B": "Prim's",
+        "C": "Kruskal's",
+        "D": "Bellman-Ford"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Topological sort is typically implemented using DFS by pushing nodes to a stack upon finishing their recursive calls."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which property must a problem satisfy for the Greedy method to work?",
+      "options": {
+        "A": "Overlapping Subproblems",
+        "B": "Local Optimum leads to Global Optimum",
+        "C": "Recursive Backtracking",
+        "D": "High Space Complexity"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Greedy algorithms rely on the 'Greedy Choice Property,' where making the best local choice at each step results in the best global solution."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "In the 0/1 Knapsack problem, why does the Greedy method (taking highest value/weight ratio) fail?",
+      "options": {
+        "A": "It takes too long to sort",
+        "B": "It cannot split items, leaving empty space that could be better filled",
+        "C": "It only works for negative weights",
+        "D": "It violates the FIFO principle"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In 0/1 Knapsack, you cannot take fractions. Greedy might pick a high-value small item that prevents a heavier, more valuable combination from fitting."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Kruskal’s algorithm for Minimum Spanning Trees (MST) sorts edges by:",
+      "options": {
+        "A": "Decreasing weight",
+        "B": "Increasing weight",
+        "C": "Connection degree",
+        "D": "Order of input"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Kruskal's algorithm iterates through edges from smallest weight to largest to build the MST."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Prim’s algorithm uses which data structure to efficiently select the next minimum weight edge?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Priority Queue (Min-Heap)",
+        "D": "Hash Table"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "A Min-Priority Queue allows Prim's algorithm to retrieve the nearest unvisited vertex in O(log V) time."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "What is the main limitation of Dijkstra’s Algorithm?",
+      "options": {
+        "A": "It is slower than Bellman-Ford",
+        "B": "It cannot handle negative edge weights",
+        "C": "It cannot handle cycles",
+        "D": "It only works on trees"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Dijkstra assumes that once a node is visited, its optimal distance is found. Negative edges violate this assumption."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "In Job Sequencing with Deadlines, if we have slots [1, 2, 3, 4, 5], and a job has a deadline of 3, where do we attempt to place it first to maximize profit?",
+      "options": {
+        "A": "Slot 1",
+        "B": "Slot 5",
+        "C": "Slot 3 (latest possible)",
+        "D": "Slot 2"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The greedy strategy places a job in the latest possible slot (up to its deadline) to leave earlier slots free for jobs with tighter deadlines."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Given three files with sizes 10, 20, and 30. Using Optimal Merge Patterns, what is the minimum cost to merge them?",
+      "options": {
+        "A": "60",
+        "B": "90",
+        "C": "100",
+        "D": "50"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Merge 10+20=30 (Cost 30). Now files are 30 and 30. Merge 30+30=60 (Cost 60). Total Cost = 30 + 60 = 90."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Both Prim’s and Kruskal’s algorithms guarantee:",
+      "options": {
+        "A": "The shortest path between two specific nodes",
+        "B": "A Minimum Spanning Tree (same total weight)",
+        "C": "The exact same set of edges in the solution",
+        "D": "A topological sort"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Both algorithms will find an MST with the same minimum total weight, though the specific edges might differ if edge weights are not unique."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "In Dijkstra’s algorithm, if the distance to a node is updated (relaxed), what happens to its position in the priority queue?",
+      "options": {
+        "A": "It is removed",
+        "B": "Its priority (key) is decreased",
+        "C": "Its priority is increased",
+        "D": "Nothing changes"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Relaxation finds a shorter path, so the 'key' (current distance) decreases, moving it up in a Min-Heap."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Which algorithm is best suited for finding the MST of a dense graph (many edges)?",
+      "options": {
+        "A": "Kruskal’s",
+        "B": "Prim’s",
+        "C": "Boruvka’s",
+        "D": "DFS"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Prim's algorithm (O(V^2) or O(E+V log V)) is generally faster for dense graphs than Kruskal's (O(E log E)) because Kruskal's sorts all edges."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "In the Huffman coding (similar to Optimal Merge Patterns), the items with the lowest frequencies are placed:",
+      "options": {
+        "A": "At the root of the tree",
+        "B": "Near the root",
+        "C": "At the deepest leaves",
+        "D": "In the middle"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Least frequent items are merged first, pushing them deeper down the tree, resulting in longer code lengths (which is optimal)."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "A 'Spanning Tree' of a connected graph with V vertices must have exactly how many edges?",
+      "options": {
+        "A": "V",
+        "B": "V+1",
+        "C": "V-1",
+        "D": "V/2"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "A tree with V vertices always has V-1 edges to be minimally connected."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Which of the following is NOT an application of the Greedy approach?",
+      "options": {
+        "A": "0/1 Knapsack",
+        "B": "Fractional Knapsack",
+        "C": "Huffman Coding",
+        "D": "Prim's Algorithm"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "0/1 Knapsack requires Dynamic Programming. The others are standard Greedy algorithms."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "In Dijkstra’s algorithm, the distance to the source vertex is initialized to:",
+      "options": {
+        "A": "Infinity",
+        "B": "1",
+        "C": "0",
+        "D": "-1"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The distance from the source to itself is always 0."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "The complexity of Kruskal’s algorithm is dominated by:",
+      "options": {
+        "A": "BFS traversal",
+        "B": "Sorting the edges",
+        "C": "Initializing the array",
+        "D": "Matrix multiplication"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Sorting edges takes O(E log E), which is the most expensive step in Kruskal's algorithm."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Dynamic Programming is distinct from Divide and Conquer because DP:",
+      "options": {
+        "A": "Uses recursion",
+        "B": "Solves non-overlapping subproblems",
+        "C": "Solves overlapping subproblems and uses memoization",
+        "D": "Uses random sampling"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Divide and Conquer handles independent subproblems (like Merge Sort). DP handles overlapping subproblems by storing results."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "The Bellman-Ford algorithm is used to find:",
+      "options": {
+        "A": "MST",
+        "B": "Single-source shortest paths with potential negative weights",
+        "C": "All-pairs shortest paths",
+        "D": "Network Flow"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Bellman-Ford is specifically designed for Single-Source Shortest Path in graphs that may contain negative edges."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "If Bellman-Ford is run on a graph with V vertices, how many iterations of edge relaxation are required?",
+      "options": {
+        "A": "V",
+        "B": "V-1",
+        "C": "E",
+        "D": "V^2"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The shortest path in a graph with no negative cycles can have at most V-1 edges, so V-1 iterations suffice."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "If Bellman-Ford can still relax an edge after V-1 iterations, what does this indicate?",
+      "options": {
+        "A": "The graph is disconnected",
+        "B": "The graph is a tree",
+        "C": "The graph contains a negative weight cycle",
+        "D": "The algorithm has converged"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "If a path can be improved after V-1 iterations, it implies the existence of a negative cycle that allows infinite cost reduction."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "In the 0/1 Knapsack DP formula V[i, w] = max(V[i-1, w], ...), what does the second term represent?",
+      "options": {
+        "A": "Excluding item i",
+        "B": "Including item i and adding its value to the remaining capacity",
+        "C": "Taking a fraction of item i",
+        "D": "Resetting the knapsack"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "V[i-1, w] represents the best value achievable using previous items without including the current item i."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "What is the time complexity of the standard DP solution for the 0/1 Knapsack problem with n items and capacity W?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(nW)",
+        "C": "O(2^n)",
+        "D": "O(n log n)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The DP table has dimensions n x W, and each cell is computed in O(1), leading to O(nW) complexity."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Which problem is solved using the Principle of Optimality (Optimal Substructure)?",
+      "options": {
+        "A": "N-Queens",
+        "B": "Matrix Chain Multiplication / OBST",
+        "C": "DFS",
+        "D": "Linear Search"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "OBST and Matrix Chain Multiplication are classic DP problems relying on optimal substructure."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "In Multistage Graphs using DP, the 'Backward Approach' calculates the cost starting from:",
+      "options": {
+        "A": "The source to the sink",
+        "B": "The sink to the source",
+        "C": "The middle layer",
+        "D": "Random nodes"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Backward approach (using forward reasoning) starts calculations from the Sink (Target) moving back to Source."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "For an Optimal Binary Search Tree (OBST), if we have keys with associated search probabilities, we aim to minimize:",
+      "options": {
+        "A": "The height of the tree",
+        "B": "The total number of nodes",
+        "C": "The weighted average search cost",
+        "D": "The worst-case search time"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "OBST minimizes the expected cost, which is the sum of (probability * level) for all nodes."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "The recurrence relation for OBST cost w(i, j) includes p_k (successful search) and q_k (unsuccessful search). q_k represents:",
+      "options": {
+        "A": "Internal nodes",
+        "B": "External (failure) nodes",
+        "C": "The root node",
+        "D": "Edges"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "q_k represents the probability of searching for a value that falls between keys, visualized as external nodes."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "In the Bellman-Ford example provided, initial distances to all nodes except source are set to:",
+      "options": {
+        "A": "0",
+        "B": "-1",
+        "C": "Infinity",
+        "D": "Their edge weights"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Standard initialization for shortest path algorithms sets the source to 0 and all others to Infinity."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Which logic is used to construct the solution in the Multistage Graph problem?",
+      "options": {
+        "A": "Cost(i, j) = min( c(j, l) + Cost(i+1, l) )",
+        "B": "Cost(i, j) = c(j, l) - Cost(i, l)",
+        "C": "Cost(i, j) = max( c(j, l) )",
+        "D": "Greedy choice only"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The cost of the current node is the minimum of (edge cost + cost of next node) among all connections."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "The 'Principle of Optimality' states that:",
+      "options": {
+        "A": "A greedy choice always works",
+        "B": "An optimal solution has optimal substructures",
+        "C": "Backtracking is never needed",
+        "D": "Sorting is required"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is the definition of Optimal Substructure, a prerequisite for Dynamic Programming."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "In the 0/1 Knapsack table, if w_i > w (item weight > current capacity), what is the value?",
+      "options": {
+        "A": "0",
+        "B": "Infinity",
+        "C": "V[i-1, w] (Value without this item)",
+        "D": "V[i, w-1]"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "If the item is too heavy for the current capacity w, we cannot include it, so we inherit the value from the row above."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "How many times are edges relaxed in Bellman-Ford for a graph with 5 vertices?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "10"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "It iterates V-1 times. For V=5, that is 4 iterations."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "Backtracking is best described as:",
+      "options": {
+        "A": "Breadth-First Search on the state space tree",
+        "B": "Depth-First Search on the state space tree",
+        "C": "Random Walk",
+        "D": "Linear Iteration"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Backtracking systematically explores branches using a DFS approach and retreats when constraints fail."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "In the N-Queens problem, what represents a 'constraint violation'?",
+      "options": {
+        "A": "Two queens on the same color",
+        "B": "Two queens in the same row, column, or diagonal",
+        "C": "A queen on the edge of the board",
+        "D": "An empty row"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Queens attack along rows, columns, and diagonals. Placing two in any of these lines violates the problem constraints."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "In the 4-Queens problem, if we place Q1 at (0,0) and Q2 at (1,2), why can we NOT place Q3 at (2,0)?",
+      "options": {
+        "A": "Row constraint",
+        "B": "Column constraint (Q1 is at column 0)",
+        "C": "Diagonal constraint",
+        "D": "Board is full"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Q1 is already at column 0 (row 0). Placing Q3 at (2,0) puts it in the same column as Q1."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "When a Backtracking algorithm hits a dead end, it:",
+      "options": {
+        "A": "Terminates immediately",
+        "B": "Returns 'No Solution'",
+        "C": "Undoes the last step (backtracks) and tries the next option",
+        "D": "Restarts from the beginning"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "This is the definition of backtracking: undoing the previous choice to explore alternatives."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "The 'State Space Tree' in backtracking represents:",
+      "options": {
+        "A": "The physical graph",
+        "B": "All possible configurations of the problem variables",
+        "C": "The spanning tree of the graph",
+        "D": "The recursion stack"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The State Space Tree visualizes all potential sequences of decisions (states) the algorithm can make."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "Which of the following is a classic Backtracking problem?",
+      "options": {
+        "A": "Merge Sort",
+        "B": "Binary Search",
+        "C": "Hamiltonian Cycle / Graph Coloring",
+        "D": "Prim's Algorithm"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Graph Coloring and Hamiltonian Cycles are NP-complete problems often solved/demonstrated using Backtracking."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "In the N-Queens algorithm, if we successfully place a queen in row i, what is the next step?",
+      "options": {
+        "A": "Print the board",
+        "B": "Move to row i+1",
+        "C": "Move to row i-1",
+        "D": "Exit"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The algorithm proceeds recursively to place the next queen in the next row (i+1)."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "What is the worst-case time complexity of the N-Queens problem?",
+      "options": {
+        "A": "O(N)",
+        "B": "O(N^2)",
+        "C": "O(N!) (Exponential)",
+        "D": "O(log N)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The search space grows factorially (N!) as we attempt to place N queens."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "Pruning in backtracking refers to:",
+      "options": {
+        "A": "Cutting edges in the graph",
+        "B": "Stopping the search in a subtree that cannot yield a valid solution",
+        "C": "Reducing the memory usage",
+        "D": "Removing the root node"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Pruning eliminates branches of the state space tree that violate constraints, saving computational time."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "If no solution is found after exploring the entire State Space Tree, the problem is:",
+      "options": {
+        "A": "Infeasible / No Solution exists",
+        "B": "Poorly defined",
+        "C": "Solvable only by Greedy",
+        "D": "Infinite"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "If the exhaustive search (backtracking) finds no valid assignment, the constraints cannot be satisfied."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "Branch and Bound is primarily used for:",
+      "options": {
+        "A": "Sorting problems",
+        "B": "Constraint Satisfaction problems",
+        "C": "Optimization problems (Min/Max)",
+        "D": "String matching"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Branch and Bound is an optimization technique used to find the best solution (min cost/max profit) by bounding the search."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "How does Branch and Bound differ from Backtracking?",
+      "options": {
+        "A": "B&B uses BFS or Best-First Search; Backtracking uses DFS",
+        "B": "B&B is slower",
+        "C": "B&B cannot handle optimization",
+        "D": "There is no difference"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Backtracking typically uses DFS. B&B often uses BFS or Best-First Search (Priority Queue) to explore promising nodes first."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "In the TSP Matrix Reduction method, a 'Reduced Matrix' must have:",
+      "options": {
+        "A": "All zeros",
+        "B": "At least one zero in every row and column",
+        "C": "Only negative numbers",
+        "D": "Ones in the diagonal"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Reduction involves subtracting minimums so that every row and column has at least one zero, representing the lower bound."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "The 'Cost' of a node in the TSP State Space Tree includes:",
+      "options": {
+        "A": "Only the edge weight",
+        "B": "Cost of parent + Edge weight + Reduction cost of the new matrix",
+        "C": "Only the reduction cost",
+        "D": "Distance from source"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is the cumulative cost calculation formula used in the Matrix Reduction Branch & Bound method."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "In TSP Branch and Bound, if a node's lower bound cost is 35, and we have already found a full tour with cost 30, what do we do with that node?",
+      "options": {
+        "A": "Explore it further",
+        "B": "Prune (Kill) it",
+        "C": "Make it the new root",
+        "D": "Subtract 5 from it"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Since the lower bound (35) is already worse than a known solution (30), exploring this branch cannot yield a better result."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "The Traveling Salesman Problem is classified as:",
+      "options": {
+        "A": "P",
+        "B": "NP-Hard",
+        "C": "Linear",
+        "D": "Constant time"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "TSP is a classic NP-Hard problem; there is no known polynomial-time algorithm to solve it."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "In the context of TSP, what is a 'Tour'?",
+      "options": {
+        "A": "A path visiting some cities",
+        "B": "A path visiting every city exactly once and returning to start",
+        "C": "A path visiting every edge",
+        "D": "The shortest edge"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A valid TSP tour is a Hamiltonian Cycle with minimum weight."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "'Row Reduction' in TSP involves:",
+      "options": {
+        "A": "Subtracting the row minimum from every element in that row",
+        "B": "Dividing by the row average",
+        "C": "Setting the row to zero",
+        "D": "Adding the row maximum"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Row reduction normalizes the matrix by subtracting the minimum value in each row from all elements in that row."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "When moving from City i to City j in the Matrix Method, we set M[j][i] = infinity. Why?",
+      "options": {
+        "A": "To increase the cost",
+        "B": "To prevent going immediately back from j to i (prevent 2-node cycle)",
+        "C": "To mark it as visited",
+        "D": "It is a mistake"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Setting M[j][i] to infinity blocks the direct return path, preventing a trivial cycle (i->j->i) which is not a full tour."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "The root node of the TSP State Space Tree represents:",
+      "options": {
+        "A": "City 1",
+        "B": "The theoretical lower bound cost of any tour",
+        "C": "The maximum possible cost",
+        "D": "An empty matrix"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The cost of the root node (initial reduction cost) is the minimum cost any valid tour must have."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "Which notation represents the strict upper bound of an algorithm?",
+      "options": {
+        "A": "Omega",
+        "B": "Theta",
+        "C": "Big O",
+        "D": "Little o"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Big O (O) notation describes the upper bound (worst-case scenario) of an algorithm's growth rate."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "Binary Search can only be applied to:",
+      "options": {
+        "A": "Linked Lists",
+        "B": "Unsorted Arrays",
+        "C": "Sorted Arrays",
+        "D": "Graphs"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Binary Search relies on the data being sorted to eliminate half the search space at each step."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "The recurrence relation T(n) = 2T(n/2) + n describes which algorithm?",
+      "options": {
+        "A": "Quick Sort (Best Case) / Merge Sort",
+        "B": "Binary Search",
+        "C": "Bubble Sort",
+        "D": "Tower of Hanoi"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "This is the Master Theorem case for Merge Sort and Quick Sort (best case), resulting in O(n log n)."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "Which algorithm design technique does Merge Sort use?",
+      "options": {
+        "A": "Greedy",
+        "B": "Dynamic Programming",
+        "C": "Divide and Conquer",
+        "D": "Backtracking"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Merge Sort divides the array into halves, sorts them recursively, and then merges the results."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "What is the worst-case complexity of Quick Sort?",
+      "options": {
+        "A": "O(n log n)",
+        "B": "O(n)",
+        "C": "O(n^2)",
+        "D": "O(log n)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "If the pivot is always the smallest or largest element (already sorted array), Quick Sort degrades to O(n^2)."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "'Memoization' is a technique used in:",
+      "options": {
+        "A": "Top-Down Dynamic Programming",
+        "B": "Bottom-Up Dynamic Programming",
+        "C": "Greedy Algorithms",
+        "D": "Divide and Conquer"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Memoization caches results of function calls in a Top-Down recursive approach to avoid recomputing."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "Dijkstra's Algorithm is conceptually similar to which MST algorithm?",
+      "options": {
+        "A": "Kruskal's",
+        "B": "Prim's",
+        "C": "Bellman-Ford",
+        "D": "Floyd-Warshall"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Both Dijkstra and Prim use a similar greedy approach with a Priority Queue to grow a solution from a start node."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "In a weighted graph, if all weights are equal, Dijkstra's algorithm behaves like:",
+      "options": {
+        "A": "DFS",
+        "B": "BFS",
+        "C": "Binary Search",
+        "D": "Kruskal's"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "With equal weights, the 'shortest path' is just the fewest edges, which BFS finds naturally layer-by-layer."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "Which data structure is used to check for cycles in Kruskal's algorithm efficiently?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Union-Find (Disjoint Set)",
+        "D": "Linked List"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Union-Find operations (find and union) allow near-constant time checking if adding an edge connects two already connected components."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "The 'Feasible Solution' in an optimization problem:",
+      "options": {
+        "A": "Maximizes the profit",
+        "B": "Satisfies all constraints",
+        "C": "Is the absolute best solution",
+        "D": "Uses the least memory"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A feasible solution meets all problem constraints but is not necessarily the optimal (best) one."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "In Job Sequencing, if a job is scheduled, it yields a profit P. If not, the profit is:",
+      "options": {
+        "A": "-P",
+        "B": "0",
+        "C": "P/2",
+        "D": "Infinity"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Unscheduled jobs simply do not contribute to the total profit."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "Fractional Knapsack is solvable by Greedy, while 0/1 Knapsack requires DP. This is because:",
+      "options": {
+        "A": "Fractional has optimal substructure",
+        "B": "Greedy choice property holds for Fractional but not 0/1",
+        "C": "0/1 is easier",
+        "D": "Fractional deals with integers"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The greedy choice (max value/weight) always leads to an optimal solution when items can be split (Fractional), but not when they are discrete (0/1)."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "The 'State' in DP refers to:",
+      "options": {
+        "A": "The geographical location",
+        "B": "The collection of parameters that uniquely identify a subproblem",
+        "C": "The memory address",
+        "D": "The output value"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A state (e.g., [index, weight]) uniquely defines a subproblem in the recurrence relation."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "If the adjacency matrix of a graph is symmetric, the graph is:",
+      "options": {
+        "A": "Directed",
+        "B": "Undirected",
+        "C": "Weighted",
+        "D": "A Tree"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In an undirected graph, an edge (u, v) implies (v, u), making the matrix symmetric across the diagonal."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "An articulation point in a graph is a vertex that:",
+      "options": {
+        "A": "Connects to the most edges",
+        "B": "If removed, increases the number of connected components",
+        "C": "Is the starting node of BFS",
+        "D": "Has a degree of 1"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Articulation points (cut vertices) are critical; removing them disconnects the graph."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "Huffman coding constructs a tree to minimize:",
+      "options": {
+        "A": "Weighted External Path Length",
+        "B": "Tree Height",
+        "C": "Number of Nodes",
+        "D": "Maximum Degree"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Huffman coding minimizes the Weighted External Path Length (sum of frequency * depth), effectively compressing data."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "The complexity of the naive recursive solution for Fibonacci (without DP) is:",
+      "options": {
+        "A": "Linear",
+        "B": "Polynomial",
+        "C": "Exponential",
+        "D": "Logarithmic"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Without memoization, the recursion tree grows exponentially (approx 1.618^n)."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "Which traversal explores the graph 'layer by layer'?",
+      "options": {
+        "A": "DFS",
+        "B": "BFS",
+        "C": "In-order",
+        "D": "Post-order"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "BFS explores all neighbors at distance 1, then distance 2, effectively moving in layers."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "A Hamiltonian Cycle is a cycle that visits every:",
+      "options": {
+        "A": "Edge exactly once",
+        "B": "Vertex exactly once",
+        "C": "Vertex at least once",
+        "D": "Edge at least once"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Hamiltonian cycles visit every VERTEX once. Eulerian paths visit every EDGE once."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "An Eulerian Path visits every:",
+      "options": {
+        "A": "Edge exactly once",
+        "B": "Vertex exactly once",
+        "C": "Face",
+        "D": "Cycle"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Eulerian paths focus on traversing all edges exactly once."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "In the TSP Branch and Bound example, why do we calculate a 'Lower Bound'?",
+      "options": {
+        "A": "To find the exact cost immediately",
+        "B": "To estimate the minimum possible cost of a path through this node",
+        "C": "To ensure the path is valid",
+        "D": "To find the longest path"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The lower bound tells us the 'best case scenario' for a branch. If this best case is worse than a known solution, we can prune it."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "The complexity of Floyd-Warshall (All-Pairs Shortest Path) is:",
+      "options": {
+        "A": "O(V^2)",
+        "B": "O(V^3)",
+        "C": "O(E log V)",
+        "D": "O(V+E)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Floyd-Warshall uses three nested loops over the vertices, resulting in O(V^3)."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "Which of these is NOT a step in solving N-Queens?",
+      "options": {
+        "A": "Place Queen",
+        "B": "Check Safety",
+        "C": "Sort the board",
+        "D": "Backtrack"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Sorting is not relevant to N-Queens. The steps are Place, Check Constraint, Recurse, and Backtrack."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "In Optimal Merge Patterns, the merge tree is always a:",
+      "options": {
+        "A": "Binary Search Tree",
+        "B": "Full Binary Tree",
+        "C": "AVL Tree",
+        "D": "B-Tree"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Every merge operation takes 2 nodes and creates 1 parent, resulting in a Full Binary Tree (every node has 0 or 2 children)."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "The 'Live Node' in Branch and Bound refers to:",
+      "options": {
+        "A": "A node that has been killed",
+        "B": "A node that has been generated but not yet explored",
+        "C": "The root node",
+        "D": "The solution node"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Live nodes are those in the queue waiting to be expanded/explored to check for children."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "Bellman-Ford can detect negative cycles because:",
+      "options": {
+        "A": "The stack overflows",
+        "B": "Distance values keep changing after V-1 iterations",
+        "C": "It uses a queue",
+        "D": "It throws an exception"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "If a negative cycle exists, you can keep traversing it to lower costs infinitely, so relaxation never stops."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "Which of the following graphs has NO cycles?",
+      "options": {
+        "A": "Complete Graph K3",
+        "B": "Tree",
+        "C": "Mesh",
+        "D": "Ring"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "By definition, a Tree is an acyclic connected graph."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "If V[i, w] = V[i-1, w] in the Knapsack table, it means:",
+      "options": {
+        "A": "The item was included",
+        "B": "The item was excluded (not picked)",
+        "C": "The capacity was full",
+        "D": "The item had 0 value"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The value remained the same as the previous row, meaning the current item i provided no benefit or didn't fit."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "A 'Source' in a Directed Graph is a vertex with:",
+      "options": {
+        "A": "In-degree 0",
+        "B": "Out-degree 0",
+        "C": "Degree 0",
+        "D": "Max degree"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "A source has only outgoing edges (Out-degree > 0) and no incoming edges (In-degree = 0)."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "The space complexity of the standard Adjacency Matrix is:",
+      "options": {
+        "A": "O(V)",
+        "B": "O(V^2)",
+        "C": "O(E)",
+        "D": "O(1)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A matrix requires V*V cells to represent all potential connections."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "Which algorithm is most sensitive to the initial order of edges if not implemented with a specific data structure?",
+      "options": {
+        "A": "Dijkstra",
+        "B": "Bellman-Ford",
+        "C": "Simple Greedy Job Sequencing",
+        "D": "Binary Search"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Simple greedy approaches often require presorting inputs (e.g., jobs by profit) to work correctly."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "In a dense graph where E is approx V^2, which MST algorithm is generally preferred?",
+      "options": {
+        "A": "Prim's",
+        "B": "Kruskal's",
+        "C": "DFS",
+        "D": "BFS"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Prim's complexity depends more on V, making it efficient for dense graphs, whereas Kruskal's depends heavily on E (sorting edges)."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "The 'Triangle Inequality' in graphs states:",
+      "options": {
+        "A": "dist(u, v) <= dist(u, x) + dist(x, v)",
+        "B": "dist(u, v) >= dist(u, x) + dist(x, v)",
+        "C": "All triangles have 180 degrees",
+        "D": "The shortest path is always a straight line"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The direct path between u and v is always less than or equal to any path that goes through an intermediate node x."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "What is the value of the 'Root' in the State Space Tree for the 4-Queens problem initially?",
+      "options": {
+        "A": "(0,0)",
+        "B": "Empty Board",
+        "C": "(4,4)",
+        "D": "Queen 1"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The root of the backtracking tree represents the initial state where no decisions (placements) have been made yet."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "If a problem is 'NP-Complete', it implies:",
+      "options": {
+        "A": "It can be solved in polynomial time",
+        "B": "It cannot be solved at all",
+        "C": "If a polynomial solution exists for one NP-Complete problem, it exists for all",
+        "D": "It is easy to solve"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "This is a core property of NP-Completeness (reducibility)."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "Which step is unique to Branch and Bound compared to standard BFS?",
+      "options": {
+        "A": "Using a Queue",
+        "B": "Calculating a Cost/Bound to decide whether to enqueue children",
+        "C": "Visiting every node",
+        "D": "Storing visited nodes"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Branch and Bound calculates bounds to prune subtrees, whereas BFS blindly explores all neighbors."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "In the context of the provided 'Job Sequencing' slide, sorting jobs by profit is a:",
+      "options": {
+        "A": "Dynamic Programming step",
+        "B": "Greedy Heuristic",
+        "C": "Backtracking step",
+        "D": "Divide and Conquer step"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Sorting by profit is the heuristic that drives the Greedy choice to take the most profitable job first."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "The 'Relaxation' step d[v] = min(d[v], d[u] + w(u,v)) is central to:",
+      "options": {
+        "A": "Prim's and Kruskal's",
+        "B": "DFS and BFS",
+        "C": "Dijkstra and Bellman-Ford",
+        "D": "Sorting algorithms"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Relaxation is the core mechanism for updating shortest path estimates in both Dijkstra and Bellman-Ford."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "In an unweighted graph, the shortest path from S to D is simply:",
+      "options": {
+        "A": "The number of edges in the path",
+        "B": "The sum of edge weights",
+        "C": "The number of nodes minus 1",
+        "D": "The degree of S"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Without weights, path length is defined by the number of edges traversed."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "Why do we not use Brute Force for TSP?",
+      "options": {
+        "A": "It is inaccurate",
+        "B": "It misses the optimal path",
+        "C": "Time complexity is O(N!), which is computationally infeasible for large N",
+        "D": "It requires too much memory"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Checking every permutation of N cities results in Factorial time complexity, which is impractical for any significant N."
+    }
+  ]
+}

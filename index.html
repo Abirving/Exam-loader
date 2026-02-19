@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Loader</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <!-- Bootstrap Icons CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa; /* Light background for contrast */
+            color: #212529; /* Default text color */
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .container {
+            max-width: 960px; /* Limit max width for better readability on large screens */
+        }
+        /* File Loader Styling */
+        #file-loader-section {
+            border: 2px dashed #adb5bd;
+            padding: 2.5rem;
+            background-color: #ffffff;
+            transition: border-color 0.2s ease-in-out, background-color 0.2s ease-in-out;
+        }
+        #file-loader-section.dragover {
+            border-color: #0d6efd; /* Bootstrap primary blue */
+            background-color: #e7f1ff;
+        }
+        #loader-prompt {
+            cursor: pointer;
+            color: #0d6efd;
+            font-weight: 500;
+        }
+        #loader-prompt:hover {
+            text-decoration: underline;
+        }
+        /* Quiz & Results Styling */
+        .form-check-label {
+            display: inline-block;
+            margin-left: 0.3rem;
+            vertical-align: middle; /* Align text better with radio/icons */
+        }
+        .feedback-icon {
+            margin-left: 0.6rem;
+            font-size: 1.2em;
+            vertical-align: middle; /* Align icons nicely */
+        }
+        .correct-answer-text {
+            font-weight: bold;
+        }
+        .incorrect-user-answer-text {
+            text-decoration: line-through;
+            color: #dc3545; /* Bootstrap danger color */
+        }
+        /* Hide elements initially */
+        #quiz-form, #results-container, #alert-container {
+            display: none;
+        }
+        .card {
+            transition: border-color 0.3s ease-in-out;
+        }
+        /* Dark Mode Styles */
+        body.dark-mode {
+            background-color: #212529; /* Dark background */
+            color: #f8f9fa; /* Light text color */
+        }
+        body.dark-mode #file-loader-section {
+            background-color: #343a40; /* Darker background for loader */
+            border-color: #495057; /* Darker border */
+        }
+        body.dark-mode #file-loader-section.dragover {
+            background-color: #495057; /* Slightly lighter for dragover */
+        }
+        body.dark-mode .card {
+            background-color: #343a40; /* Darker card background */
+            color: #f8f9fa; /* Light text color */
+        }
+        body.dark-mode .alert {
+            background-color: #495057; /* Darker alert background */
+            color: #f8f9fa; /* Light text color */
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4 mb-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 id="main-title" class="display-5">Quiz Loader</h1>
+            <!-- Dark Mode Toggle Button -->
+            <button id="dark-mode-toggle" class="btn btn-outline-secondary">
+                <i class="bi bi-moon"></i> Dark Mode
+            </button>
+        </div>
+
+        <!-- Alert Container for Errors/Info -->
+        <div id="alert-container" class="mb-3"></div>
+
+        <!-- File Loader Section -->
+        <div id="file-loader-section" class="text-center mb-4 rounded">
+            <label for="quiz-file-input" id="loader-prompt" class="form-label fs-5">
+                <i class="bi bi-file-earmark-arrow-up fs-1 d-block mb-2"></i>
+                Choose a Quiz JSON File
+            </label>
+            <p class="text-muted small">(Or drag & drop it here)</p>
+            <input class="form-control d-none" type="file" id="quiz-file-input" accept=".json,application/json">
+            <div id="loading-spinner" class="mt-3" style="display: none;">
+                <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Loading...</span>
+                </div>
+                <p class="text-muted mt-1">Loading file...</p>
+            </div>
+        </div>
+
+        <!-- Quiz Form -->
+        <form id="quiz-form">
+            <h2 id="quiz-title" class="text-center mb-4"></h2>
+            <p id="loaded-filename" class="text-center text-muted small mb-4"></p>
+            <div id="questions-container" class="mb-4">
+                <!-- Questions will be loaded here -->
+            </div>
+            <div id="submit-button-container" class="text-center">
+                <button type="submit" class="btn btn-primary btn-lg px-5">Submit Answers</button>
+            </div>
+        </form>
+
+        <!-- Results Area -->
+        <div id="results-container" class="mt-5 p-4 rounded bg-light shadow-sm">
+            <h2 class="text-center mb-3">Quiz Results</h2>
+            <div id="score" class="alert alert-info fs-4 text-center" role="alert">
+                Calculating score...
+            </div>
+            <div class="text-center mt-4">
+                <p class="mb-1">Review your answers below:</p>
+                <p class="small text-muted">
+                    <i class="bi bi-check-circle-fill text-success feedback-icon"></i> Correct Answer    
+                    <i class="bi bi-x-circle-fill text-danger feedback-icon"></i> Your Incorrect Choice
+                </p>
+                <button id="reset-button" type="button" class="btn btn-secondary mt-3 px-4">
+                    <i class="bi bi-arrow-repeat"></i> Load Another Quiz
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+    <!-- Embedded JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const darkModeToggle = document.getElementById('dark-mode-toggle');
+            const body = document.body;
+
+            // Toggle Dark Mode
+            darkModeToggle.addEventListener('click', () => {
+                body.classList.toggle('dark-mode');
+                const isDarkMode = body.classList.contains('dark-mode');
+                darkModeToggle.innerHTML = isDarkMode
+                    ? '<i class="bi bi-sun"></i> Light Mode'
+                    : '<i class="bi bi-moon"></i> Dark Mode';
+            });
+
+            const SHOW_ANSWER_EXPLANATION = true;
+            // DOM Elements
+            const mainTitle = document.getElementById('main-title');
+            const fileInput = document.getElementById('quiz-file-input');
+            const fileLoaderSection = document.getElementById('file-loader-section');
+            const loaderPrompt = document.getElementById('loader-prompt');
+            const loadingSpinner = document.getElementById('loading-spinner');
+            const alertContainer = document.getElementById('alert-container');
+            
+            const quizForm = document.getElementById('quiz-form');
+            const quizTitle = document.getElementById('quiz-title');
+            const loadedFilename = document.getElementById('loaded-filename');
+            const questionsContainer = document.getElementById('questions-container');
+            const submitButtonContainer = document.getElementById('submit-button-container');
+            
+            const resultsContainer = document.getElementById('results-container');
+            const scoreElement = document.getElementById('score');
+            const resetButton = document.getElementById('reset-button');
+            
+
+            let quizData = null; // To store the loaded quiz data
+            
+            // --- Utility Functions ---
+            function displayAlert(message, type = 'danger') {
+                alertContainer.innerHTML = `
+                    <div class="alert alert-${type} alert-dismissible fade show" role="alert">
+                        <i class="bi ${type === 'danger' ? 'bi-exclamation-triangle-fill' : (type === 'success' ? 'bi-check-circle-fill' : 'bi-info-fill')} me-2"></i>
+                        ${message}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>`;
+                alertContainer.style.display = 'block';
+                 // Scroll to the alert if it's an error
+                 if(type === 'danger') {
+                    alertContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                 }
+            }
+            
+            function clearAlert() {
+                alertContainer.innerHTML = '';
+                alertContainer.style.display = 'none';
+            }
+            
+            function showLoading(show = true) {
+                loadingSpinner.style.display = show ? 'block' : 'none';
+                loaderPrompt.style.display = show ? 'none' : 'block'; // Hide prompt text while loading
+                 fileInput.disabled = show; // Prevent selecting another file while one is loading
+            }
+            
+             function resetUI() {
+                 mainTitle.textContent = 'Quiz Loader';
+                 quizTitle.textContent = '';
+                 loadedFilename.textContent = '';
+                 quizData = null;
+                 questionsContainer.innerHTML = ''; // Clear previous questions
+                 clearAlert();
+                 showLoading(false); // Ensure spinner is hidden
+            
+                 // Reset file input
+                 fileInput.value = ''; // Important to allow reloading the same file
+                 fileInput.disabled = false;
+            
+                 // Reset visibility
+                 fileLoaderSection.style.display = 'block';
+                 quizForm.style.display = 'none';
+                 resultsContainer.style.display = 'none';
+                 submitButtonContainer.style.display = 'block'; // Ensure submit is ready for next quiz
+            
+                 // Optional: Scroll back to top/loader
+                 fileLoaderSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+             }
+            
+             function validateQuizData(data) {
+                if (!data || typeof data !== 'object') throw new Error("Invalid file content: Not a JSON object.");
+                if (!data.courseName || typeof data.courseName !== 'string' || data.courseName.trim() === '') throw new Error("Invalid JSON: Missing or empty 'courseName'.");
+                if (!Array.isArray(data.questions)) throw new Error("Invalid JSON: Missing 'questions' array.");
+                if (data.questions.length === 0) throw new Error("Invalid JSON: 'questions' array cannot be empty.");
+            
+                data.questions.forEach((q, index) => {
+                    const qNum = index + 1;
+                    if (!q || typeof q !== 'object') throw new Error(`Invalid question data at index ${index} (Question ${qNum}): Not an object.`);
+                    if (!q.questionText || typeof q.questionText !== 'string' || q.questionText.trim() === '') throw new Error(`Invalid Question ${qNum}: Missing or empty 'questionText'.`);
+                    if (!q.options || typeof q.options !== 'object') throw new Error(`Invalid Question ${qNum}: Missing 'options' object.`);
+                    const optionKeys = Object.keys(q.options);
+                    if (optionKeys.length < 2) throw new Error(`Invalid Question ${qNum}: Must have at least 2 options.`); // Usually 4
+                    optionKeys.forEach(key => {
+                        if (typeof q.options[key] !== 'string' || q.options[key].trim() === '') throw new Error(`Invalid Question ${qNum}, Option ${key}: Option text is missing or empty.`);
+                    });
+                    if (!q.correctAnswer || typeof q.correctAnswer !== 'string' || !q.options.hasOwnProperty(q.correctAnswer)) throw new Error(`Invalid Question ${qNum}: 'correctAnswer' is missing, invalid, or does not match an option key.`);
+                    // Assign question number if missing (optional, good practice)
+                    if (!q.questionNumber) {
+                        q.questionNumber = qNum;
+                    }
+                });
+                // If validation passed
+                return true;
+             }
+            
+            
+            // --- Event Listeners ---
+            
+            // File Input Trigger & Handling
+            fileInput.addEventListener('change', (event) => {
+                const file = event.target.files[0];
+                if (file) handleFile(file);
+            });
+            
+            // Drag and Drop Handling
+            fileLoaderSection.addEventListener('dragover', (event) => {
+                event.preventDefault();
+                fileLoaderSection.classList.add('dragover');
+            });
+            fileLoaderSection.addEventListener('dragleave', () => {
+                fileLoaderSection.classList.remove('dragover');
+            });
+            fileLoaderSection.addEventListener('drop', (event) => {
+                event.preventDefault();
+                fileLoaderSection.classList.remove('dragover');
+                const file = event.dataTransfer.files[0];
+                if (file) handleFile(file);
+            });
+            
+            // Reset Button
+             resetButton.addEventListener('click', resetUI);
+            
+            // Form Submission
+            quizForm.addEventListener('submit', handleQuizSubmit);
+            
+            
+            // --- Core Logic Functions ---
+            
+            function handleFile(file) {
+                clearAlert();
+                showLoading(true);
+            
+                if (!file.type || (!file.type.includes('json') && !file.name.toLowerCase().endsWith('.json'))) {
+                   displayAlert(`Invalid file type. Please select a JSON file (.json). Selected type: '${file.type || 'unknown'}'`);
+                   showLoading(false);
+                   fileInput.value = ''; // Reset input
+                   return;
+                }
+            
+                const reader = new FileReader();
+            
+                reader.onload = (e) => {
+                    try {
+                        const parsedData = JSON.parse(e.target.result);
+                        validateQuizData(parsedData); // Will throw error if invalid
+            
+                        // ** Success **
+                        quizData = parsedData; // Store the valid data
+                        mainTitle.textContent = "Quiz"; // Change main title
+                        quizTitle.textContent = quizData.courseName;
+                        loadedFilename.textContent = `File: ${file.name}`;
+                        populateQuestions(); // Build the quiz UI
+            
+                        fileLoaderSection.style.display = 'none'; // Hide loader
+                        quizForm.style.display = 'block'; // Show quiz form
+                        displayAlert(`Quiz "${quizData.courseName}" loaded successfully with ${quizData.questions.length} questions.`, 'success');
+                        quizForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            
+            
+                    } catch (error) {
+                        console.error("JSON Processing Error:", error);
+                        displayAlert(`Error processing quiz file '${file.name}': ${error.message}. Please check the file content and structure.`);
+                        fileInput.value = ''; // Reset input
+                    } finally {
+                         showLoading(false); // Hide spinner regardless of outcome
+                    }
+                };
+            
+                reader.onerror = (e) => {
+                     console.error("File Reading Error:", e);
+                     displayAlert(`Error reading the file '${file.name}'.`);
+                     showLoading(false);
+                     fileInput.value = ''; // Reset input
+                };
+            
+                reader.readAsText(file); // Start reading the file
+            }
+            
+            function populateQuestions() {
+                if (!quizData) return;
+                questionsContainer.innerHTML = ''; // Clear previous content
+            
+                quizData.questions.forEach((q, index) => {
+                    const questionIndex = index;
+                    const questionNumber = q.questionNumber || (index + 1);
+            
+                    const questionCard = document.createElement('div');
+                    questionCard.classList.add('card', 'mb-3', 'shadow-sm');
+                    questionCard.id = `question-card-${questionIndex}`;
+            
+                    const cardBody = document.createElement('div');
+                    cardBody.classList.add('card-body');
+            
+                    const questionText = document.createElement('p');
+                    questionText.classList.add('card-title', 'fw-bold');
+                    questionText.textContent = `${questionNumber}. ${q.questionText}`;
+                    cardBody.appendChild(questionText);
+            
+                    const optionKeys = Object.keys(q.options).sort(); // Ensure A, B, C, D order if possible
+            
+                    optionKeys.forEach(optionKey => {
+                         const optionValue = q.options[optionKey];
+                         const optionId = `q${questionIndex}-option${optionKey}`;
+            
+                         const optionDiv = document.createElement('div');
+                         optionDiv.classList.add('form-check', 'mb-2'); // Add margin between options
+            
+                         const radioInput = document.createElement('input');
+                         radioInput.classList.add('form-check-input');
+                         radioInput.type = 'radio';
+                         radioInput.name = `question-${questionIndex}`;
+                         radioInput.id = optionId;
+                         radioInput.value = optionKey;
+                         radioInput.required = true; // Basic validation
+            
+                         const radioLabel = document.createElement('label');
+                         radioLabel.classList.add('form-check-label');
+                         radioLabel.htmlFor = optionId;
+                         radioLabel.textContent = `${optionKey}. ${optionValue}`;
+            
+                         optionDiv.appendChild(radioInput);
+                         optionDiv.appendChild(radioLabel);
+                         cardBody.appendChild(optionDiv);
+                    });
+            
+                    questionCard.appendChild(cardBody);
+                    questionsContainer.appendChild(questionCard);
+                });
+            }
+            
+            function handleQuizSubmit(event) {
+                event.preventDefault();
+                if (!quizData) return;
+            
+                clearAlert(); // Clear any previous alerts (like the success message)
+                let score = 0;
+                const totalQuestions = quizData.questions.length;
+            
+                quizData.questions.forEach((q, index) => {
+                    score += processQuestionFeedback(index);
+                });
+            
+                // Display final score
+                const percentage = totalQuestions > 0 ? ((score / totalQuestions) * 100).toFixed(1) : 0;
+                scoreElement.textContent = `Your Score: ${score} out of ${totalQuestions} (${percentage}%)`;
+                scoreElement.className = 'alert fs-4 text-center'; // Reset classes before adding new one
+                 if (percentage >= 80) scoreElement.classList.add('alert-success');
+                 else if (percentage >= 50) scoreElement.classList.add('alert-warning');
+                 else scoreElement.classList.add('alert-danger');
+            
+                // Show results area, hide submit button
+                resultsContainer.style.display = 'block';
+                submitButtonContainer.style.display = 'none';
+            
+                // Scroll to results smoothly
+                resultsContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+            
+            function processQuestionFeedback(questionIndex) {
+                const q = quizData.questions[questionIndex];
+                const correctAnswer = q.correctAnswer;
+                const questionCard = document.getElementById(`question-card-${questionIndex}`);
+                if (!questionCard) return 0; // Should not happen
+
+                const radioButtons = questionCard.querySelectorAll(`input[name="question-${questionIndex}"]`);
+                const selectedOptionInput = questionCard.querySelector(`input[name="question-${questionIndex}"]:checked`);
+                const userAnswer = selectedOptionInput ? selectedOptionInput.value : null;
+                let isCorrect = false;
+
+                // Reset borders first
+                questionCard.classList.remove('border-success', 'border-danger', 'border-warning');
+
+                // Disable options and provide visual feedback
+                radioButtons.forEach(radio => {
+                    radio.disabled = true;
+                    const optionKey = radio.value;
+                    const label = questionCard.querySelector(`label[for="${radio.id}"]`);
+                    if (!label) return;
+
+                     // Clear previous feedback spans if any
+                     const existingIcons = label.querySelectorAll('.feedback-icon');
+                     existingIcons.forEach(icon => icon.remove());
+                     // Reset text styling by getting original text and reapplying
+                     const originalText = label.textContent;
+                     label.innerHTML = ''; // Clear label
+                     const labelTextSpan = document.createElement('span');
+                     labelTextSpan.textContent = originalText;
+                     label.appendChild(labelTextSpan); // Re-add text in a span
+
+                    // Add checkmark icon for the CORRECT answer
+                    if (optionKey === correctAnswer) {
+                        labelTextSpan.classList.add('correct-answer-text');
+                        const correctIcon = document.createElement('i');
+                        correctIcon.className = 'bi bi-check-circle-fill text-success feedback-icon';
+                        label.appendChild(correctIcon);
+                    }
+
+                    // If user selected this option AND it was WRONG
+                    if (optionKey === userAnswer && userAnswer !== correctAnswer) {
+                        labelTextSpan.classList.add('incorrect-user-answer-text');
+                        const incorrectIcon = document.createElement('i');
+                        incorrectIcon.className = 'bi bi-x-circle-fill text-danger feedback-icon';
+                        label.appendChild(incorrectIcon);
+                    }
+                });
+
+                // Update score and card border
+                if (userAnswer === correctAnswer) {
+                    isCorrect = true;
+                    questionCard.classList.add('border-success', 'border-3'); // Thicker border
+                } else if (userAnswer) {
+                    questionCard.classList.add('border-danger', 'border-3');
+                } else {
+                    questionCard.classList.add('border-warning', 'border-3'); // Unanswered
+                }
+
+                // Display answer explanation if available and configured
+                if (SHOW_ANSWER_EXPLANATION && q.answer_explanation) {
+                    let explanationDiv = questionCard.querySelector('.answer-explanation');
+                    if (!explanationDiv) { // Create if it doesn't exist
+                        explanationDiv = document.createElement('div');
+                        explanationDiv.classList.add('answer-explanation', 'mt-3', 'p-3', 'rounded', 'bg-light', 'small');
+                        questionCard.querySelector('.card-body').appendChild(explanationDiv);
+                    }
+                    // Add dark mode styling if body has dark-mode class
+                    if (body.classList.contains('dark-mode')) {
+                        explanationDiv.classList.remove('bg-light');
+                        explanationDiv.classList.add('bg-secondary', 'text-light');
+                    } else {
+                        explanationDiv.classList.remove('bg-secondary', 'text-light');
+                        explanationDiv.classList.add('bg-light');
+                    }
+                    explanationDiv.innerHTML = `<i class="bi bi-info-circle me-1"></i> <strong>Explanation:</strong> ${q.answer_explanation}`;
+                }
+
+                return isCorrect ? 1 : 0; // Return 1 if correct, 0 otherwise
+            }
+            
+            // --- Initial Setup ---
+             resetUI(); // Ensure clean initial state when script loads
+        });
+    </script>
+</body>
+</html>

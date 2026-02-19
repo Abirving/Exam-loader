@@ -1,0 +1,1207 @@
+{
+  "courseName": "Data Communication and Computer Networks",
+  "theme": "Networking & Security",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "A company requires a network topology where every device connects to every other device to ensure maximum reliability. If they have 6 computers, how many cables are needed?",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "15",
+        "D": "30"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Mesh topology formula is n(n-1)/2. For 6 computers: 6(5)/2 = 15 links."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Which transmission mode allows data to flow in both directions simultaneously, similar to a telephone conversation?",
+      "options": {
+        "A": "Simplex",
+        "B": "Half-Duplex",
+        "C": "Full-Duplex",
+        "D": "Multiplex"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Full-Duplex allows simultaneous two-way communication. Half-duplex is two-way but one at a time (like walkie-talkies)."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "In a packet-switched network, which statement is TRUE regarding the path of data?",
+      "options": {
+        "A": "A dedicated physical path is established before transmission.",
+        "B": "All packets follow the exact same route.",
+        "C": "Packets may take different routes and arrive out of order.",
+        "D": "Bandwidth is reserved in advance."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Packet switching routes packets independently based on network conditions; Circuit switching (A) reserves a dedicated path."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "A signal traveling through a medium loses energy due to resistance. This impairment is known as:",
+      "options": {
+        "A": "Noise",
+        "B": "Attenuation",
+        "C": "Distortion",
+        "D": "Jitter"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Attenuation is the loss of energy/strength of a signal as it travels."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Which layer of the OSI model allows two systems to exchange data by managing synchronization points and dialog control?",
+      "options": {
+        "A": "Transport",
+        "B": "Session",
+        "C": "Application",
+        "D": "Presentation"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Session layer manages the dialog (start/stop) and synchronization (checkpoints)."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "A user reports that they cannot access a website by name (www.google.com) but can access it by IP address. Which protocol is likely failing?",
+      "options": {
+        "A": "DHCP",
+        "B": "SMTP",
+        "C": "DNS",
+        "D": "ARP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "DNS (Domain Name System) is responsible for resolving Hostnames to IP addresses."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Which protocol is responsible for automatically assigning IP addresses, Subnet Masks, and Default Gateways to clients?",
+      "options": {
+        "A": "DNS",
+        "B": "ARP",
+        "C": "DHCP",
+        "D": "RARP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "DHCP (Dynamic Host Configuration Protocol) automates IP configuration assignment."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "You are configuring a firewall to allow secure web traffic. Which port must be opened?",
+      "options": {
+        "A": "80",
+        "B": "21",
+        "C": "443",
+        "D": "25"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "HTTPS (Secure Web) uses port 443. HTTP uses 80."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "The Presentation Layer is responsible for which of the following functions?",
+      "options": {
+        "A": "Path selection",
+        "B": "Data Encryption and Compression",
+        "C": "Flow Control",
+        "D": "Logical Addressing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Presentation layer handles syntax/semantics, including Encryption, Decryption, and Compression."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Which protocol is used for uploading files to a server and operates on TCP ports 20 and 21?",
+      "options": {
+        "A": "HTTP",
+        "B": "TFTP",
+        "C": "FTP",
+        "D": "SMTP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "FTP (File Transfer Protocol) uses port 21 for Control and 20 for Data."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which field in the TCP header is used to reassemble segments into the correct order at the destination?",
+      "options": {
+        "A": "Port Number",
+        "B": "Sequence Number",
+        "C": "Checksum",
+        "D": "Window Size"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Sequence Numbers track the order of packets to allow reassembly of out-of-order deliveries."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "A developer is creating a real-time video streaming application where speed is more critical than guaranteed delivery. Which transport protocol should be used?",
+      "options": {
+        "A": "TCP",
+        "B": "UDP",
+        "C": "IP",
+        "D": "HTTP"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "UDP is connectionless and low-overhead, making it ideal for real-time apps where dropping a frame is better than buffering."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "During a TCP connection establishment (Three-Way Handshake), what is the correct order of flags exchanged?",
+      "options": {
+        "A": "SYN, ACK, SYN-ACK",
+        "B": "SYN, SYN-ACK, ACK",
+        "C": "ACK, SYN, SYN-ACK",
+        "D": "SYN, SYN, ACK"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The client sends SYN, server responds with SYN-ACK, client responds with ACK."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "What is the primary purpose of 'Flow Control' in the Transport Layer?",
+      "options": {
+        "A": "To determine the fastest path to the destination.",
+        "B": "To prevent the sender from overwhelming the receiver.",
+        "C": "To detect bit errors in the frame.",
+        "D": "To encrypt the data payload."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Flow control matches the sender's rate to the receiver's processing speed."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "If a host has multiple applications running (e.g., Web browser and Email), how does the Transport layer distinguish between them?",
+      "options": {
+        "A": "IP Address",
+        "B": "MAC Address",
+        "C": "Port Number",
+        "D": "Process ID"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Port numbers are used to multiplex/demultiplex data to specific applications/services."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "A network administrator is given the IP block 192.168.10.0/26. How many useful host IP addresses are available in this subnet?",
+      "options": {
+        "A": "64",
+        "B": "62",
+        "C": "32",
+        "D": "30"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "/26 leaves 6 bits for hosts (32-26=6). 2^6 = 64. Usable hosts = 64 - 2 = 62."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Which of the following is a valid Class C private IP address?",
+      "options": {
+        "A": "10.5.5.1",
+        "B": "172.16.0.5",
+        "C": "192.168.1.50",
+        "D": "200.100.50.1"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Class C private range is 192.168.0.0 to 192.168.255.255. 10.x is Class A, 172.16 is Class B."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "You need to create subnets that support at least 25 hosts each. Which subnet mask is the most efficient?",
+      "options": {
+        "A": "/25",
+        "B": "/26",
+        "C": "/27",
+        "D": "/28"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "/27 leaves 5 host bits. 2^5 - 2 = 30 hosts. /28 gives only 14 hosts (too small). /26 gives 62 (wasteful)."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Given the IP address 172.16.10.22 with subnet mask 255.255.255.240 (/28), what is the Network ID?",
+      "options": {
+        "A": "172.16.10.0",
+        "B": "172.16.10.16",
+        "C": "172.16.10.20",
+        "D": "172.16.10.32"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Block size for /28 is 16. Multiples of 16 are 0, 16, 32. IP .22 falls in the .16 network."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Which protocol allows a computer to determine the MAC address of a device when it only knows the IP address?",
+      "options": {
+        "A": "RARP",
+        "B": "DNS",
+        "C": "DHCP",
+        "D": "ARP"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "ARP (Address Resolution Protocol) resolves IP to MAC."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "What is the function of the 'Default Gateway'?",
+      "options": {
+        "A": "It assigns IP addresses to clients.",
+        "B": "It routes packets to networks outside the local LAN.",
+        "C": "It translates domain names to IPs.",
+        "D": "It prevents collisions on the network."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Default Gateway (usually a router) is the exit point for traffic destined for remote networks/Internet."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Which ICMP message type is sent when a router cannot deliver a packet to its destination?",
+      "options": {
+        "A": "Echo Request",
+        "B": "Destination Unreachable",
+        "C": "Time Exceeded",
+        "D": "Redirect"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Destination Unreachable (Type 3) is sent when the packet can't get to the target."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "In IPv6, how many bits are used for the address?",
+      "options": {
+        "A": "32",
+        "B": "64",
+        "C": "96",
+        "D": "128"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "IPv6 uses 128-bit addressing (hexadecimal)."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Which device separates a Broadcast Domain?",
+      "options": {
+        "A": "Hub",
+        "B": "Switch",
+        "C": "Repeater",
+        "D": "Router"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Routers block broadcasts. Hubs and Switches (by default) forward broadcasts."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "NAT (Network Address Translation) is primarily used to:",
+      "options": {
+        "A": "Encrypt traffic.",
+        "B": "Conserve public IPv4 addresses.",
+        "C": "Speed up routing.",
+        "D": "Convert IPv4 to IPv6."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "NAT maps many private IPs to one/few public IPs to solve address depletion."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Which MAC address is a Broadcast MAC address?",
+      "options": {
+        "A": "00:00:00:00:00:00",
+        "B": "FF:FF:FF:FF:FF:FF",
+        "C": "192.168.1.255",
+        "D": "AA:BB:CC:DD:EE:FF"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "All Fs in hex represents the Layer 2 broadcast address."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "CSMA/CD is the access method used for:",
+      "options": {
+        "A": "Wireless LANs (802.11)",
+        "B": "Wired Ethernet (802.3)",
+        "C": "Bluetooth",
+        "D": "Fiber Optic rings"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "CSMA/Collision Detection is for wired; CSMA/Collision Avoidance is for wireless."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Which device operates at Layer 1 (Physical) and simply repeats signals to all ports (broadcasting)?",
+      "options": {
+        "A": "Router",
+        "B": "Switch",
+        "C": "Hub",
+        "D": "Bridge"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Hubs are 'dumb' devices that repeat signals to all ports without looking at addresses."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "In the T-568B wiring standard, which color is on Pin 1?",
+      "options": {
+        "A": "White/Green",
+        "B": "Green",
+        "C": "White/Orange",
+        "D": "Orange"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "T-568B order starts with White/Orange, Orange, White/Green..."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Which Data Link sublayer is responsible for identifying the Network layer protocol (encapsulation)?",
+      "options": {
+        "A": "MAC",
+        "B": "LLC",
+        "C": "PHY",
+        "D": "CRC"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Logical Link Control (LLC) handles upper-layer protocol identification. MAC handles addressing."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Which command is used to check the full TCP/IP configuration (IP, Mask, Gateway, DNS, MAC) on a Windows PC?",
+      "options": {
+        "A": "ipconfig",
+        "B": "ifconfig",
+        "C": "ipconfig /all",
+        "D": "show ip interface brief"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "'ipconfig' shows basic info; '/all' is required for MAC and DNS details."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "You want to trace the path a packet takes to reach 'www.facebook.com'. Which command do you use?",
+      "options": {
+        "A": "ping",
+        "B": "tracert",
+        "C": "nslookup",
+        "D": "netstat"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "tracert (Trace Route) shows every hop/router along the path."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "To connect a PC directly to another PC (Like devices) without a switch, which cable type is required (historically)?",
+      "options": {
+        "A": "Straight-through",
+        "B": "Crossover",
+        "C": "Rollover",
+        "D": "Coaxial"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Like devices (PC to PC, Switch to Switch) require Crossover cables. Different devices use Straight-through."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "In Cisco Packet Tracer, which mode allows you to inspect packets hop-by-hop to visualize PDU details?",
+      "options": {
+        "A": "Realtime Mode",
+        "B": "Simulation Mode",
+        "C": "Physical Mode",
+        "D": "CLI Mode"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Simulation mode allows you to pause time and inspect packets at every step."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "When configuring a Router interface, what must be done to make the port functional?",
+      "options": {
+        "A": "Set the bandwidth.",
+        "B": "Assign a MAC address.",
+        "C": "Execute the 'no shutdown' command.",
+        "D": "Configure DHCP."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Router ports are down by default; 'no shutdown' brings them up."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "What is the primary function of the Data Link Layer?",
+      "options": {
+        "A": "End-to-end delivery",
+        "B": "Routing",
+        "C": "Node-to-node delivery (Framing)",
+        "D": "Dialog control"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Data Link layer moves data between adjacent nodes (hop-to-hop) via Frames."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "A Cyclic Redundancy Check (CRC) is used for:",
+      "options": {
+        "A": "Flow Control",
+        "B": "Error Detection",
+        "C": "Encryption",
+        "D": "Addressing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "CRC is a mathematical calculation added to the trailer to detect if data was corrupted."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Which type of twisted pair cable has a foil shield to reduce electromagnetic interference (EMI)?",
+      "options": {
+        "A": "UTP",
+        "B": "STP",
+        "C": "Coaxial",
+        "D": "Fiber"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "STP stands for Shielded Twisted Pair."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Which networking device builds a table mapping MAC addresses to specific ports?",
+      "options": {
+        "A": "Hub",
+        "B": "Repeater",
+        "C": "Switch",
+        "D": "Amplifier"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Switches learn MAC addresses to forward data only to the specific destination port."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "The physical address of a network card (NIC) is burned into the:",
+      "options": {
+        "A": "RAM",
+        "B": "Hard Drive",
+        "C": "ROM",
+        "D": "CPU"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "MAC addresses are permanent and stored in the Read-Only Memory (ROM) of the NIC."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "In the IP address 192.168.1.0/24, what does the '/24' represent?",
+      "options": {
+        "A": "The number of host bits",
+        "B": "The Prefix Length (Network bits)",
+        "C": "The Broadcast address",
+        "D": "The number of subnets"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Slash notation (CIDR) indicates the number of bits turned on in the subnet mask."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "Which protocol is connection-oriented and guarantees delivery?",
+      "options": {
+        "A": "UDP",
+        "B": "IP",
+        "C": "TCP",
+        "D": "Ethernet"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "TCP ensures reliability via acknowledgments and retransmissions."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "If a computer sends a packet to 127.0.0.1, where does the packet go?",
+      "options": {
+        "A": "To the default gateway",
+        "B": "To the local DNS server",
+        "C": "Loopback (to itself)",
+        "D": "Broadcast to LAN"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "127.0.0.0/8 is the loopback range used for testing the local stack."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "Which layer of the OSI model deals with bits?",
+      "options": {
+        "A": "Data Link",
+        "B": "Physical",
+        "C": "Network",
+        "D": "Transport"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Physical layer transmits raw bits (0s and 1s) over the medium."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "Which command in Windows converts a domain name to an IP address?",
+      "options": {
+        "A": "ipconfig",
+        "B": "nslookup",
+        "C": "route",
+        "D": "arp"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "nslookup queries the DNS server to resolve names."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "What is the decimal equivalent of the binary number 10101000?",
+      "options": {
+        "A": "168",
+        "B": "192",
+        "C": "128",
+        "D": "100"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "128 + 32 + 8 = 168."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "Which class of IP address is 224.0.0.5?",
+      "options": {
+        "A": "Class A",
+        "B": "Class B",
+        "C": "Class C",
+        "D": "Class D (Multicast)"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Class D (224-239) is reserved for Multicasting."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "Which component of a URL identifies the protocol? (e.g., http://www.google.com)",
+      "options": {
+        "A": "www",
+        "B": "google",
+        "C": "http",
+        "D": "com"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "HTTP is the protocol/scheme used to access the resource."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "A router decides where to send a packet based on the:",
+      "options": {
+        "A": "Destination MAC address",
+        "B": "Destination IP address",
+        "C": "Source IP address",
+        "D": "Source MAC address"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Routing tables use Destination IP addresses to determine the next hop."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "Which layer of the TCP/IP model corresponds to the OSI Session, Presentation, and Application layers combined?",
+      "options": {
+        "A": "Network Access",
+        "B": "Internet",
+        "C": "Transport",
+        "D": "Application"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "The TCP/IP Application layer condenses the top three OSI layers."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "What is the purpose of the 'Time to Live' (TTL) field in an IP packet?",
+      "options": {
+        "A": "To timestamp the packet",
+        "B": "To prevent packets from looping endlessly",
+        "C": "To measure bandwidth",
+        "D": "To encrypt data"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "TTL is decremented by each router; if it hits 0, the packet is discarded to prevent loops."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "Which type of communication involves one sender and multiple specific receivers?",
+      "options": {
+        "A": "Unicast",
+        "B": "Broadcast",
+        "C": "Multicast",
+        "D": "Anycast"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Multicast targets a specific group of subscribed hosts."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "What happens in a Half-Duplex Ethernet network if two devices transmit at the exact same time?",
+      "options": {
+        "A": "Throughput doubles",
+        "B": "A Collision occurs",
+        "C": "The router buffers the data",
+        "D": "Priority queuing takes over"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In shared media (half-duplex), simultaneous transmission causes a collision."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "Which command displays the ARP table on a Windows machine?",
+      "options": {
+        "A": "arp -a",
+        "B": "show arp",
+        "C": "getmac",
+        "D": "ipconfig /arp"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "'arp -a' lists the current IP-to-MAC mappings."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "The protocol used to send email is:",
+      "options": {
+        "A": "POP3",
+        "B": "IMAP",
+        "C": "SMTP",
+        "D": "HTTP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "SMTP (Simple Mail Transfer Protocol) sends mail. POP3/IMAP receive it."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "A switch operates primarily at which OSI layer?",
+      "options": {
+        "A": "Layer 1",
+        "B": "Layer 2",
+        "C": "Layer 3",
+        "D": "Layer 4"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Switches use MAC addresses, which are Layer 2 (Data Link) identifiers."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "The process of adding headers to data as it moves down the OSI layers is called:",
+      "options": {
+        "A": "Decapsulation",
+        "B": "Encapsulation",
+        "C": "Segmentation",
+        "D": "Modulation"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Encapsulation wraps data with protocol information at each layer."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "Which of the following is NOT a private IP address?",
+      "options": {
+        "A": "10.0.0.1",
+        "B": "192.168.1.1",
+        "C": "172.16.0.1",
+        "D": "8.8.8.8"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "8.8.8.8 is a public IP (Google DNS). The others are RFC 1918 private ranges."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "What does a Subnet Mask of 255.255.255.0 indicate?",
+      "options": {
+        "A": "The first 16 bits are the network",
+        "B": "The first 24 bits are the network",
+        "C": "The network can hold 65,000 hosts",
+        "D": "It is a Class B network"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "255.255.255.0 is /24, meaning the first 24 bits identify the network."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "Which wireless technology uses CSMA/CA?",
+      "options": {
+        "A": "Ethernet",
+        "B": "Wi-Fi (802.11)",
+        "C": "Token Ring",
+        "D": "FDDI"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Wireless cannot detect collisions effectively, so it uses Collision Avoidance (CA)."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "Which protocol is used to manage and monitor network devices (routers, switches)?",
+      "options": {
+        "A": "SMTP",
+        "B": "SNMP",
+        "C": "FTP",
+        "D": "DHCP"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SNMP (Simple Network Management Protocol) is used for monitoring."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "Fiber optic cables transmit data using:",
+      "options": {
+        "A": "Electrical pulses",
+        "B": "Radio waves",
+        "C": "Light pulses",
+        "D": "Sound waves"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Fiber uses light (LED/Laser), making it immune to electrical interference."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "What is the PDU (Protocol Data Unit) at the Transport Layer called?",
+      "options": {
+        "A": "Frame",
+        "B": "Packet",
+        "C": "Segment",
+        "D": "Bit"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Layer 4 PDU is a Segment (TCP) or Datagram (UDP)."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "Which layer is responsible for logical addressing (IP)?",
+      "options": {
+        "A": "Data Link",
+        "B": "Network",
+        "C": "Transport",
+        "D": "Session"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Network Layer (Layer 3) handles IP addressing and routing."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "A logical topology that uses tokens to control access is:",
+      "options": {
+        "A": "Bus",
+        "B": "Star",
+        "C": "Ring",
+        "D": "Mesh"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Token Ring passes a token; only the holder can transmit."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "Which device is required to connect a LAN to the Internet (WAN)?",
+      "options": {
+        "A": "Switch",
+        "B": "Hub",
+        "C": "Router",
+        "D": "Repeater"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Routers connect different networks (LAN to WAN)."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "Which port does Telnet use?",
+      "options": {
+        "A": "22",
+        "B": "23",
+        "C": "25",
+        "D": "110"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Telnet uses port 23 (Unencrypted). SSH uses port 22 (Encrypted)."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "What is the result of the boolean operation: 1 AND 0?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "Null",
+        "D": "True"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "AND requires both bits to be 1 to result in 1."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "Which IPv4 class provides the largest number of hosts per network?",
+      "options": {
+        "A": "Class A",
+        "B": "Class B",
+        "C": "Class C",
+        "D": "Class D"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Class A has 24 bits for hosts (16 million+)."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "The physical layout of a network is called the:",
+      "options": {
+        "A": "Protocol",
+        "B": "Topology",
+        "C": "Architecture",
+        "D": "Segment"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Topology refers to the physical or logical layout (Star, Bus, etc.)."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "Which concept allows multiple signals to travel over a single medium simultaneously?",
+      "options": {
+        "A": "Multiplexing",
+        "B": "Routing",
+        "C": "Switching",
+        "D": "Framing"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Multiplexing combines signals (e.g., FDM, TDM)."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "What does a router do with a packet if the destination network is not in its routing table and no default route exists?",
+      "options": {
+        "A": "Broadcasts it",
+        "B": "Sends it back to the source",
+        "C": "Discards/Drops it",
+        "D": "Holds it in memory"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Routers drop packets they don't know how to route (and send ICMP Unreachable)."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "Which cable type is used to connect a Switch to a Router?",
+      "options": {
+        "A": "Crossover",
+        "B": "Straight-through",
+        "C": "Rollover",
+        "D": "Console"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Switch and Router are 'unlike' devices (Layer 2 vs Layer 3), so Straight-through is used."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "Which protocol provides secure encrypted remote login?",
+      "options": {
+        "A": "Telnet",
+        "B": "SSH",
+        "C": "FTP",
+        "D": "HTTP"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SSH (Secure Shell) encrypts the session, unlike Telnet."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "Jitter refers to:",
+      "options": {
+        "A": "Signal strength loss",
+        "B": "Variation in packet arrival time",
+        "C": "Data corruption",
+        "D": "Bandwidth speed"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Jitter is the variance/inconsistency in delay."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "Which layer is responsible for check-pointing and recovery?",
+      "options": {
+        "A": "Transport",
+        "B": "Session",
+        "C": "Application",
+        "D": "Physical"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Session layer handles synchronization points to resume interrupted transfers."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "What is the broadcast address for the network 192.168.10.0/24?",
+      "options": {
+        "A": "192.168.10.1",
+        "B": "192.168.10.254",
+        "C": "192.168.10.255",
+        "D": "192.168.11.0"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "For /24, the last octet is all 1s (255) for broadcast."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "Which device boosts a signal to extend the network distance?",
+      "options": {
+        "A": "Repeater",
+        "B": "Bridge",
+        "C": "Gateway",
+        "D": "Firewall"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Repeaters regenerate the signal to overcome attenuation."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "Which application layer protocol uses UDP port 67 and 68?",
+      "options": {
+        "A": "DNS",
+        "B": "DHCP",
+        "C": "TFTP",
+        "D": "SNMP"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "DHCP uses 67 (Server) and 68 (Client)."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "The combination of an IP address and a Port number is called a:",
+      "options": {
+        "A": "Segment",
+        "B": "Socket",
+        "C": "Packet",
+        "D": "Session"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Socket = IP:Port (e.g., 192.168.1.5:80)."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "Which routing algorithm uses 'Hop Count' as its metric?",
+      "options": {
+        "A": "Link State",
+        "B": "Distance Vector (e.g., RIP)",
+        "C": "Path Vector",
+        "D": "Hybrid"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Distance Vector protocols like RIP use hop count to find the best path."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "What is the maximum length of a UTP cable segment?",
+      "options": {
+        "A": "50 meters",
+        "B": "100 meters",
+        "C": "200 meters",
+        "D": "500 meters"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Ethernet standards limit UTP to 100m before attenuation causes errors."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "Which type of NAT allows multiple internal hosts to share a single public IP using different ports?",
+      "options": {
+        "A": "Static NAT",
+        "B": "Dynamic NAT",
+        "C": "PAT (Port Address Translation)",
+        "D": "Bridging"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "PAT (or NAT Overload) uses ports to distinguish traffic for many internal hosts."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "Which command checks if a remote host is reachable?",
+      "options": {
+        "A": "ping",
+        "B": "ipconfig",
+        "C": "netstat",
+        "D": "nslookup"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Ping uses ICMP Echo Request to check reachability."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "The mechanism where a sender waits for an acknowledgment before sending more data is part of:",
+      "options": {
+        "A": "Encapsulation",
+        "B": "Flow Control / Reliability",
+        "C": "Routing",
+        "D": "Subnetting"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This describes the reliability and sliding window mechanisms of TCP."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "Which OSI layer translates data formats (e.g., ASCII to EBCDIC)?",
+      "options": {
+        "A": "Application",
+        "B": "Presentation",
+        "C": "Session",
+        "D": "Transport"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Presentation layer handles translation, encryption, and compression."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "What is the subnet mask for a /30 network?",
+      "options": {
+        "A": "255.255.255.0",
+        "B": "255.255.255.240",
+        "C": "255.255.255.252",
+        "D": "255.255.255.255"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "/30 = 252. It leaves 2 bits for hosts (4 - 2 = 2 hosts)."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "Which term describes the loss of signal strength as it travels down a wire?",
+      "options": {
+        "A": "Crosstalk",
+        "B": "Attenuation",
+        "C": "Latency",
+        "D": "Throughput"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Attenuation is the weakening of the signal over distance."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "Which addressing type is used by Layer 2?",
+      "options": {
+        "A": "Logical (IP)",
+        "B": "Physical (MAC)",
+        "C": "Port",
+        "D": "URL"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Layer 2 uses MAC addresses."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "Why is fiber optic preferred over copper for long distances?",
+      "options": {
+        "A": "It is cheaper.",
+        "B": "It is easier to install.",
+        "C": "It has lower attenuation and EMI immunity.",
+        "D": "It uses existing phone lines."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Fiber can go kilometers without repeating and isn't affected by magnetic noise."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "Which protocol resolves a MAC address to an IP address (Reverse of ARP)?",
+      "options": {
+        "A": "RARP",
+        "B": "DHCP",
+        "C": "DNS",
+        "D": "ICMP"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "RARP (Reverse ARP) is used by diskless workstations to find their IP."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "A connectionless protocol operating at Layer 4 is:",
+      "options": {
+        "A": "TCP",
+        "B": "IP",
+        "C": "UDP",
+        "D": "HTTP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "UDP is Transport layer (L4) and connectionless."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "In a Star topology, if the central hub fails:",
+      "options": {
+        "A": "Only one computer goes down.",
+        "B": "The entire network goes down.",
+        "C": "Data reroutes through another path.",
+        "D": "It switches to Mesh mode."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Star topology relies entirely on the central node."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "What is the PDU of Layer 3?",
+      "options": {
+        "A": "Frame",
+        "B": "Segment",
+        "C": "Packet",
+        "D": "Data"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Layer 3 (Network) uses Packets."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "How many collision domains does a 24-port Hub have?",
+      "options": {
+        "A": "1",
+        "B": "12",
+        "C": "24",
+        "D": "0"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "A Hub is a single collision domain (broadcasts everything)."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "How many collision domains does a 24-port Switch have?",
+      "options": {
+        "A": "1",
+        "B": "12",
+        "C": "24",
+        "D": "0"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "A Switch creates a separate collision domain for every port."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "Which utility shows the path and delay of packets across the Internet?",
+      "options": {
+        "A": "ping",
+        "B": "tracert",
+        "C": "ipconfig",
+        "D": "route"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Tracert (Trace Route) maps the hops."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "Subnetting allows a network administrator to:",
+      "options": {
+        "A": "Increase bandwidth.",
+        "B": "Reduce the size of broadcast domains.",
+        "C": "Eliminate the need for routers.",
+        "D": "Encrypt data."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Subnetting breaks a large network into smaller ones, containing broadcasts."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "Which protocol is used for secure file transfer?",
+      "options": {
+        "A": "FTP",
+        "B": "SFTP/SCP",
+        "C": "TFTP",
+        "D": "HTTP"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SFTP uses SSH to secure the transfer; FTP is clear text."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "What identifies a 'Class B' IP address?",
+      "options": {
+        "A": "First octet 1-126",
+        "B": "First octet 128-191",
+        "C": "First octet 192-223",
+        "D": "First octet 224-239"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Class B range is 128.0.0.0 to 191.255.0.0."
+    }
+  ]
+}

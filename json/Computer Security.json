@@ -1,0 +1,1207 @@
+{
+  "courseName": "Computer Security and Cryptography",
+  "theme": "Networking & Security",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "A system administrator implements a RAID configuration to ensure data remains accessible even if a hard drive fails. Which element of the CIA triad is this addressing?",
+      "options": {
+        "A": "Confidentiality",
+        "B": "Integrity",
+        "C": "Availability",
+        "D": "Non-repudiation"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Availability ensures that systems and data are accessible when needed. RAID provides redundancy to prevent downtime."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "An attacker intercepts a message, modifies the account number in a banking transaction, and forwards it to the bank. This is an attack on:",
+      "options": {
+        "A": "Confidentiality",
+        "B": "Integrity",
+        "C": "Availability",
+        "D": "Authenticity"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Integrity ensures data is not altered. Unauthorized modification is a direct violation of Integrity."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Which of the following is considered a passive attack?",
+      "options": {
+        "A": "Traffic Analysis",
+        "B": "Masquerade",
+        "C": "Replay",
+        "D": "Denial of Service"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Passive attacks involve listening or monitoring (like Traffic Analysis) without altering data. The others are active attacks."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "A malicious program disguises itself as a legitimate game. Once installed, it opens a port for a hacker to control the system remotely. This is a:",
+      "options": {
+        "A": "Worm",
+        "B": "Trojan Horse",
+        "C": "Virus",
+        "D": "Logic Bomb"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Trojan Horse disguises itself as useful software but contains a malicious payload (like a backdoor). It does not replicate itself."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "What is the primary difference between a Virus and a Worm?",
+      "options": {
+        "A": "A virus encrypts data; a worm deletes it.",
+        "B": "A virus requires a host program; a worm is standalone.",
+        "C": "A virus replicates across networks; a worm stays local.",
+        "D": "A virus is harmless; a worm is malicious."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Viruses need a host file/program to run and spread. Worms are standalone programs that can self-replicate across networks."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "An employee is fired. Three weeks later, the company database is automatically deleted. This was likely caused by a:",
+      "options": {
+        "A": "Rootkit",
+        "B": "Logic Bomb",
+        "C": "Spyware",
+        "D": "Worm"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Logic Bomb is malicious code that lies dormant until triggered by a specific event (like a date or an employee being removed from a payroll system)."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Which attack involves sending an overwhelming amount of traffic to a target server from multiple compromised devices (botnet)?",
+      "options": {
+        "A": "DoS",
+        "B": "DDoS",
+        "C": "Phishing",
+        "D": "SQL Injection"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Distributed Denial of Service (DDoS) uses multiple sources (distributed) to flood a target."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "A hacker performs a 'Smurf Attack.' This exploits which protocol to flood the victim?",
+      "options": {
+        "A": "TCP",
+        "B": "HTTP",
+        "C": "ICMP (Ping Broadcast)",
+        "D": "SMTP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Smurf attacks use ICMP echo requests sent to a broadcast address with a spoofed source IP (the victim's IP)."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Which term describes the weakness in a system that allows a threat to cause harm?",
+      "options": {
+        "A": "Risk",
+        "B": "Asset",
+        "C": "Vulnerability",
+        "D": "Exploit"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Vulnerability is the weakness or flaw. Threat is the potential danger. Risk is the intersection of the two."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "An attacker gathers information about a network by examining the physical items in a company's trash bin. This is called:",
+      "options": {
+        "A": "Phishing",
+        "B": "Dumpster Diving",
+        "C": "Shoulder Surfing",
+        "D": "Snooping"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Dumpster Diving is the physical act of looking through trash for sensitive information."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which cipher uses a 'sliding window' or 'shift' of the alphabet (e.g., A becomes D)?",
+      "options": {
+        "A": "Rail Fence",
+        "B": "Caesar Cipher",
+        "C": "AES",
+        "D": "RSA"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Caesar Cipher is a substitution cipher that shifts letters by a fixed number (standard is 3)."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Given the Caesar Cipher with a shift of 3, what is the ciphertext for 'ABC'?",
+      "options": {
+        "A": "XYZ",
+        "B": "BCD",
+        "C": "DEF",
+        "D": "GHI"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "A+3=D, B+3=E, C+3=F."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Which of the following is a Transposition cipher?",
+      "options": {
+        "A": "Caesar",
+        "B": "Vigenère",
+        "C": "Rail Fence",
+        "D": "Monoalphabetic"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Rail Fence rearranges the order of characters (Transposition), whereas others substitute characters."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "In a Columnar Transposition cipher with the keyword 'HACK' (3 1 2 4), which column is read first?",
+      "options": {
+        "A": "The column under H",
+        "B": "The column under A",
+        "C": "The column under C",
+        "D": "The column under K"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The columns are read based on the alphabetical order of the keyword letters or the assigned numbers. 'A' is the 1st letter alphabetically (assigned 1)."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "What is the main advantage of Symmetric encryption over Asymmetric encryption?",
+      "options": {
+        "A": "Scalability",
+        "B": "Key Distribution",
+        "C": "Speed (Computational Efficiency)",
+        "D": "Non-repudiation"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Symmetric algorithms (like AES) are significantly faster and computationally less expensive than Asymmetric algorithms (like RSA)."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Which algorithm is a Block Cipher that became the US standard replacing DES?",
+      "options": {
+        "A": "RC4",
+        "B": "RSA",
+        "C": "AES",
+        "D": "MD5"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "AES (Advanced Encryption Standard) replaced DES."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "A Stream Cipher operates by:",
+      "options": {
+        "A": "Encrypting fixed-size blocks of data.",
+        "B": "Encrypting data bit-by-bit or byte-by-byte.",
+        "C": "Using two different keys.",
+        "D": "Hashing the message first."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Stream ciphers (like RC4) encrypt continuous streams of data bit-by-bit, unlike block ciphers."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "In Public Key Infrastructure (PKI), if Alice wants to send a confidential message to Bob, she encrypts it with:",
+      "options": {
+        "A": "Alice's Public Key",
+        "B": "Alice's Private Key",
+        "C": "Bob's Public Key",
+        "D": "Bob's Private Key"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "To ensure only Bob can read it, encrypt with Bob's Public Key. Only Bob possesses the corresponding Private Key to decrypt."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "In RSA, the security relies on the computational difficulty of:",
+      "options": {
+        "A": "Discrete Logarithms",
+        "B": "Factoring large prime numbers",
+        "C": "Elliptic Curves",
+        "D": "XOR operations"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "RSA is based on the difficulty of factoring the product of two large prime numbers."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Which of the following provides Integrity but not Confidentiality?",
+      "options": {
+        "A": "AES Encryption",
+        "B": "Hashing (e.g., SHA-256)",
+        "C": "RSA Encryption",
+        "D": "Diffie-Hellman"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Hashing ensures the data hasn't changed (Integrity) but does not hide the data (Confidentiality) and is one-way."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "A Digital Signature provides:",
+      "options": {
+        "A": "Confidentiality only",
+        "B": "Availability only",
+        "C": "Authenticity, Integrity, and Non-repudiation",
+        "D": "Encryption of the entire message body"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Digital Signatures verify who sent the message (Authenticity/Non-repudiation) and that it wasn't changed (Integrity)."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "To create a Digital Signature, the sender encrypts the message digest (hash) with:",
+      "options": {
+        "A": "The Sender's Private Key",
+        "B": "The Sender's Public Key",
+        "C": "The Receiver's Public Key",
+        "D": "The Receiver's Private Key"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Signing uses the Sender's Private Key so that anyone with the Sender's Public Key can verify it."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Which attack attempts to break encryption by trying every possible key combination?",
+      "options": {
+        "A": "Brute Force",
+        "B": "Replay Attack",
+        "C": "Man-in-the-Middle",
+        "D": "Social Engineering"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Brute Force is the trial-and-error method of checking all possible keys."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "If 10 users want to communicate securely using Symmetric encryption, how many distinct keys are needed? (Formula: n(n-1)/2)",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "45",
+        "D": "90"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "10 * (10-1) / 2 = 90 / 2 = 45."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "The 'Man-in-the-Middle' attack is most effective against which key exchange protocol if no authentication is used?",
+      "options": {
+        "A": "Kerberos",
+        "B": "Diffie-Hellman",
+        "C": "RSA with Certificates",
+        "D": "PGP"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Standard Diffie-Hellman does not authenticate the participants, making it vulnerable to MITM."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Which firewall type tracks the status of a connection (e.g., SYN, SYN-ACK, ACK) to allow returning traffic?",
+      "options": {
+        "A": "Packet Filtering",
+        "B": "Stateful Inspection",
+        "C": "Circuit-level Gateway",
+        "D": "Stateless Filter"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Stateful Inspection firewalls maintain a state table to track active connections."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "Where does a 'Packet Filtering' firewall primarily operate in the OSI model?",
+      "options": {
+        "A": "Application Layer (7)",
+        "B": "Network and Transport Layers (3 & 4)",
+        "C": "Physical Layer (1)",
+        "D": "Session Layer (5)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Packet filtering looks at IP addresses (Layer 3) and Ports (Layer 4)."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "An Application Proxy Firewall is considered the most secure because:",
+      "options": {
+        "A": "It is the fastest.",
+        "B": "It breaks the connection and inspects the payload at Layer 7.",
+        "C": "It ignores the payload.",
+        "D": "It only checks IP addresses."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Proxies act as intermediaries, inspecting the actual application data (payload), offering deep security but slower performance."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Which device detects potential attacks by comparing network traffic against a database of known attack signatures?",
+      "options": {
+        "A": "Heuristic IDS",
+        "B": "Signature-based IDS",
+        "C": "Packet Filter",
+        "D": "VPN Concentrator"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Signature-based detection looks for known patterns (signatures) of attacks."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "The main drawback of a Signature-based IDS is:",
+      "options": {
+        "A": "High false positives for normal traffic.",
+        "B": "It slows down the network significantly.",
+        "C": "It cannot detect new, unknown attacks (Zero-day).",
+        "D": "It cannot log events."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "If an attack is new (Zero-day) and has no known signature, this IDS will miss it."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Which technology allows a secure, encrypted connection over an insecure public network (like the Internet)?",
+      "options": {
+        "A": "VLAN",
+        "B": "VPN",
+        "C": "NAT",
+        "D": "DHCP"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Virtual Private Networks (VPNs) create secure tunnels over public networks."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "In a VPN, the process of encapsulating a packet within another packet is called:",
+      "options": {
+        "A": "Tunneling",
+        "B": "Spoofing",
+        "C": "Hashing",
+        "D": "Phishing"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Tunneling wraps the data packet inside another packet for transmission."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Which protocol is commonly used to secure web traffic (HTTPS)?",
+      "options": {
+        "A": "IPSec",
+        "B": "SSH",
+        "C": "TLS/SSL",
+        "D": "PGP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "TLS (Transport Layer Security) and its predecessor SSL secure HTTP traffic."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "A hacker modifies the IP packet header to make it look like the traffic is coming from a trusted internal IP. This is:",
+      "options": {
+        "A": "IP Spoofing",
+        "B": "SQL Injection",
+        "C": "Cross-Site Scripting",
+        "D": "Buffer Overflow"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "IP Spoofing involves falsifying the Source IP address."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "Which tool would a network administrator use to see exactly what data is passing through the wire (e.g., capturing passwords in plain text)?",
+      "options": {
+        "A": "Port Scanner",
+        "B": "Packet Sniffer (e.g., Wireshark)",
+        "C": "Virus Scanner",
+        "D": "Firewall"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Packet Sniffers capture and analyze traffic content."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "What is the primary function of a DMZ (Demilitarized Zone) in a network?",
+      "options": {
+        "A": "To store top-secret internal data.",
+        "B": "To expose public-facing servers (Web, Mail) while protecting the internal LAN.",
+        "C": "To encrypt all internal traffic.",
+        "D": "To bypass the firewall."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A DMZ segregates public services from the private internal network for security."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "SSH (Secure Shell) is a secure replacement for which insecure protocol?",
+      "options": {
+        "A": "HTTP",
+        "B": "Telnet",
+        "C": "SMTP",
+        "D": "DNS"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Telnet sends commands in clear text; SSH encrypts them."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Which attack focuses on exhausting the bandwidth or resources of a system?",
+      "options": {
+        "A": "Spoofing",
+        "B": "DoS",
+        "C": "Sniffing",
+        "D": "Phishing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Denial of Service (DoS) aims to make a resource unavailable."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "A 'Ping of Death' attack involves:",
+      "options": {
+        "A": "Sending oversized ICMP packets that crash the system upon reassembly.",
+        "B": "Sending thousands of small packets.",
+        "C": "Intercepting the ping reply.",
+        "D": "Encrypting the ping packet. "
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The Ping of Death sends an IP packet larger than the 65,535 byte limit, causing crashes."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "An IDS that establishes a 'baseline' of normal traffic and alerts on deviations is:",
+      "options": {
+        "A": "Signature-based",
+        "B": "Heuristic/Anomaly-based",
+        "C": "Rule-based",
+        "D": "Static"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Heuristic/Anomaly detection looks for abnormal behavior compared to a baseline."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "Which of the following is an example of 'Something you Are'?",
+      "options": {
+        "A": "Password",
+        "B": "Smart Card",
+        "C": "Fingerprint",
+        "D": "PIN"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Something you Are refers to Biometrics (Fingerprint, Iris, Face)."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "'Something you Have' includes:",
+      "options": {
+        "A": "Retinal Scan",
+        "B": "Passphrase",
+        "C": "Token device or Smart Card",
+        "D": "Voice recognition"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Physical objects like Tokens or Cards fall under 'Something you Have'."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "Multifactor Authentication (MFA) requires:",
+      "options": {
+        "A": "Two passwords.",
+        "B": "Two different instances of the same factor (e.g., two fingerprints).",
+        "C": "Elements from at least two different factor categories (e.g., Password + Token).",
+        "D": "A password that is 14 characters long."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "MFA requires factors from different categories (Know, Have, Are)."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "In Biometrics, the 'False Acceptance Rate' (FAR) refers to:",
+      "options": {
+        "A": "Rejecting a valid user.",
+        "B": "Accepting an unauthorized user (Type II error).",
+        "C": "The speed of the scan.",
+        "D": "The cost of the scanner."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "FAR is a security risk where an impostor is accepted as a valid user."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "Which Biometric method is considered 'Behavioral'?",
+      "options": {
+        "A": "Fingerprint",
+        "B": "Iris Scan",
+        "C": "Keystroke Dynamics",
+        "D": "DNA"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Keystroke dynamics measure patterns of behavior (typing rhythm), unlike physical traits."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "Which Access Control model allows the creator/owner of the file to determine permissions (e.g., Windows/Linux file permissions)?",
+      "options": {
+        "A": "MAC (Mandatory Access Control)",
+        "B": "DAC (Discretionary Access Control)",
+        "C": "RBAC (Role-Based Access Control)",
+        "D": "ABAC (Attribute-Based Access Control)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "DAC allows the Data Owner to set permissions."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "Which Access Control model is most appropriate for a military environment requiring high security with labels like 'Top Secret'?",
+      "options": {
+        "A": "DAC",
+        "B": "MAC",
+        "C": "RBAC",
+        "D": "Rule-Based"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "MAC uses security labels (Clearance) and is managed centrally, typical for military."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "In RBAC, permissions are assigned to:",
+      "options": {
+        "A": "Individual users directly.",
+        "B": "Roles, and users are assigned to roles.",
+        "C": "The creator of the file.",
+        "D": "The operating system kernel."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "RBAC links permissions to job functions (Roles), not directly to users."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "Which of the following is a vulnerability of simple passwords?",
+      "options": {
+        "A": "They are hard to guess.",
+        "B": "They are susceptible to Dictionary Attacks.",
+        "C": "They require special hardware.",
+        "D": "They cannot be shared."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Simple passwords are often found in dictionaries and are easily cracked."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "What is a 'Salt' in the context of password storage?",
+      "options": {
+        "A": "A random value added to a password before hashing to prevent Rainbow Table attacks.",
+        "B": "The encryption key used to store the password.",
+        "C": "A specialized firewall rule.",
+        "D": "The expiration date of the password."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Salting adds randomness to ensure identical passwords have different hashes."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "'Phishing' differs from 'Spear Phishing' because:",
+      "options": {
+        "A": "Phishing targets specific individuals; Spear Phishing is broad.",
+        "B": "Phishing is broad/generic; Spear Phishing targets specific individuals/companies.",
+        "C": "Phishing uses phone calls; Spear Phishing uses email.",
+        "D": "There is no difference."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Spear Phishing is a targeted version of Phishing."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "An attacker calls a helpdesk employee pretending to be the CEO and asks for a password reset. This is an example of:",
+      "options": {
+        "A": "Hacking",
+        "B": "Social Engineering",
+        "C": "SQL Injection",
+        "D": "Malware"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Social Engineering exploits human psychology to gain access."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "SQL Injection attacks target:",
+      "options": {
+        "A": "Network Routers",
+        "B": "Database-driven applications.",
+        "C": "Firewalls.",
+        "D": "Email servers."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SQL Injection manipulates database queries via input fields."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "Input Validation is a primary defense against:",
+      "options": {
+        "A": "Denial of Service",
+        "B": "SQL Injection and XSS",
+        "C": "Packet Sniffing",
+        "D": "Brute Force"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Validating input prevents malicious code (SQL or Script) from being processed by the application."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "Risk Analysis that assigns monetary values (e.g., Annual Loss Expectancy in dollars) is:",
+      "options": {
+        "A": "Qualitative",
+        "B": "Quantitative",
+        "C": "Hybrid",
+        "D": "Deductive"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Quantitative risk analysis uses numerical/financial data."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "Risk Analysis that uses subjective ratings (Low, Medium, High) is:",
+      "options": {
+        "A": "Qualitative",
+        "B": "Quantitative",
+        "C": "Statistical",
+        "D": "Binary"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Qualitative risk analysis relies on subjective judgment."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "The formula for Risk is often defined as:",
+      "options": {
+        "A": "Asset + Threat",
+        "B": "Vulnerability / Control",
+        "C": "Threat x Vulnerability",
+        "D": "Attack + Consequence"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Risk is the probability of a Threat exploiting a Vulnerability."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "Buying cyber-insurance is an example of which Risk Strategy?",
+      "options": {
+        "A": "Risk Avoidance",
+        "B": "Risk Mitigation",
+        "C": "Risk Transfer",
+        "D": "Risk Acceptance"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Insurance transfers the financial burden of the risk to a third party."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "Implementing a firewall to lower the likelihood of an attack is:",
+      "options": {
+        "A": "Risk Transfer",
+        "B": "Risk Mitigation",
+        "C": "Risk Acceptance",
+        "D": "Risk Avoidance"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Mitigation involves applying controls to reduce risk."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "A 'Zero-Day' exploit refers to:",
+      "options": {
+        "A": "An attack that occurs at midnight.",
+        "B": "An attack taking advantage of a vulnerability known only to the attacker (vendor has 0 days to fix it).",
+        "C": "A virus that deletes data instantly.",
+        "D": "An attack that lasts for 24 hours."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Zero-day vulnerabilities are unknown to the vendor/public, offering no immediate patch."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "You receive an email claiming you won a lottery, asking for your bank details. The sender address looks slightly misspelled. This is:",
+      "options": {
+        "A": "A Trojan",
+        "B": "Phishing",
+        "C": "Logic Bomb",
+        "D": "Ransomware"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is a classic Phishing attempt to steal sensitive data via deception."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "Which protocol ensures that a sender cannot deny having sent a message?",
+      "options": {
+        "A": "UDP",
+        "B": "HTTP",
+        "C": "Digital Signature (Non-repudiation)",
+        "D": "Symmetric Encryption"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Digital Signatures provide Non-repudiation."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "To secure a wireless network (Wi-Fi) against eavesdropping, you should use:",
+      "options": {
+        "A": "WEP (Wired Equivalent Privacy)",
+        "B": "WPA3",
+        "C": "MAC Filtering only",
+        "D": "Hiding the SSID only"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "WPA3 is the current secure standard. WEP is obsolete/insecure. MAC filtering/Hiding SSID are weak protections."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "An attacker injects malicious code into a website's comment section. When other users view the comment, the code executes in their browser. This is:",
+      "options": {
+        "A": "SQL Injection",
+        "B": "Cross-Site Scripting (XSS)",
+        "C": "Buffer Overflow",
+        "D": "DoS"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "XSS (Cross-Site Scripting) targets client-side browsers by injecting scripts into web pages."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "What is the first step in the Risk Analysis process?",
+      "options": {
+        "A": "Implement controls",
+        "B": "Identify Assets and their value",
+        "C": "Calculate ALE",
+        "D": "Buy insurance"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "You cannot protect what you don't know. Identifying assets is the first step."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "Which type of hacker breaks into systems for non-malicious reasons (e.g., to test security) and with permission?",
+      "options": {
+        "A": "Black Hat",
+        "B": "White Hat",
+        "C": "Grey Hat",
+        "D": "Script Kiddie"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "White Hat hackers are ethical hackers working with permission."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "Which malware type is often used to create a 'Botnet' for DDoS attacks?",
+      "options": {
+        "A": "Ransomware",
+        "B": "Rootkit",
+        "C": "Spyware",
+        "D": "Bot/Zombie (often installed via Worm/Trojan)"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Bots (Zombies) are compromised machines controlled centrally to launch DDoS attacks."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "When a user swipes a badge (card) and enters a PIN to enter a server room, this is:",
+      "options": {
+        "A": "Single Factor Authentication",
+        "B": "Two Factor Authentication (2FA)",
+        "C": "Biometric Authentication",
+        "D": "Three Factor Authentication"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Card (Have) + PIN (Know) = 2 Factors."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "'Security through Obscurity' (e.g., hiding a password under a keyboard) is considered:",
+      "options": {
+        "A": "A best practice",
+        "B": "A strong security control",
+        "C": "A poor security practice",
+        "D": "A form of encryption"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Security through Obscurity is weak because once the secret is known, security is zero."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "Which of the following is a physical security control?",
+      "options": {
+        "A": "Firewall",
+        "B": "ACL",
+        "C": "Encryption",
+        "D": "Security Guard/Locks"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Guards and locks protect the physical premises."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "A 'Rainbow Table' is used to speed up:",
+      "options": {
+        "A": "Encryption",
+        "B": "Password Cracking (reversing hashes)",
+        "C": "Firewall filtering",
+        "D": "Data backup"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Rainbow Tables are precomputed tables of hashes used to crack passwords quickly."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "Which cryptographic concept ensures that a small change in the input results in a massive change in the output hash (Avalanche Effect)?",
+      "options": {
+        "A": "Collision",
+        "B": "Diffusion",
+        "C": "Confusion",
+        "D": "Redundancy"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Diffusion (Avalanche Effect) ensures that output bits depend on multiple input bits."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "Which network attack interrupts the TCP 3-Way Handshake by sending many SYN packets but never the final ACK?",
+      "options": {
+        "A": "Ping of Death",
+        "B": "SYN Flood",
+        "C": "Smurf Attack",
+        "D": "Buffer Overflow"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SYN Flood exhausts server resources by leaving connections half-open."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "Why is MD5 no longer recommended for critical security?",
+      "options": {
+        "A": "It is too slow.",
+        "B": "It is vulnerable to Collision Attacks.",
+        "C": "It requires a private key.",
+        "D": "It uses too much CPU."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "MD5 has known vulnerabilities where two different inputs can produce the same hash (Collision)."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "HTTPS uses which port by default?",
+      "options": {
+        "A": "80",
+        "B": "21",
+        "C": "443",
+        "D": "25"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Port 443 is standard for HTTPS."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "If a system fails, it should fail to a safe state (e.g., firewall blocks all traffic). This principle is:",
+      "options": {
+        "A": "Fail-Safe",
+        "B": "Fail-Open",
+        "C": "Least Privilege",
+        "D": "Separation of Duties"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Fail-Safe (or Fail-Closed) ensures security is maintained during failure."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "Granting a user only the access rights necessary to perform their job is known as:",
+      "options": {
+        "A": "Defense in Depth",
+        "B": "Principle of Least Privilege",
+        "C": "Security through Obscurity",
+        "D": "Separation of Duties"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Least Privilege minimizes the potential damage from accidents or compromised accounts."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "A 'Grey Hat' hacker:",
+      "options": {
+        "A": "Always has permission.",
+        "B": "Is purely malicious.",
+        "C": "May violate laws/ethics to find vulnerabilities but usually without malicious intent.",
+        "D": "Works for the government only."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Grey Hats sit between White and Black hats; they may hack without permission but often disclose bugs to fix them."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "Which encryption standard is used in WPA2 (Wi-Fi)?",
+      "options": {
+        "A": "DES",
+        "B": "AES",
+        "C": "RSA",
+        "D": "Caesar"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "WPA2 uses AES-CCMP."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "What is the purpose of a 'Nonce' in cryptography?",
+      "options": {
+        "A": "To ensure a key is long enough.",
+        "B": "A number used once to prevent Replay Attacks.",
+        "C": "To speed up hashing.",
+        "D": "To compress data."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Nonce (Number used Once) ensures uniqueness to prevent replay attacks."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "Which layer of the OSI model involves IP Addressing (Source/Dest IP)?",
+      "options": {
+        "A": "Data Link (Layer 2)",
+        "B": "Network (Layer 3)",
+        "C": "Transport (Layer 4)",
+        "D": "Session (Layer 5)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "IP addresses exist at Layer 3 (Network)."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "A VPN Concentrator is typically placed:",
+      "options": {
+        "A": "Inside the internal LAN.",
+        "B": "At the network perimeter (Edge).",
+        "C": "On every client machine.",
+        "D": "Offline."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "VPN concentrators sit at the edge to handle incoming tunnel connections from the internet."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "Which of the following is NOT a characteristic of a secure hash function?",
+      "options": {
+        "A": "One-way (Irreversible)",
+        "B": "Fixed length output",
+        "C": "Collision resistant",
+        "D": "Reversible"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Hash functions must be one-way and irreversible."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "Steganography differs from Encryption because:",
+      "options": {
+        "A": "Steganography hides the existence of the message; Encryption hides the meaning.",
+        "B": "Steganography is math-based; Encryption is picture-based.",
+        "C": "Encryption is older.",
+        "D": "Steganography is only for spies."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Steganography hides data within other data (like a picture) so no one knows it exists."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "A 'Dictionary Attack' works by:",
+      "options": {
+        "A": "Trying every possible combination of characters.",
+        "B": "Using a list of likely words/passwords.",
+        "C": "Asking the user for the password.",
+        "D": "Exploiting a buffer overflow."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "It uses a predefined list (dictionary) of common passwords."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "In the context of disaster recovery, RTO stands for:",
+      "options": {
+        "A": "Recovery Time Objective",
+        "B": "Real Time Operations",
+        "C": "Risk Tolerance Option",
+        "D": "Recovery Total Output"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "RTO is the target time to restore a system after a failure."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "Which of the following is an Administrative Control?",
+      "options": {
+        "A": "Fire extinguisher",
+        "B": "Security Policy and Training",
+        "C": "Firewall",
+        "D": "Smart Card"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Administrative controls involve policies, procedures, and training."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "What is the main function of a Certificate Authority (CA)?",
+      "options": {
+        "A": "To encrypt data.",
+        "B": "To issue and verify Digital Certificates (binding public keys to identities).",
+        "C": "To act as a firewall.",
+        "D": "To store passwords."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "CAs act as the trusted third party in PKI to validate identities."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "ElGamal encryption is based on the difficulty of:",
+      "options": {
+        "A": "Factoring primes.",
+        "B": "Discrete Logarithms.",
+        "C": "Elliptic Curves.",
+        "D": "Knapsack problem."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ElGamal relies on the Discrete Logarithm problem."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "If a firewall rule says 'Deny All' at the end of the list, this is an example of:",
+      "options": {
+        "A": "Implicit Deny.",
+        "B": "Explicit Allow.",
+        "C": "Stateful Inspection.",
+        "D": "Port Forwarding."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "This is the principle of Implicit Deny: if traffic isn't explicitly allowed, it is denied."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "Which threat involves an attacker sitting between a user and a Wi-Fi hotspot to intercept data?",
+      "options": {
+        "A": "Evil Twin / MITM",
+        "B": "Phishing",
+        "C": "Logic Bomb",
+        "D": "Bluejacking"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "An Evil Twin is a rogue AP that mimics a legitimate hotspot to perform a Man-in-the-Middle attack."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "Biometric 'Crossover Error Rate' (CER) is the point where:",
+      "options": {
+        "A": "FAR equals FRR.",
+        "B": "The system fails.",
+        "C": "Speed equals Cost.",
+        "D": "Security is lowest."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "CER is where the False Acceptance Rate and False Rejection Rate intersect. Lower CER = Better system."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "A 'Buffer Overflow' occurs when:",
+      "options": {
+        "A": "A disk is full.",
+        "B": "A program writes more data to a block of memory than the buffer is allocated to hold.",
+        "C": "A network cable is unplugged.",
+        "D": "A user forgets their password."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "It overwrites adjacent memory, potentially allowing code execution."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "Which of the following is an example of an Integrity check?",
+      "options": {
+        "A": "Checksum / Parity Bit",
+        "B": "VPN Tunnel",
+        "C": "Password Masking",
+        "D": "Screen Saver lock"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Checksums and Parity Bits verify that data has not been altered during transmission."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "In Asymmetric encryption, what is used to Decrypt a message sent to you?",
+      "options": {
+        "A": "Sender's Public Key",
+        "B": "Sender's Private Key",
+        "C": "Your Public Key",
+        "D": "Your Private Key"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Messages are encrypted with your Public key and must be decrypted with your Private key."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "The 'Morris Worm' was significant because:",
+      "options": {
+        "A": "It was the first ransomware.",
+        "B": "It was one of the first worms to spread via the Internet.",
+        "C": "It destroyed all data on infected machines.",
+        "D": "It targeted mobile phones."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Released in 1988, it was the first widely propagated Internet worm."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "Adware is typically classified as:",
+      "options": {
+        "A": "A high-level threat.",
+        "B": "A nuisance or Potentially Unwanted Program (PUP).",
+        "C": "A form of ransomware.",
+        "D": "A rootkit."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Adware displays ads and is annoying, but less destructive than viruses or ransomware."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "Which access control method uses labels such as 'Unclassified', 'Secret', 'Top Secret'?",
+      "options": {
+        "A": "RBAC",
+        "B": "DAC",
+        "C": "MAC",
+        "D": "List-based"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Mandatory Access Control (MAC) uses security labels and classification levels."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "A 'Rootkit' is designed to:",
+      "options": {
+        "A": "Encrypt files for ransom.",
+        "B": "Maintain persistent, hidden administrative access to a computer.",
+        "C": "Flood a network.",
+        "D": "Steal credit card numbers via a fake website."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Rootkits hide deep in the OS to provide persistent privileged access while remaining undetected."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "The primary goal of 'Penetration Testing' is to:",
+      "options": {
+        "A": "Punish employees who make mistakes.",
+        "B": "Simulate an attack to identify vulnerabilities before hackers do.",
+        "C": "Install a firewall.",
+        "D": "Train users on phishing."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Pen testing finds weaknesses so they can be fixed before malicious actors exploit them."
+    }
+  ]
+}

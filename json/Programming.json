@@ -1,0 +1,1207 @@
+{
+  "courseName": "C++ Programming: Fundamentals & Data Structures",
+  "theme": "Programming & Algorithms",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Which component of the C++ compilation process handles statements beginning with '#', such as '#include'?",
+      "options": {
+        "A": "Compiler",
+        "B": "Linker",
+        "C": "Preprocessor",
+        "D": "Loader"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Preprocessor handles directives like #include and #define before the actual compilation begins."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Which of the following is a valid identifier in C++?",
+      "options": {
+        "A": "1stName",
+        "B": "_firstName",
+        "C": "first-name",
+        "D": "double"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Identifiers cannot start with a digit, cannot contain hyphens, and cannot be reserved words like 'double'. Underscores are allowed."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "In the expression 'a = b', if 'a' is a float and 'b' is an int, what type of conversion occurs?",
+      "options": {
+        "A": "Explicit casting",
+        "B": "Implicit type coercion",
+        "C": "Dynamic casting",
+        "D": "Static casting"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The compiler automatically promotes or demotes types in mixed assignments; this is implicit coercion."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "What is the result of the expression '15 % 4'?",
+      "options": {
+        "A": "3.75",
+        "B": "3",
+        "C": "4",
+        "D": "0"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The modulus operator (%) returns the remainder of integer division. 15 divided by 4 is 3 with a remainder of 3."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Which operator has the highest precedence?",
+      "options": {
+        "A": "||",
+        "B": "=",
+        "C": "*",
+        "D": "+"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Multiplication (*) has higher precedence than addition (+), logical OR (||), and assignment (=)."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "What is the output of: int x=5; cout << x++;?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "4",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Post-increment (x++) returns the current value (5) first, then increments the variable afterwards."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Which data type is used to store 'true' or 'false' values?",
+      "options": {
+        "A": "int",
+        "B": "char",
+        "C": "bool",
+        "D": "logic"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The 'bool' data type is designed to store Boolean values true and false."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "What happens if you omit the 'break' statement in a switch case?",
+      "options": {
+        "A": "Compiler Error",
+        "B": "The loop terminates",
+        "C": "Execution falls through to the next case",
+        "D": "The program crashes"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Without break, C++ executes the matching case and then continues executing all subsequent cases (fall-through)."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Which loop structure is guaranteed to execute at least once?",
+      "options": {
+        "A": "for",
+        "B": "while",
+        "C": "do...while",
+        "D": "foreach"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "do...while evaluates the condition at the end of the loop body, ensuring the body runs at least one time."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "What is the output of: if(false && true) cout << 'A'; else cout << 'B';",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "AB",
+        "D": "No output"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In logical AND (&&), if the first operand is false, the result is false. The else block executes."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which header file is required for using 'cin' and 'cout'?",
+      "options": {
+        "A": "stdio.h",
+        "B": "iostream",
+        "C": "fstream",
+        "D": "string"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "iostream header declares the input/output stream objects cin and cout."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "What does the 'continue' statement do inside a loop?",
+      "options": {
+        "A": "Terminates the program",
+        "B": "Exits the loop immediately",
+        "C": "Skips the rest of the current iteration and jumps to the loop update/condition",
+        "D": "Restarts the loop from zero"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Continue skips remaining statements in the current iteration and proceeds to the next iteration."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "If 'a = 5' and 'b = 10', what is result of (a > b) ? a : b;",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "true",
+        "D": "false"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is the ternary operator. Since 5 > 10 is false, it returns the second expression (b), which is 10."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "What is the correct way to declare a function that returns nothing?",
+      "options": {
+        "A": "int func();",
+        "B": "void func();",
+        "C": "null func();",
+        "D": "empty func();"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The 'void' return type specifies that the function does not return a value."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "In 'void func(int &x)', how is 'x' passed?",
+      "options": {
+        "A": "By Value",
+        "B": "By Reference",
+        "C": "By Pointer",
+        "D": "By Array"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The ampersand (&) in the parameter list indicates Pass by Reference."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "What is the scope of a variable declared inside a function?",
+      "options": {
+        "A": "Global",
+        "B": "File scope",
+        "C": "Local scope",
+        "D": "Class scope"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Variables declared inside a function are local to that function and destroyed when it returns."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Which storage class specifies that a local variable should retain its value between function calls?",
+      "options": {
+        "A": "auto",
+        "B": "register",
+        "C": "extern",
+        "D": "static"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Static local variables are initialized only once and retain their values between function invocations."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "What is a function prototype?",
+      "options": {
+        "A": "The function body",
+        "B": "A declaration specifying the function's name, return type, and parameters",
+        "C": "A variable inside the function",
+        "D": "The call to the function"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A prototype (interface) declares the function signature so it can be called before it is defined."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Two functions with the same name but different parameter lists are known as:",
+      "options": {
+        "A": "Function Overriding",
+        "B": "Function Overloading",
+        "C": "Recursion",
+        "D": "Inline Functions"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Overloading allows multiple functions with the same name if their parameter signatures differ."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "What is the condition required to stop infinite recursion?",
+      "options": {
+        "A": "Loop condition",
+        "B": "Base case",
+        "C": "Switch statement",
+        "D": "Break statement"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A base case is a condition that returns a value without making a further recursive call, stopping the chain."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Given 'int arr[5];', what is the index of the last element?",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "0",
+        "D": "Unknown"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Arrays are 0-indexed. Size 5 means indices are 0, 1, 2, 3, 4."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "What special character terminates a C-string?",
+      "options": {
+        "A": "'\\n'",
+        "B": "'\\t'",
+        "C": "'\\0'",
+        "D": "'\\e'"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "C-strings are null-terminated character arrays. '\\0' marks the end."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "If 'arr' is an integer array, what does 'cout << arr;' print?",
+      "options": {
+        "A": "The first element",
+        "B": "All elements",
+        "C": "The memory address of the first element",
+        "D": "The size of the array"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The name of an array acts as a pointer to its first element, so printing it displays the memory address."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Which function is used to copy one C-string to another?",
+      "options": {
+        "A": "strcat",
+        "B": "strcmp",
+        "C": "strcpy",
+        "D": "strlen"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "strcpy (string copy) copies the source string into the destination buffer."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "What is the result of accessing 'arr[10]' in an array of size 5?",
+      "options": {
+        "A": "0",
+        "B": "Compiler Error",
+        "C": "Undefined behavior (runtime error or garbage value)",
+        "D": "Resizes the array"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "C++ does not perform bounds checking. Accessing out of bounds accesses invalid memory, causing undefined behavior."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "How do you declare a pointer to an integer?",
+      "options": {
+        "A": "int &p;",
+        "B": "int *p;",
+        "C": "ptr int p;",
+        "D": "int p[];"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The asterisk (*) denotes a pointer variable in a declaration."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "What operator is used to get the address of a variable?",
+      "options": {
+        "A": "*",
+        "B": "&",
+        "C": "->",
+        "D": "::"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The ampersand (&) is the address-of operator."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "What does dereferencing a pointer mean?",
+      "options": {
+        "A": "Getting the memory address it holds",
+        "B": "Accessing the value stored at the memory address it holds",
+        "C": "Deleting the pointer",
+        "D": "Setting it to NULL"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Dereferencing (using *) accesses the actual data the pointer is pointing to."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "If 'int *p = new int;', where is the memory allocated?",
+      "options": {
+        "A": "Stack",
+        "B": "Heap",
+        "C": "Global segment",
+        "D": "Code segment"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The 'new' keyword requests dynamic memory from the Heap."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "What must be done to prevent memory leaks when using 'new'?",
+      "options": {
+        "A": "Nothing, C++ has garbage collection",
+        "B": "Use 'delete'",
+        "C": "Set pointer to NULL",
+        "D": "Use 'free'"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Memory allocated with 'new' must be explicitly freed using 'delete'."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "What is 'int **pp;'?",
+      "options": {
+        "A": "A pointer to an int",
+        "B": "A double pointer to an int",
+        "C": "A pointer to a pointer to an int",
+        "D": "Both B and C"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "It is a pointer that holds the address of another pointer (Pointer to Pointer)."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Which operator is used to access members of a structure via a pointer?",
+      "options": {
+        "A": ".",
+        "B": "::",
+        "C": "->",
+        "D": "&"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The arrow operator (->) is used to access struct members when you have a pointer to the struct."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Given 'int a[]={10,20}; int *p=a;', what is '*p++'?",
+      "options": {
+        "A": "20",
+        "B": "11",
+        "C": "10 (then p increments)",
+        "D": "Compiler Error"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Post-increment has higher precedence than dereference. It returns the current address (value 10), then increments the pointer."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "What does 'void *' represent?",
+      "options": {
+        "A": "A null pointer",
+        "B": "A generic pointer type",
+        "C": "A function pointer",
+        "D": "An integer pointer"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Void pointers are generic and can hold the address of any data type, but cannot be dereferenced without casting."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "What is the size of 'char' in C++?",
+      "options": {
+        "A": "1 byte",
+        "B": "2 bytes",
+        "C": "4 bytes",
+        "D": "8 bytes"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "By definition in the standard, sizeof(char) is always 1 byte."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Which stream class is used for file input (reading)?",
+      "options": {
+        "A": "ofstream",
+        "B": "ifstream",
+        "C": "iostream",
+        "D": "filebuf"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ifstream stands for Input File Stream."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "What does 'ios::app' mode do?",
+      "options": {
+        "A": "Overwrites the file",
+        "B": "Opens file for reading only",
+        "C": "Appends data to the end of the file",
+        "D": "Opens in binary mode"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "ios::app moves the write pointer to the end of the file immediately upon opening."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Which function moves the input file pointer?",
+      "options": {
+        "A": "seekp",
+        "B": "seekg",
+        "C": "tellp",
+        "D": "tellg"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "seekg stands for 'seek get' (input pointer)."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "What happens if 'new' fails to allocate memory?",
+      "options": {
+        "A": "Returns NULL (nothrow version) or throws exception",
+        "B": "Crashes OS",
+        "C": "Allocates stack memory instead",
+        "D": "Ignores the request"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Standard 'new' throws bad_alloc exception; 'new(nothrow)' returns NULL."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "Which keyword is used to define a user-defined data type grouping heterogeneous data?",
+      "options": {
+        "A": "array",
+        "B": "group",
+        "C": "struct",
+        "D": "enum"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Structures (struct) are used to group variables of different types."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "In 'cout << setprecision(2) << fixed;', what is the effect?",
+      "options": {
+        "A": "Prints 2 digits total",
+        "B": "Prints 2 digits after the decimal point",
+        "C": "Sets integer width to 2",
+        "D": "Rounds to nearest 10"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "fixed combined with setprecision(n) specifies the number of digits after the decimal point."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "Which of these is NOT a valid access mode for opening a file?",
+      "options": {
+        "A": "ios::in",
+        "B": "ios::out",
+        "C": "ios::binary",
+        "D": "ios::heap"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "ios::heap is not a valid file mode."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "What is the index of the first element in a C++ array?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "-1",
+        "D": "Undefined"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "C++ arrays are zero-indexed."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "If you have 'char str[] = \"Hello\";', what is sizeof(str)?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "Pointer size"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "5 letters + 1 null terminator = 6 bytes."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "Which function reads a line of text including spaces?",
+      "options": {
+        "A": "cin >> var;",
+        "B": "cin.getline()",
+        "C": "cin.get()",
+        "D": "scanf"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "cin >> stops at whitespace. cin.getline() reads until a newline character."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "What is a 'memory leak'?",
+      "options": {
+        "A": "Variable going out of scope",
+        "B": "Allocated heap memory that is never deleted",
+        "C": "Stack overflow",
+        "D": "Writing past array bounds"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A memory leak occurs when the programmer allocates memory with 'new' but loses the pointer before calling 'delete'."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "What is the return type of the 'main' function in standard C++?",
+      "options": {
+        "A": "void",
+        "B": "int",
+        "C": "float",
+        "D": "bool"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Standard C++ requires main to return int (usually 0 for success)."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "Which operator is used to verify two values are equal?",
+      "options": {
+        "A": "=",
+        "B": "==",
+        "C": "===",
+        "D": "!="
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The double equals (==) is the equality comparison operator. Single equals (=) is assignment."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "Code Trace: int i=0; while(i<3) { cout<<i; i++; }",
+      "options": {
+        "A": "012",
+        "B": "123",
+        "C": "0123",
+        "D": "Infinite Loop"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The loop runs for i=0, i=1, i=2. When i=3, the condition fails."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "What does 'break' do in a loop?",
+      "options": {
+        "A": "Skips current iteration",
+        "B": "Restarts loop",
+        "C": "Exits the loop structure entirely",
+        "D": "Pauses execution"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Break immediately terminates the innermost loop enclosing it."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "What is the difference between 'float' and 'double'?",
+      "options": {
+        "A": "Float is integer, double is decimal",
+        "B": "Double has higher precision (more memory) than float",
+        "C": "Float is for text, double for numbers",
+        "D": "No difference"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Double usually occupies 8 bytes providing more significant digits than float (4 bytes)."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "What does the preprocessor directive '#include' do?",
+      "options": {
+        "A": "Links libraries",
+        "B": "Pastes the contents of the file into the source code",
+        "C": "Compiles the code",
+        "D": "Executes the code"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "It literally instructs the preprocessor to copy the contents of the header file into the current file."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "Which is a valid function prototype?",
+      "options": {
+        "A": "void func;",
+        "B": "void func(int x);",
+        "C": "func(int x) void;",
+        "D": "int func(x);"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Return type, Name, Parameters (with types), and semicolon."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "When an array is passed to a function, what is actually passed?",
+      "options": {
+        "A": "A copy of the entire array",
+        "B": "The size of the array",
+        "C": "The address of the first element",
+        "D": "The last element"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Arrays decay to pointers when passed to functions; only the address is passed (Pass by Reference behavior)."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "What is 'pointer arithmetic'?",
+      "options": {
+        "A": "Adding two pointers together",
+        "B": "Adding an integer to a pointer to move the memory address",
+        "C": "Multiplying pointers",
+        "D": "Illegal in C++"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "You can add/subtract integers to/from pointers. ptr+1 moves by sizeof(type)."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "What is the value of 'x' after: int x=10; int &y=x; y=20;",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "y is a reference (alias) to x. Changing y changes x."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "Which sorting algorithm is generally considered least efficient (O(n^2))?",
+      "options": {
+        "A": "Quick Sort",
+        "B": "Merge Sort",
+        "C": "Bubble Sort",
+        "D": "Heap Sort"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Bubble sort involves nested loops and excessive swapping, making it O(n^2)."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "How do you define a constant variable?",
+      "options": {
+        "A": "static int x = 5;",
+        "B": "const int x = 5;",
+        "C": "constant int x = 5;",
+        "D": "final int x = 5;"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The 'const' keyword ensures the variable value cannot be modified after initialization."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "What is a segmentation fault?",
+      "options": {
+        "A": "Syntax error",
+        "B": "Accessing memory that does not belong to the program",
+        "C": "Division by zero",
+        "D": "Infinite loop"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Segfaults occur when a program tries to read/write memory it isn't allowed to access (e.g., dereferencing NULL)."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "Which logic operator represents 'NOT'?",
+      "options": {
+        "A": "~",
+        "B": "!",
+        "C": "^",
+        "D": "not"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The '!' operator inverts the boolean value."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "What does 'cin.fail()' indicate?",
+      "options": {
+        "A": "End of file",
+        "B": "Input type mismatch or format error",
+        "C": "Hardware failure",
+        "D": "Memory full"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "It returns true if the last input operation failed (e.g., entering a char when an int was expected)."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "Why is 'using namespace std;' used?",
+      "options": {
+        "A": "To include math functions",
+        "B": "To avoid typing 'std::' before standard functions like cout",
+        "C": "To optimize code",
+        "D": "It is mandatory"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "It brings the standard library names into the global scope."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "What is the scope resolution operator?",
+      "options": {
+        "A": "::",
+        "B": ":",
+        "C": "->",
+        "D": "."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Double colon (::) is used to access global variables or class members."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "In a 2D array 'arr[3][4]', how many total elements are there?",
+      "options": {
+        "A": "7",
+        "B": "12",
+        "C": "3",
+        "D": "4"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "3 rows times 4 columns = 12 elements."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "What is the ASCII value of the null terminator '\\0'?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "32"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The integer value of the null character is 0."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "Which function converts a string to an integer?",
+      "options": {
+        "A": "itoa",
+        "B": "atoi",
+        "C": "stof",
+        "D": "to_int"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "atoi (ASCII to Integer) is the standard C-library function for this."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "Which loop is best when you don't know how many times it needs to iterate, but check condition first?",
+      "options": {
+        "A": "for",
+        "B": "while",
+        "C": "do...while",
+        "D": "switch"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "While loops are pre-test loops ideal for unknown iteration counts."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "Code Trace: int a=5; if(a=0) cout<<'T'; else cout<<'F';",
+      "options": {
+        "A": "T",
+        "B": "F",
+        "C": "Error",
+        "D": "5"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Assignment (a=0) returns 0 (false). The condition is false, so else executes."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "What does 'delete[] ptr;' do?",
+      "options": {
+        "A": "Deletes a single variable",
+        "B": "Deletes an array allocated with new[]",
+        "C": "Deletes the pointer variable itself",
+        "D": "Undefined"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The square brackets [] tell the compiler to release the memory of the entire array."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "Which type of file access allows moving directly to any byte in the file?",
+      "options": {
+        "A": "Sequential Access",
+        "B": "Random Access",
+        "C": "Linear Access",
+        "D": "Stack Access"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Random access (using seek functions) allows jumping to arbitrary file positions."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "What is the role of 'return 0;' in main?",
+      "options": {
+        "A": "Stops function",
+        "B": "Indicates successful execution to the OS",
+        "C": "Returns a pointer",
+        "D": "Prints 0"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Returning 0 is the standard convention for 'Success' in system processes."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "Can you declare a function inside another function in C++?",
+      "options": {
+        "A": "Yes",
+        "B": "No",
+        "C": "Only if static",
+        "D": "Only if void"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Standard C++ does not allow nested function definitions (though lambdas are a modern exception, fundamental C++ does not)."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "What is an inline function?",
+      "options": {
+        "A": "A function called inside a line",
+        "B": "A function where the compiler replaces the call with the body code to save overhead",
+        "C": "A recursive function",
+        "D": "A slow function"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Inline functions trade code size for speed by eliminating function call overhead."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "What is the output of 'cout << 22 / 5'?",
+      "options": {
+        "A": "4.4",
+        "B": "4",
+        "C": "5",
+        "D": "4.0"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Integer division truncates the decimal part."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "Which parameter passing method is safest for large objects that should not be modified?",
+      "options": {
+        "A": "Pass by Value",
+        "B": "Pass by Reference",
+        "C": "Pass by Constant Reference",
+        "D": "Pass by Pointer"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Const Reference avoids the copy cost (efficiency) and prevents modification (safety)."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "If 'a' is false, what is the value of 'a && b'?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Depends on b",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Short circuit evaluation: if 'a' is false, the AND condition is false regardless of 'b'."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "What is a global variable?",
+      "options": {
+        "A": "Variable declared in main",
+        "B": "Variable declared outside all functions",
+        "C": "Variable in a struct",
+        "D": "Variable in the heap"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Global variables are defined outside any function and are accessible everywhere."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "How do you access the address of the variable 'x'?",
+      "options": {
+        "A": "*x",
+        "B": "x&",
+        "C": "&x",
+        "D": "address(x)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "& is the address-of operator."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "Which library provides 'setw' and 'setprecision'?",
+      "options": {
+        "A": "iostream",
+        "B": "iomanip",
+        "C": "stdlib.h",
+        "D": "math.h"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "iomanip (Input/Output Manipulation) contains the format manipulators."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "What does 'strcat' do?",
+      "options": {
+        "A": "Copies string",
+        "B": "Concatenates (joins) two strings",
+        "C": "Compares strings",
+        "D": "Finds string length"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "String Concatenate appends the source string to the destination string."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "In 'switch', can you switch on a 'float'?",
+      "options": {
+        "A": "Yes",
+        "B": "No",
+        "C": "Only in new compilers",
+        "D": "Only if cast to int"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Switch statements only support integral types (int, char, enum), not floating point."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "Which access specifier allows file writing?",
+      "options": {
+        "A": "ios::in",
+        "B": "ios::out",
+        "C": "ios::read",
+        "D": "ios::beg"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ios::out opens a file for output (writing)."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "What is the primary advantage of binary files over text files?",
+      "options": {
+        "A": "Human readability",
+        "B": "Portability",
+        "C": "Compactness/Speed",
+        "D": "Ease of editing"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Binary files store raw data, taking less space and requiring no translation, making them faster."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "What happens if you use 'delete' on a pointer not allocated with 'new'?",
+      "options": {
+        "A": "Nothing",
+        "B": "Undefined behavior/Crash",
+        "C": "Memory is freed",
+        "D": "Compilation error"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Deleting stack memory or unallocated memory corrupts the heap manager."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "What does 'tellg()' return?",
+      "options": {
+        "A": "File size",
+        "B": "Current position of the 'get' (read) pointer",
+        "C": "Current position of the 'put' (write) pointer",
+        "D": "End of file"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "tellg returns the current byte offset of the input pointer."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "What is 'int *const p'?",
+      "options": {
+        "A": "Pointer to constant integer",
+        "B": "Constant pointer to integer",
+        "C": "Constant pointer to constant integer",
+        "D": "Integer pointer"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The pointer itself is constant (cannot point elsewhere), but the integer can be changed."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "Which loop is a post-test loop?",
+      "options": {
+        "A": "for",
+        "B": "while",
+        "C": "do...while",
+        "D": "if"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The condition is tested after the body executes."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "What is the result of 'pow(2, 3)'?",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "8",
+        "D": "9"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "2 to the power of 3 is 8."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "What happens if a function does not return a value but is not declared void?",
+      "options": {
+        "A": "Returns 0",
+        "B": "Undefined behavior",
+        "C": "Compiler error",
+        "D": "Returns NULL"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In non-void functions (except main), failing to return a value results in undefined behavior."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "What is a struct?",
+      "options": {
+        "A": "A function",
+        "B": "A loop",
+        "C": "A collection of related variables under one name",
+        "D": "A pointer"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Structs group different data types into a single unit."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "How do you initialize an array to all zeros?",
+      "options": {
+        "A": "int a[5] = {0};",
+        "B": "int a[5] = 0;",
+        "C": "int a[5] = {1};",
+        "D": "int a[] = 0;"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Providing one 0 in the initializer list sets the rest to 0 automatically."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "What is recursion?",
+      "options": {
+        "A": "Looping",
+        "B": "A function calling itself",
+        "C": "Linking files",
+        "D": "Pointer arithmetic"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Recursion is the process of a function invoking itself to solve smaller instances of the problem."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "In 'int main(int argc, char *argv[])', what is 'argc'?",
+      "options": {
+        "A": "Argument vector",
+        "B": "Argument count",
+        "C": "Array char",
+        "D": "Return code"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "argc stands for Argument Count (number of command line arguments)."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "What is the default return type of main if unspecified in old C (not valid in standard C++)?",
+      "options": {
+        "A": "void",
+        "B": "int",
+        "C": "float",
+        "D": "char"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Historically, int was implicit, though modern C++ requires explicit declaration."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "Which character represents a newline?",
+      "options": {
+        "A": "\\t",
+        "B": "\\n",
+        "C": "\\r",
+        "D": "\\a"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "\\n is the newline escape sequence."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "What is 'nullptr' in modern C++?",
+      "options": {
+        "A": "0",
+        "B": "A type-safe null pointer literal",
+        "C": "Undefined",
+        "D": "Variables"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "nullptr was introduced to replace NULL/0 to avoid ambiguity in function overloading."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "Which library function clears the input buffer?",
+      "options": {
+        "A": "cin.clear()",
+        "B": "cin.ignore()",
+        "C": "cin.flush()",
+        "D": "cin.remove()"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "cin.ignore() discards characters from the input stream."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "Which format specifier allows access to 'seekg' relative to the end of the file?",
+      "options": {
+        "A": "ios::beg",
+        "B": "ios::cur",
+        "C": "ios::end",
+        "D": "ios::back"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "ios::end sets the reference point to the end of the file."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "What is the result of 'sizeof(double)' on most modern systems?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "16"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Double precision floating point numbers usually take 8 bytes."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "If 'a = 10', what is 'a += 5'?",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "Error"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "+= is compound assignment. It adds 5 to 10."
+    }
+  ]
+}

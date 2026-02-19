@@ -1,0 +1,1207 @@
+{
+  "courseName": "Fundamentals of Software Engineering",
+  "theme": "System Development",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Software is considered 'intangible' and does not 'wear out' like hardware. However, legacy software often becomes unusable. What is the primary cause of this phenomenon?",
+      "options": {
+        "A": "Hardware degradation over time",
+        "B": "The software deteriorates due to frequent updates and poor change management",
+        "C": "The electrons in the storage medium decay",
+        "D": "The compiled code evaporates"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Software does not wear out physically (bathtub curve does not apply). Instead, it deteriorates because every change introduces a risk of errors, increasing complexity and entropy."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "A startup is building a mobile app where the market requirements are expected to change weekly based on user feedback. Which process model is MOST appropriate?",
+      "options": {
+        "A": "Waterfall",
+        "B": "Agile (Scrum)",
+        "C": "V-Model",
+        "D": "Formal Transformation"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Agile/Scrum is designed specifically for rapid changes and iterative delivery. Waterfall requires frozen requirements."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "You are managing a project to develop software for a radiation therapy machine (safety-critical). Requirements are fully defined and must not change. Which model is best?",
+      "options": {
+        "A": "Spiral",
+        "B": "Agile",
+        "C": "Waterfall",
+        "D": "Rapid Prototyping"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "For safety-critical systems with well-understood, stable requirements, the disciplined, sequential approach of Waterfall is preferred to ensure all specs are met before coding."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "In the Spiral Model, what is the primary activity that distinguishes it from other models?",
+      "options": {
+        "A": "Coding",
+        "B": "Risk Analysis",
+        "C": "User Interface Design",
+        "D": "Unit Testing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Spiral model is explicitly a risk-driven process. Each loop begins with risk analysis, making it unique compared to Waterfall or Agile."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "'The system must allow 10,000 concurrent users without crashing.' This is an example of a:",
+      "options": {
+        "A": "Functional Requirement",
+        "B": "Non-Functional Requirement",
+        "C": "User Requirement",
+        "D": "Domain Requirement"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Non-Functional requirements describe *how* the system works (Performance, Reliability), not *what* it does (Functional)."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "'The system shall calculate the GPA of the student based on credit hours.' This is an example of a:",
+      "options": {
+        "A": "Functional Requirement",
+        "B": "Non-Functional Requirement",
+        "C": "Process Constraint",
+        "D": "External Interface"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "This describes a specific behavior or calculation the system must perform, which is the definition of a Functional Requirement."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Which activity answers the question: 'Are we building the product right?'",
+      "options": {
+        "A": "Validation",
+        "B": "Verification",
+        "C": "Maintenance",
+        "D": "Elicitation"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Verification ensures the product conforms to specifications (process check). Validation asks if we are building the *right* product for the user."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Which activity answers the question: 'Are we building the right product?'",
+      "options": {
+        "A": "Validation",
+        "B": "Verification",
+        "C": "Coding",
+        "D": "Unit Testing"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Validation ensures the software meets the customer's actual needs and expectations."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "A project manager calculates Risk Exposure. If the probability of a server failure is 20% and the impact cost is 50,000 ETB, what is the Risk Exposure?",
+      "options": {
+        "A": "2,500 ETB",
+        "B": "10,000 ETB",
+        "C": "50,000 ETB",
+        "D": "250,000 ETB"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Risk Exposure = Probability * Impact. 0.20 * 50,000 = 10,000."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "In a Work Breakdown Structure (WBS), the lowest level of decomposition is called:",
+      "options": {
+        "A": "The Critical Path",
+        "B": "A Work Package",
+        "C": "A Milestone",
+        "D": "A Deliverable"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Work Package is the lowest level in the WBS, which can be estimated for cost and time and assigned to a team member."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Module A allows Module B to directly modify its local data variables. This is an example of:",
+      "options": {
+        "A": "Data Coupling (Good)",
+        "B": "Content Coupling (Bad)",
+        "C": "Stamp Coupling (Neutral)",
+        "D": "Message Coupling (Good)"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Content Coupling (or Pathological Coupling) is the worst form. It occurs when one module modifies the internal data of another, violating information hiding."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "A software module performs one single, well-defined task (e.g., 'CalculateSine'). This module exhibits:",
+      "options": {
+        "A": "Low Cohesion",
+        "B": "High Cohesion",
+        "C": "High Coupling",
+        "D": "Temporal Cohesion"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "High Functional Cohesion means a module focuses on a single task. This is the most desirable type of cohesion."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Which of the following is the most desirable design characteristic?",
+      "options": {
+        "A": "High Coupling, High Cohesion",
+        "B": "Low Coupling, Low Cohesion",
+        "C": "Low Coupling, High Cohesion",
+        "D": "High Coupling, Low Cohesion"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Good software design aims for Low Coupling (dependencies) and High Cohesion (focused responsibility)."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "In UML, which diagram is used to model the static structure of classes and relationships?",
+      "options": {
+        "A": "Sequence Diagram",
+        "B": "Use Case Diagram",
+        "C": "Class Diagram",
+        "D": "Activity Diagram"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Class Diagram is a structural diagram showing classes, attributes, methods, and relationships. Sequence and Activity are behavioral."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "In UML, a 'Diamond' shape on a relationship line indicates:",
+      "options": {
+        "A": "Inheritance",
+        "B": "Aggregation or Composition",
+        "C": "Dependency",
+        "D": "Realization"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A hollow diamond is Aggregation (weak whole-part); a filled diamond is Composition (strong whole-part)."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Which UML relationship represents 'Is-A' (Inheritance)?",
+      "options": {
+        "A": "Solid line with a hollow triangle",
+        "B": "Dashed line with an arrow",
+        "C": "Solid line with a diamond",
+        "D": "Dashed line with a triangle"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Generalization (Inheritance) is depicted by a solid line with a hollow triangle pointing to the parent class."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "A 'segmentation fault' or 'null pointer exception' occurs while the program is running. This is classified as a:",
+      "options": {
+        "A": "Syntax Error",
+        "B": "Compile-time Error",
+        "C": "Runtime Error",
+        "D": "Logical Error"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Runtime errors happen during execution when the program attempts an illegal operation (like accessing invalid memory)."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "A tool checks your Java code for unused variables and potential memory leaks *without* running the program. This is:",
+      "options": {
+        "A": "Dynamic Analysis",
+        "B": "Static Analysis",
+        "C": "Regression Testing",
+        "D": "Black Box Testing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Static analysis tools examine the source code structure without executing it. Dynamic analysis requires execution."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "In Test Driven Development (TDD), the correct sequence is:",
+      "options": {
+        "A": "Code -> Test -> Refactor",
+        "B": "Test -> Code -> Refactor",
+        "C": "Design -> Code -> Test",
+        "D": "Plan -> Code -> Deploy"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "TDD follows the 'Red-Green-Refactor' cycle: Write a failing Test, Write Code to pass it, then Refactor."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "A developer fixes a bug in the 'Login' module. After fixing it, the QA team tests the 'Search' module to ensure the fix didn't break existing functionality. This is called:",
+      "options": {
+        "A": "Unit Testing",
+        "B": "Smoke Testing",
+        "C": "Regression Testing",
+        "D": "Alpha Testing"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Regression testing ensures that recent code changes have not adversely affected existing features."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Boundary Value Analysis (BVA) is used. An input field accepts integers from 1 to 50. Which set of test data is optimal?",
+      "options": {
+        "A": "1, 25, 50",
+        "B": "0, 1, 50, 51",
+        "C": "-1, 55, 100",
+        "D": "10, 20, 30, 40"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "BVA focuses on the exact boundaries: Min (1), Max (50), Min-1 (0), and Max+1 (51)."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "A tester does not know the internal code structure and tests based on the SRS. This is:",
+      "options": {
+        "A": "White Box Testing",
+        "B": "Glass Box Testing",
+        "C": "Black Box Testing",
+        "D": "Structural Testing"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Black Box testing ignores internal logic and focuses on Input/Output based on requirements."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Calculating Cyclomatic Complexity is a technique used in:",
+      "options": {
+        "A": "Black Box Testing",
+        "B": "White Box Testing",
+        "C": "Acceptance Testing",
+        "D": "Usability Testing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Cyclomatic Complexity measures the number of independent paths through source code, which is a structural (White Box) technique."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "A client requests that the background color of the app be changed from blue to green. This maintenance is:",
+      "options": {
+        "A": "Corrective",
+        "B": "Adaptive",
+        "C": "Perfective",
+        "D": "Preventive"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Perfective maintenance involves improving or enhancing the software based on user requests (cosmetic or feature upgrades)."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "The Ethiopian government introduces a new tax law, requiring the payroll system to update its calculation formulas. This maintenance is:",
+      "options": {
+        "A": "Corrective",
+        "B": "Adaptive",
+        "C": "Perfective",
+        "D": "Preventive"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Adaptive maintenance is performed to accommodate changes in the environment (OS, Hardware, or Laws/Regulations)."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "A developer comments code and refactors a messy function to make it readable, even though it works fine. This maintenance is:",
+      "options": {
+        "A": "Corrective",
+        "B": "Adaptive",
+        "C": "Perfective",
+        "D": "Preventive"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Preventive maintenance involves making changes to prevent future problems or improve maintainability (like refactoring) without changing functionality."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "According to Lehman’s Laws of Software Evolution, as a system evolves, its complexity:",
+      "options": {
+        "A": "Decreases automatically",
+        "B": "Remains constant",
+        "C": "Increases unless work is done to reduce it",
+        "D": "Becomes irrelevant"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Lehman's Law of Increasing Complexity states that as a system evolves, it becomes more complex unless active work (refactoring) is done to reduce it."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Which feasibility study checks if the system can be built with current technology and available expertise?",
+      "options": {
+        "A": "Economic Feasibility",
+        "B": "Technical Feasibility",
+        "C": "Operational Feasibility",
+        "D": "Legal Feasibility"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Technical feasibility assesses if the necessary hardware, software, and skills are available."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Which Requirement Elicitation technique involves a face-to-face discussion with stakeholders to gather deep information?",
+      "options": {
+        "A": "Questionnaire",
+        "B": "Interview",
+        "C": "Observation",
+        "D": "Document Analysis"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Interviews are direct, face-to-face discussions best for detailed information gathering."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "In Object-Oriented Design, 'Polymorphism' refers to:",
+      "options": {
+        "A": "Hiding data within a class",
+        "B": "One interface, many implementations",
+        "C": "Creating a new class from an existing one",
+        "D": "Grouping objects into a package"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Polymorphism allows objects of different classes to be treated as objects of a common superclass, often described as 'one interface, many forms'."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "If Class A 'Contains' Class B, and Class B cannot exist without Class A (e.g., House and Room), this relationship is:",
+      "options": {
+        "A": "Association",
+        "B": "Aggregation",
+        "C": "Composition",
+        "D": "Generalization"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Composition is a strong form of aggregation where the child cannot exist without the parent (lifecycles are bound)."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "Which testing level focuses on the interaction and interface between integrated modules?",
+      "options": {
+        "A": "Unit Testing",
+        "B": "Integration Testing",
+        "C": "System Testing",
+        "D": "Acceptance Testing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Integration testing checks data transfer and interaction between combined modules."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "'Alpha Testing' is performed by:",
+      "options": {
+        "A": "The developer at the developer's site",
+        "B": "The customer at the customer's site",
+        "C": "Robots",
+        "D": "The developer at the customer's site"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Alpha testing is an internal acceptance test performed at the developer's site, often by a distinct QA team, before releasing to external users."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "'Beta Testing' is performed by:",
+      "options": {
+        "A": "End users at the developer's site",
+        "B": "End users at their own site (real environment)",
+        "C": "QA team only",
+        "D": "Project Managers"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Beta testing is performed by real users in their real environments (outside the dev organization) to find bugs before final release."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "A 'Deadlock' in a multi-threaded application is a type of:",
+      "options": {
+        "A": "Syntax Error",
+        "B": "Synchronization Error",
+        "C": "Compilation Error",
+        "D": "UI Error"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Deadlock is a synchronization issue where two threads wait for each other to release resources, halting progress."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "The cost of fixing a defect is highest during which phase?",
+      "options": {
+        "A": "Requirements",
+        "B": "Design",
+        "C": "Coding",
+        "D": "Maintenance"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "The later a bug is found, the more expensive it is to fix. Bugs found in Maintenance can cost 100x more than in Requirements."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Which document is the primary output of the Requirements Engineering phase?",
+      "options": {
+        "A": "SDD (Software Design Document)",
+        "B": "SRS (Software Requirements Specification)",
+        "C": "Test Plan",
+        "D": "User Manual"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The SRS describes the expected behavior of the system and is the main output of requirements engineering."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Which design principle suggests that a class should have only one reason to change?",
+      "options": {
+        "A": "Single Responsibility Principle",
+        "B": "Open/Closed Principle",
+        "C": "Liskov Substitution",
+        "D": "Interface Segregation"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "SRP states that a class should have only one job or responsibility, leading to higher cohesion."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "In the context of coding, what is a 'Memory Leak'?",
+      "options": {
+        "A": "RAM failing due to hardware error",
+        "B": "Failure to free memory that is no longer needed",
+        "C": "Writing data to the wrong memory address",
+        "D": "The compiler running out of space"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A memory leak occurs when a program allocates memory but fails to deallocate it, eventually consuming all available RAM."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "Which of the following is NOT a characteristic of a 'Project'?",
+      "options": {
+        "A": "Temporary",
+        "B": "Unique outcome",
+        "C": "Repetitive/Routine",
+        "D": "Progressive elaboration"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Projects are temporary and unique. Operations are repetitive and routine."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "In an Activity Diagram, a diamond shape with multiple outgoing arrows represents:",
+      "options": {
+        "A": "A merge",
+        "B": "A decision/branch",
+        "C": "A final state",
+        "D": "An object flow"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A diamond represents a Decision Node where the flow branches based on a condition."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "What is the main disadvantage of the Waterfall model?",
+      "options": {
+        "A": "It is hard to manage",
+        "B": "It does not accommodate changes well after the process has started",
+        "C": "It requires too much testing",
+        "D": "It is not suitable for small projects"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Waterfall is rigid; once a phase is done, going back is difficult and costly, making it poor for changing requirements."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "Which technique is used to prioritize requirements?",
+      "options": {
+        "A": "MoSCoW (Must, Should, Could, Won't)",
+        "B": "UML",
+        "C": "Black Box",
+        "D": "Refactoring"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "MoSCoW is a prioritization technique (Must have, Should have, Could have, Won't have)."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "'The software must encrypt all user passwords.' This satisfies which security attribute?",
+      "options": {
+        "A": "Availability",
+        "B": "Confidentiality",
+        "C": "Usability",
+        "D": "Scalability"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Confidentiality ensures that information is not disclosed to unauthorized individuals (via encryption)."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "Which maintainability metric measures how connected a module is to other modules?",
+      "options": {
+        "A": "Lines of Code (LOC)",
+        "B": "Fan-in / Fan-out (Coupling)",
+        "C": "Execution time",
+        "D": "Defect density"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Fan-in and Fan-out are measures of Coupling (how many modules call this one, and how many this one calls)."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "What is the purpose of a 'Gantt Chart' in Project Management?",
+      "options": {
+        "A": "To model class relationships",
+        "B": "To schedule tasks and track progress over time",
+        "C": "To calculate costs",
+        "D": "To design the database"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Gantt Charts are bar charts used to illustrate the project schedule, start/end dates, and dependencies."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "In Agile, a 'User Story' is:",
+      "options": {
+        "A": "A long legal document",
+        "B": "A short, simple description of a feature from the perspective of the user",
+        "C": "A database schema",
+        "D": "A bug report"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "User stories describe functionality briefly, e.g., 'As a user, I want to login so that I can access my email.'"
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "A 'Null Dereference' error occurs when:",
+      "options": {
+        "A": "You divide by zero",
+        "B": "You access an object reference that points to nothing",
+        "C": "You use an infinite loop",
+        "D": "You misspell a variable name"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Null Dereference happens when code tries to read/write memory using a pointer that is NULL (0)."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "Which of the following is a 'White Box' testing technique?",
+      "options": {
+        "A": "Equivalence Partitioning",
+        "B": "Use Case Testing",
+        "C": "Path Testing (Basis Path)",
+        "D": "Decision Table Testing"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Basis Path testing requires knowledge of the code structure (control flow), making it White Box."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "The 'V-Model' emphasizes:",
+      "options": {
+        "A": "Coding speed",
+        "B": "That for every development phase, there is a corresponding testing phase",
+        "C": "No documentation",
+        "D": "Only doing maintenance"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The V-Model maps each development stage (Requirements, Design, Code) to a corresponding testing stage (Acceptance, System, Unit)."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "'Smoke Testing' is also known as:",
+      "options": {
+        "A": "Build Verification Testing",
+        "B": "User Acceptance Testing",
+        "C": "Stress Testing",
+        "D": "Performance Testing"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Smoke testing verifies the critical functions of a build work before rigorous testing begins."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "Assessing whether the software can handle 1 million records is:",
+      "options": {
+        "A": "Volume Testing",
+        "B": "Unit Testing",
+        "C": "Security Testing",
+        "D": "Compatibility Testing"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Volume testing checks system behavior under a large volume of data."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "A 'Race Condition' occurs when:",
+      "options": {
+        "A": "The software runs too fast",
+        "B": "Two threads access a shared resource simultaneously, leading to unpredictable results",
+        "C": "The network is slow",
+        "D": "The hard drive is full"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Race conditions occur in concurrent programming when the outcome depends on the timing of thread execution."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "The standard IEEE 830 is used for:",
+      "options": {
+        "A": "Project Management",
+        "B": "Software Requirements Specification (SRS)",
+        "C": "Testing Documentation",
+        "D": "Quality Assurance"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "IEEE 830 is the recommended practice for Software Requirements Specifications."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "The term 'Stakeholder' refers to:",
+      "options": {
+        "A": "Only the developers",
+        "B": "Only the investors",
+        "C": "Anyone affected by the software project",
+        "D": "The project manager only"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Stakeholders include users, customers, developers, managers, and anyone else impacted by the system."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "Reverse Engineering is the process of:",
+      "options": {
+        "A": "Creating code from design",
+        "B": "Analyzing a system to identify its components and create higher-level abstractions",
+        "C": "Deleting old code",
+        "D": "Copying a competitor's product"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Reverse engineering goes backwards from code/system to design/requirements."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "Which design pattern creates an interface that acts as a bridge between two incompatible interfaces?",
+      "options": {
+        "A": "Singleton",
+        "B": "Adapter",
+        "C": "Observer",
+        "D": "Factory"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Adapter pattern converts the interface of a class into another interface the client expects."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "What is 'Refactoring'?",
+      "options": {
+        "A": "Rewriting the whole app from scratch",
+        "B": "Changing internal structure without changing external behavior",
+        "C": "Fixing a bug reported by a user",
+        "D": "Adding a new feature"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Refactoring improves code quality (readability, maintainability) without altering its functionality."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "In the context of cost estimation, what does COCOMO stand for?",
+      "options": {
+        "A": "Common Cost Model",
+        "B": "Constructive Cost Model",
+        "C": "Computer Coding Model",
+        "D": "Cost Control Model"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "COCOMO is an algorithmic software cost estimation model."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "Which key concept allows an object to hide its internal data from the outside world?",
+      "options": {
+        "A": "Polymorphism",
+        "B": "Inheritance",
+        "C": "Encapsulation",
+        "D": "Abstraction"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Encapsulation bundles data and methods, restricting direct access to some of an object's components."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "A 'Code Walkthrough' is:",
+      "options": {
+        "A": "An automated test",
+        "B": "A peer review where the author explains the code to colleagues",
+        "C": "Running the code in a debugger",
+        "D": "A formal audit"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A walkthrough is a static analysis technique where the author leads a team through the code."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "Which of these is NOT a risk management strategy?",
+      "options": {
+        "A": "Risk Avoidance",
+        "B": "Risk Mitigation",
+        "C": "Risk Transfer",
+        "D": "Risk Ignoring"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Ignoring risks is not a strategy; Acceptance, Avoidance, Mitigation, and Transfer are valid strategies."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "The primary goal of Software Quality Assurance (SQA) is:",
+      "options": {
+        "A": "To fix bugs",
+        "B": "To ensure the process and product meet quality standards",
+        "C": "To write code faster",
+        "D": "To reduce the cost to zero"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SQA focuses on the entire software development process to prevent defects."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "'Portability' refers to:",
+      "options": {
+        "A": "How easy it is to carry the laptop",
+        "B": "The ability of software to run on different environments/OS",
+        "C": "The speed of the software",
+        "D": "The security of the software"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Portability is the ease with which software can be transferred from one environment to another."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "Which phase of the SDLC typically consumes the most effort/cost over the life of the product?",
+      "options": {
+        "A": "Requirements",
+        "B": "Design",
+        "C": "Coding",
+        "D": "Maintenance"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Maintenance (keeping the software running, updating it) accounts for 60-90% of total lifecycle costs."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "'Pair Programming' is a practice associated with:",
+      "options": {
+        "A": "Waterfall",
+        "B": "Extreme Programming (XP) / Agile",
+        "C": "Spiral Model",
+        "D": "Cleanroom Engineering"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Pair programming (two devs, one machine) is a core practice of XP (Extreme Programming)."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "A 'Stub' in integration testing is:",
+      "options": {
+        "A": "A dummy module called by the module under test (Top-Down)",
+        "B": "A driver that calls the module under test",
+        "C": "A syntax error",
+        "D": "A documentation file"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Stubs simulate the behavior of lower-level modules that are not yet developed."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "Verification is often done using:",
+      "options": {
+        "A": "User Acceptance Tests",
+        "B": "Inspections and Reviews",
+        "C": "Beta Tests",
+        "D": "Market analysis"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Verification (static testing) relies on reviews, inspections, and walkthroughs."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "In functional decomposition, you break a system down into:",
+      "options": {
+        "A": "Objects",
+        "B": "Smaller functions/modules",
+        "C": "Database tables",
+        "D": "User screens"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Functional decomposition splits complex processes into smaller, manageable functions."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "Which of the following is a 'Metric' for software quality?",
+      "options": {
+        "A": "It looks good",
+        "B": "Defect Density (Defects per KLOC)",
+        "C": "The name of the developer",
+        "D": "The color of the interface"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Defect Density is a quantitative measure of software quality."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "A 'Use Case' describes:",
+      "options": {
+        "A": "The internal logic of a function",
+        "B": "An interaction between an Actor and the System to achieve a goal",
+        "C": "The deployment hardware",
+        "D": "The project schedule"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Use Cases model the functional requirements by describing user-system interactions."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "If a project is behind schedule, adding more people often makes it later. This is known as:",
+      "options": {
+        "A": "Moore's Law",
+        "B": "Brooks' Law",
+        "C": "Murphy's Law",
+        "D": "Lehman's Law"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Brooks' Law states: 'Adding manpower to a late software project makes it later' due to communication overhead."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "Determining if the project is financially beneficial is part of:",
+      "options": {
+        "A": "Technical Feasibility",
+        "B": "Economic Feasibility",
+        "C": "Schedule Feasibility",
+        "D": "Operational Feasibility"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Economic feasibility (Cost-Benefit Analysis) checks if the project is worth the investment."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "'System Architecture' focuses on:",
+      "options": {
+        "A": "The detailed logic of one function",
+        "B": "High-level structure and interaction of subsystems",
+        "C": "The variable naming convention",
+        "D": "The font size of the UI"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Architecture defines the high-level structure, components, and their relationships."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "Which software is considered 'System Software'?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "Operating System (e.g., Windows, Linux)",
+        "C": "Angry Birds Game",
+        "D": "Inventory Management System"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "System software (OS, Drivers) runs the hardware; Application software (Word, Games) runs on top of it."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "The 'S' in SOLID principles stands for:",
+      "options": {
+        "A": "Simple Class Principle",
+        "B": "Single Responsibility Principle",
+        "C": "Static Variable Principle",
+        "D": "Secure Code Principle"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "S = Single Responsibility Principle (A class should have one, and only one, reason to change)."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "Which testing type deliberately tries to break the system (e.g., entering letters in a number field)?",
+      "options": {
+        "A": "Positive Testing",
+        "B": "Negative Testing",
+        "C": "Happy Path Testing",
+        "D": "Passive Testing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Negative testing checks if the system handles invalid input gracefully."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "'Configuration Management' involves:",
+      "options": {
+        "A": "Designing the GUI",
+        "B": "Managing changes to artifacts (Version Control)",
+        "C": "configuring the office chairs",
+        "D": "Writing the code"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Configuration Management (CM) tracks and controls changes to software artifacts."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "A 'Baseline' in project management is:",
+      "options": {
+        "A": "The starting line of a race",
+        "B": "An approved version of a document/code used as a reference",
+        "C": "The lowest cost possible",
+        "D": "The worst-case scenario"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A baseline is a stable version of a product that has been reviewed and agreed upon."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "In Data Flow Diagrams (DFD), a rectangle usually represents:",
+      "options": {
+        "A": "A Process",
+        "B": "An External Entity (Source/Sink)",
+        "C": "A Data Store",
+        "D": "A Data Flow"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Rectangles represent External Entities (users/systems) that provide input or receive output."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "'Correctness' in software means:",
+      "options": {
+        "A": "It runs fast",
+        "B": "It meets the specification requirements exactly",
+        "C": "It is easy to use",
+        "D": "It is cheap"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Correctness determines if the software behaves strictly according to its specification."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "Cyclomatic Complexity V(G) for a graph with 10 edges and 7 nodes (and 1 connected component) is:",
+      "options": {
+        "A": "10 - 7 + 2 = 5",
+        "B": "10 - 7 + 1 = 4",
+        "C": "7 - 10 + 2 = -1",
+        "D": "10 + 7 = 17"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The formula is V(G) = E - N + 2P. 10 - 7 + 2(1) = 5."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "Which is NOT a type of maintenance?",
+      "options": {
+        "A": "Adaptive",
+        "B": "Corrective",
+        "C": "Predictive",
+        "D": "Perfective"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Predictive is not a standard SE maintenance type. The types are Corrective, Adaptive, Perfective, and Preventive."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "In a Class Diagram, a '+' symbol before an attribute means:",
+      "options": {
+        "A": "Private",
+        "B": "Public",
+        "C": "Protected",
+        "D": "Package"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In UML, + is Public, - is Private, # is Protected."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "In a Class Diagram, a '-' symbol before an attribute means:",
+      "options": {
+        "A": "Private",
+        "B": "Public",
+        "C": "Protected",
+        "D": "Static"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Minus (-) denotes Private visibility."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "What is the output of the Requirements Analysis phase?",
+      "options": {
+        "A": "Source Code",
+        "B": "System Models and SRS",
+        "C": "Test Reports",
+        "D": "Executable Prototype"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The analysis phase results in models and the formal SRS document."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "Which model uses 'Sprints' and 'Backlogs'?",
+      "options": {
+        "A": "Waterfall",
+        "B": "Scrum (Agile)",
+        "C": "Spiral",
+        "D": "V-Model"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Sprints (iterations) and Backlogs (feature lists) are terminology specific to Scrum."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "'Throwaway Prototyping' is best used when:",
+      "options": {
+        "A": "Requirements are well understood",
+        "B": "Requirements are poorly understood",
+        "C": "The budget is zero",
+        "D": "The team is large"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Prototypes help clarify unclear requirements by giving users something to see and critique."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "A 'Driver' in integration testing is:",
+      "options": {
+        "A": "A dummy module called by the module under test",
+        "B": "A module that calls the module under test (Bottom-Up)",
+        "C": "The person driving the project",
+        "D": "A hardware component"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Drivers simulate the higher-level modules that call the component being tested."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "Recovery Testing checks:",
+      "options": {
+        "A": "How fast the system runs",
+        "B": "How well the system restores data after a crash/failure",
+        "C": "How secure the passwords are",
+        "D": "How easy it is to learn"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Recovery testing forces failures to verify the system recovers properly."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "The CMMI (Capability Maturity Model Integration) is used to:",
+      "options": {
+        "A": "Measure code size",
+        "B": "Assess the maturity of an organization's software processes",
+        "C": "Test software",
+        "D": "Design databases"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "CMMI levels (1-5) rate an organization's process maturity."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "'Information Hiding' supports:",
+      "options": {
+        "A": "High Coupling",
+        "B": "Low Cohesion",
+        "C": "Modularity and Maintainability",
+        "D": "Global variables"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Hiding implementation details reduces coupling and improves maintainability."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "Which is a static testing technique?",
+      "options": {
+        "A": "Inspection",
+        "B": "Unit Testing",
+        "C": "Integration Testing",
+        "D": "System Testing"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Inspections examine code/docs without executing them (Static)."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "The process of finding and fixing a bug is called:",
+      "options": {
+        "A": "Testing",
+        "B": "Debugging",
+        "C": "Validation",
+        "D": "Elicitation"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Testing finds defects; Debugging locates the cause and fixes the code."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "'Reliability' is defined as:",
+      "options": {
+        "A": "The probability of failure-free operation for a specified time",
+        "B": "The speed of the processor",
+        "C": "The size of the hard drive",
+        "D": "The cost of the software"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Reliability is the probability that software will run without failure for a set time."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "Which is the highest level of cohesion?",
+      "options": {
+        "A": "Coincidental",
+        "B": "Logical",
+        "C": "Functional",
+        "D": "Temporal"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Functional Cohesion is the best; the module does exactly one thing."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "Which is the worst level of coupling?",
+      "options": {
+        "A": "Data Coupling",
+        "B": "Control Coupling",
+        "C": "Content Coupling",
+        "D": "Stamp Coupling"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Content coupling is the worst; one module modifies another's internals."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "An 'Exception' in programming (like try-catch) is used for:",
+      "options": {
+        "A": "Drawing graphics",
+        "B": "Handling runtime errors gracefully",
+        "C": "Compiling code",
+        "D": "Speeding up the CPU"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Exceptions handle unexpected events (errors) during execution to prevent crashing."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "'Validation' ensures the product meets:",
+      "options": {
+        "A": "The Developer's desires",
+        "B": "The Customer's needs",
+        "C": "The Compiler's rules",
+        "D": "The Manager's schedule"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Validation confirms the software fulfills the user's actual requirements."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "In a Sequence Diagram, the vertical dashed line represents:",
+      "options": {
+        "A": "A Message",
+        "B": "The Lifeline of an object",
+        "C": "An Activation bar",
+        "D": "A Class"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The dashed line extending down from an object is its Lifeline, representing its existence over time."
+    }
+  ]
+}

@@ -1,0 +1,1207 @@
+{
+  "courseName": "Advanced Database Systems",
+  "theme": "System Development",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "A University upgrades its storage servers from HDD to NVMe SSDs to improve performance. The student registration software requires no code changes. This is an example of:",
+      "options": {
+        "A": "Logical Data Independence",
+        "B": "Physical Data Independence",
+        "C": "Conceptual Abstraction",
+        "D": "View Level Security"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Physical Data Independence is the ability to change the internal schema (storage details) without having to change the conceptual schema or external applications."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "In the ANSI-SPARC architecture, which level describes 'what' data is stored and the relationships between them, hiding physical storage details?",
+      "options": {
+        "A": "Internal Level",
+        "B": "Conceptual Level",
+        "C": "External Level",
+        "D": "View Level"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Conceptual (Logical) level describes the structure of the whole database for the community of users, hiding physical details."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "A 'Weak Entity' in an ER model is characterized by:",
+      "options": {
+        "A": "Having a Primary Key derived from a sequence",
+        "B": "Existing independently of other entities",
+        "C": "Requiring an owner entity and a partial key for identification",
+        "D": "Having only composite attributes"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Weak entities cannot be identified by their own attributes alone; they need the Primary Key of an owner entity plus a discriminator (partial key)."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "You are converting an ER diagram to a Relational Schema. You encounter a Many-to-Many (M:N) relationship between 'Student' and 'Course'. How is this implemented?",
+      "options": {
+        "A": "Add StudentID as a Foreign Key in Course",
+        "B": "Add CourseID as a Foreign Key in Student",
+        "C": "Create a new table (Associative Entity) containing both StudentID and CourseID",
+        "D": "Merge both tables into one large table"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "M:N relationships require a bridge (associative) table containing the Primary Keys of both participating entities."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "A table contains the attributes (StudentID, CourseID, ProfessorName). If ProfessorName depends on CourseID, but the Primary Key is (StudentID, CourseID), which Normal Form is violated?",
+      "options": {
+        "A": "1NF",
+        "B": "2NF",
+        "C": "3NF",
+        "D": "BCNF"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is a Partial Dependency. A non-prime attribute (ProfessorName) depends on only part of the composite primary key (CourseID). This violates 2NF."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "A database is in 2NF. To convert it to 3NF, you must remove:",
+      "options": {
+        "A": "Repeating Groups",
+        "B": "Partial Dependencies",
+        "C": "Transitive Dependencies",
+        "D": "Multi-valued attributes"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "3NF requires the removal of Transitive Dependencies, where a non-prime attribute depends on another non-prime attribute."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "In the context of the ACID properties, 'Atomicity' guarantees that:",
+      "options": {
+        "A": "Data remains correct after a failure",
+        "B": "Transactions are executed in isolation",
+        "C": "A transaction is treated as a single unit: either all steps complete, or none do",
+        "D": "Data is permanently saved once committed"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Atomicity ensures the 'all or nothing' rule. If one part of the transaction fails, the entire transaction is rolled back."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "You need to retrieve customers who have NOT placed any orders. Which query is most efficient?",
+      "options": {
+        "A": "SELECT * FROM Customer INNER JOIN Order ON ...",
+        "B": "SELECT * FROM Customer LEFT JOIN Order ON C.ID = O.CID WHERE O.ID IS NULL",
+        "C": "SELECT * FROM Customer RIGHT JOIN Order ON ...",
+        "D": "SELECT * FROM Order LEFT JOIN Customer ON ..."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Left Join returns all Customers. The WHERE clause filters for rows where the Order ID is NULL, effectively finding customers with no matching orders."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "What is the primary function of a 'Clustered Index' in SQL Server?",
+      "options": {
+        "A": "It creates a separate structure pointing to data rows",
+        "B": "It physically sorts the data rows of the table on disk",
+        "C": "It allows duplicate values in the Primary Key",
+        "D": "It is stored in the Transaction Log"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Clustered Index determines the physical order of data in a table. A table can have only one clustered index."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Which SQL aggregate function ignores NULL values?",
+      "options": {
+        "A": "COUNT(*)",
+        "B": "SUM(ColumnName)",
+        "C": "ISNULL()",
+        "D": "None of the above"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Aggregate functions like SUM, AVG, and COUNT(ColumnName) ignore NULLs. COUNT(*) is the exception, as it counts rows regardless of content."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "A system administrator wants to restore a database to a specific point in time (e.g., 10:15 AM) after a crash. Which Recovery Model must the database use?",
+      "options": {
+        "A": "Simple",
+        "B": "Full",
+        "C": "Bulk-Logged",
+        "D": "Differential"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Full Recovery Model logs all transactions, allowing for point-in-time recovery via transaction log backups."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Which SQL command is part of the Data Control Language (DCL)?",
+      "options": {
+        "A": "CREATE",
+        "B": "SELECT",
+        "C": "GRANT",
+        "D": "INSERT"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "GRANT and REVOKE are DCL commands used to manage permissions/access rights."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "What does the SQL command `TRUNCATE TABLE` do compared to `DELETE`?",
+      "options": {
+        "A": "It deletes rows one by one and logs each deletion",
+        "B": "It removes all rows faster by deallocating pages and uses minimal logging",
+        "C": "It deletes the table structure and the data",
+        "D": "It can be rolled back easily in a Simple recovery model"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "TRUNCATE is a DDL operation that resets the table by deallocating pages, making it faster than DELETE (DML), but it cannot be filtered with a WHERE clause."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "In an ER Diagram, a 'Recursive Relationship' describes:",
+      "options": {
+        "A": "A relationship between two weak entities",
+        "B": "An entity that relates to itself",
+        "C": "A relationship with total participation",
+        "D": "A ternary relationship"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A recursive relationship occurs when an entity type is related to itself (e.g., an Employee entity related to another Employee as 'Manager')."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "When performing a 'High-Level' Analysis during Database Initial Study, the first step is usually:",
+      "options": {
+        "A": "Selecting the DBMS software",
+        "B": "Analyzing the company situation and defining problems",
+        "C": "Writing SQL code",
+        "D": "Creating the Physical Schema"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Database Life Cycle begins with the Initial Study: analyzing the organization, defining objectives, and identifying scope/problems."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Consider a 'Student' table. The 'Age' attribute is calculated from 'DateOfBirth'. In an ER model, 'Age' is:",
+      "options": {
+        "A": "A Composite Attribute",
+        "B": "A Multivalued Attribute",
+        "C": "A Derived Attribute",
+        "D": "A Stored Attribute"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Derived attributes (often dashed ovals) are not stored physically but calculated from other attributes (like DOB)."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Which of the following is NOT a property of a Relation (Table) in the Relational Model?",
+      "options": {
+        "A": "Each cell contains a single (atomic) value",
+        "B": "The order of rows is insignificant",
+        "C": "The order of columns is significant",
+        "D": "Each column has a unique name"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "In the formal Relational Model, the order of columns (attributes) and rows (tuples) is insignificant."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "You have a table `Sales(SaleID, ProductID, Date, Qty)`. You want to prevent any `Qty` less than 1 from being entered. Which constraint do you use?",
+      "options": {
+        "A": "UNIQUE",
+        "B": "DEFAULT",
+        "C": "CHECK",
+        "D": "FOREIGN KEY"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The CHECK constraint is used to limit the value range that can be placed in a column (e.g., CHECK (Qty > 0))."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "In SQL Server, the 'System Catalog' or 'Data Dictionary' stores:",
+      "options": {
+        "A": "The actual user data",
+        "B": "Backup files",
+        "C": "Metadata about the database structure (tables, columns, users)",
+        "D": "Transaction logs"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Data Dictionary (Metadata) contains descriptions of the database structure, such as table names, data types, and constraints."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "A 'Cursor' in T-SQL is best used when:",
+      "options": {
+        "A": "You need to update 1 million rows at once",
+        "B": "You need to perform row-by-row processing that cannot be done with set-based SQL",
+        "C": "You want to improve performance of a SELECT statement",
+        "D": "You are joining three tables"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Cursors allow procedural row-by-row operations but are generally slower than set-based operations. They should only be used when set-based logic is impossible."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "What is the result of the following T-SQL? `SELECT CHARINDEX('server', 'SQL Server')`",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "5",
+        "D": "1"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "CHARINDEX returns the starting position of the substring. 'S'(1) 'Q'(2) 'L'(3) ' '(4) 'S'(5)... The word 'Server' starts at index 5."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Which isolation level prevents 'Dirty Reads' but allows 'Non-repeatable Reads'?",
+      "options": {
+        "A": "Read Uncommitted",
+        "B": "Read Committed",
+        "C": "Repeatable Read",
+        "D": "Serializable"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Read Committed is the default in SQL Server. It waits for write locks to be released (preventing dirty reads) but doesn't hold read locks for the duration of the transaction."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Which type of Backup clears the Transaction Log in the 'Full Recovery Model'?",
+      "options": {
+        "A": "Full Backup",
+        "B": "Differential Backup",
+        "C": "Transaction Log Backup",
+        "D": "Copy-Only Backup"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "In Full Recovery Model, the transaction log grows until a Transaction Log Backup is taken, which truncates the inactive portion of the log."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "SQL Injection attacks are primarily targeted at:",
+      "options": {
+        "A": "The Physical Hard Drive",
+        "B": "The Input Layer of the Application causing unauthorized database execution",
+        "C": "The Network Firewall",
+        "D": "The Database Backup Tapes"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SQL Injection involves inserting malicious SQL code into input fields (like login forms) to manipulate the backend database."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "What does the `HAVING` clause do?",
+      "options": {
+        "A": "Filters rows before aggregation",
+        "B": "Sorts the results",
+        "C": "Filters groups after aggregation (GROUP BY)",
+        "D": "Joins two tables"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "WHERE filters rows before they are grouped. HAVING filters the aggregated results (e.g., finding groups where COUNT > 5)."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "In the Relational Algebra, the symbol σ (sigma) represents:",
+      "options": {
+        "A": "Projection (selecting columns)",
+        "B": "Selection (filtering rows)",
+        "C": "Join",
+        "D": "Union"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Sigma (σ) represents Selection (horizontal filtering of rows), while Pi (π) represents Projection (vertical selection of columns)."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "If a transaction fails in the middle of execution, which operation restores the database to its previous state?",
+      "options": {
+        "A": "COMMIT",
+        "B": "ROLLBACK",
+        "C": "CHECKPOINT",
+        "D": "GRANT"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ROLLBACK undoes all changes made by the current transaction, returning the database to the state it was in before the transaction started."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "Which file extension is typically used for the Primary Data File in SQL Server?",
+      "options": {
+        "A": ".ldf",
+        "B": ".mdf",
+        "C": ".ndf",
+        "D": ".bak"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": ".mdf is the Primary Data File. .ldf is the Log Data File. .ndf is for Secondary Data Files."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "A B+ Tree Index is preferred over a Hash Index for which type of query?",
+      "options": {
+        "A": "Exact match (WHERE ID = 5)",
+        "B": "Range query (WHERE Salary > 5000)",
+        "C": "Insert operations",
+        "D": "Delete operations"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "B+ Trees store data sorted, making them efficient for range queries (<, >, BETWEEN). Hash indexes are better for exact equality lookups."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "In Database Security, 'Authorization' answers the question:",
+      "options": {
+        "A": "Who is the user?",
+        "B": "Is the user who they claim to be?",
+        "C": "What is the user allowed to do?",
+        "D": "Where is the user connecting from?"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Authentication verifies identity (Who?). Authorization verifies permissions (What can they do?)."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "Which normal form deals with Multi-valued Dependencies?",
+      "options": {
+        "A": "2NF",
+        "B": "3NF",
+        "C": "BCNF",
+        "D": "4NF"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "4NF deals with removing Multi-valued Dependencies (MVDs), where one key determines multiple independent attributes."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "The `DATEDIFF` function in SQL is used to:",
+      "options": {
+        "A": "Add days to a date",
+        "B": "Format a date string",
+        "C": "Return the difference between two date values",
+        "D": "Get the current system date"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "DATEDIFF(interval, date1, date2) calculates the difference between two dates."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "A 'Composite Key' is:",
+      "options": {
+        "A": "A foreign key that references two tables",
+        "B": "A primary key that consists of two or more attributes",
+        "C": "A key that contains NULL values",
+        "D": "A candidate key that was not selected as primary"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Composite Key uses multiple columns combined to create a unique identifier for a row."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "What is the output of `SELECT 10 % 3` in SQL Server?",
+      "options": {
+        "A": "3.33",
+        "B": "3",
+        "C": "1",
+        "D": "0"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The % operator is the Modulo operator, returning the remainder of integer division. 10 divided by 3 is 3 with a remainder of 1."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "In the Three-Tier Client-Server architecture, the 'Business Logic' resides in:",
+      "options": {
+        "A": "Presentation Tier",
+        "B": "Logic (Middle) Tier",
+        "C": "Data Tier",
+        "D": "Client Browser"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Middle Tier (Logic Tier) processes application rules/business logic, sitting between the User Interface (Presentation) and the Database (Data Tier)."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Which command is used to remove a table's definition and all its data from the database permanently?",
+      "options": {
+        "A": "DELETE TABLE",
+        "B": "REMOVE TABLE",
+        "C": "DROP TABLE",
+        "D": "ALTER TABLE DROP"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "DROP TABLE is a DDL command that completely removes the table object and its data."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "Referential Integrity is enforced using:",
+      "options": {
+        "A": "Primary Keys",
+        "B": "Foreign Keys",
+        "C": "Index Keys",
+        "D": "Candidate Keys"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Foreign Keys ensure that a value in one table matches a valid Primary Key in another table, maintaining Referential Integrity."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "In database auditing, what is a 'Trigger' often used for?",
+      "options": {
+        "A": "To speed up select queries",
+        "B": "To automatically capture data changes (Insert/Update/Delete) and log them to an audit table",
+        "C": "To prevent users from logging in",
+        "D": "To perform backups"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Triggers are often used to create an audit trail by automatically capturing pre- and post-change data during DML operations."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "Which of the following is an example of a 'Unary Relationship'?",
+      "options": {
+        "A": "Student takes Course",
+        "B": "Employee manages Employee",
+        "C": "Customer buys Product",
+        "D": "Supplier supplies Part to Project"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Unary (Recursive) relationship exists when an entity is related to itself (e.g., An employee is a manager of another employee)."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "What is 'Data Redundancy'?",
+      "options": {
+        "A": "Data is encrypted",
+        "B": "The same data is stored in multiple places unnecessarily",
+        "C": "Data is lost during transmission",
+        "D": "Data is unique across the system"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Redundancy is the unnecessary duplication of data, which leads to storage waste and potential inconsistency."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "The 'Schema' of a database refers to:",
+      "options": {
+        "A": "The data currently in the database",
+        "B": "The overall design and structure of the database",
+        "C": "The physical hard drives used",
+        "D": "The users logged in"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Schema is the logical description/blueprint of the database structure, which changes infrequently compared to the data instance."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "Which keyword is used to sort the result set?",
+      "options": {
+        "A": "SORT BY",
+        "B": "ORDER BY",
+        "C": "GROUP BY",
+        "D": "ALIGN BY"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ORDER BY is the SQL clause used to sort results in ASC (ascending) or DESC (descending) order."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "If you want to modify the data type of an existing column, which command do you use?",
+      "options": {
+        "A": "UPDATE TABLE",
+        "B": "ALTER TABLE ... ALTER COLUMN",
+        "C": "CHANGE COLUMN",
+        "D": "MODIFY TABLE"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ALTER TABLE is the DDL command, and in SQL Server, ALTER COLUMN is the syntax to change data types."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "A 'Surrogate Key' is:",
+      "options": {
+        "A": "A natural key derived from real-world data (e.g., SSN)",
+        "B": "An artificial PK, usually an auto-incrementing integer, with no business meaning",
+        "C": "A foreign key",
+        "D": "A composite key"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Surrogate keys are system-generated (like Identity columns) used solely to identify rows uniquely, distinct from business data."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "Which of the following is a 'Set Operation' in Relational Algebra?",
+      "options": {
+        "A": "Select",
+        "B": "Project",
+        "C": "Union",
+        "D": "Rename"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Union, Intersection, and Difference are Set Operations. Select and Project are Relational Operations."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "To retrieve the total number of records in a table, use:",
+      "options": {
+        "A": "SELECT TOTAL(*) FROM Table",
+        "B": "SELECT SUM(*) FROM Table",
+        "C": "SELECT COUNT(*) FROM Table",
+        "D": "SELECT ADD(*) FROM Table"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "COUNT(*) counts the number of rows in the table."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "What is the 'Participation Constraint' (Total vs Partial)?",
+      "options": {
+        "A": "It defines how many instances of entity A relate to entity B",
+        "B": "It specifies whether the existence of an entity depends on its relationship to another",
+        "C": "It defines the uniqueness of the relationship",
+        "D": "It defines the primary key"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Total participation (double line) means every entity in the set *must* participate in the relationship. Partial means some may not."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "In SQL Server, `@@ERROR` returns:",
+      "options": {
+        "A": "0 if the last statement succeeded, otherwise an error number",
+        "B": "The text of the last error",
+        "C": "The number of rows affected",
+        "D": "The current user ID"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "@@ERROR returns the error number of the last executed statement. If successful, it returns 0."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "Which is NOT a valid consequence of a poorly normalized database?",
+      "options": {
+        "A": "Insertion Anomalies",
+        "B": "Deletion Anomalies",
+        "C": "Update Anomalies",
+        "D": "Faster Write Performance"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Poor normalization usually leads to anomalies. It typically speeds up reads (less joins) but *slows down* writes (redundancy updates), so Faster Writes is the incorrect consequence."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "What is the purpose of the `COALESCE` function?",
+      "options": {
+        "A": "To combine two strings",
+        "B": "To return the first non-null value in a list",
+        "C": "To average a list of numbers",
+        "D": "To delete duplicate rows"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "COALESCE(val1, val2, ...) returns the first value that is not NULL."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "Which process converts a query written in SQL into an efficient execution plan?",
+      "options": {
+        "A": "Query Parsing",
+        "B": "Query Optimization",
+        "C": "Query Transaction",
+        "D": "Query Auditing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Query Optimization is the phase where the DBMS analyzes different ways to execute a query (indexes, join order) and picks the lowest cost plan."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "A 'Differential Backup' contains:",
+      "options": {
+        "A": "All data in the database",
+        "B": "Only the transaction logs",
+        "C": "Data changed since the last Differential backup",
+        "D": "Data changed since the last Full backup"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "A Differential backup records all changes made since the last *Full* backup (the base)."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "In the context of Generalization/Specialization, 'Disjoint' means:",
+      "options": {
+        "A": "An entity can belong to multiple subclasses",
+        "B": "An entity can belong to at most one subclass",
+        "C": "An entity must belong to a subclass",
+        "D": "An entity is optional"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Disjoint constraint specifies that an entity occurrence can be a member of only one of the subclasses (e.g., A Student is either Undergrad OR Postgrad, not both)."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "Which SQL clause is used to filter records using Pattern Matching?",
+      "options": {
+        "A": "MATCH",
+        "B": "LIKE",
+        "C": "EQUALS",
+        "D": "SAME"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "LIKE is used with wildcards (% and _) for pattern matching in string comparisons."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "What does the `IDENTITY(1,1)` property do in SQL Server?",
+      "options": {
+        "A": "Ensures the column is unique but allows manual entry",
+        "B": "Auto-increments the column starting at 1, increasing by 1",
+        "C": "Sets the default value to 1",
+        "D": "Creates a foreign key"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "IDENTITY(Seed, Increment) auto-generates numbers. (1,1) starts at 1 and adds 1 for each new row."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "The `GRANT` command is used to:",
+      "options": {
+        "A": "Add a new user",
+        "B": "Give specific permissions to a user or role",
+        "C": "Commit a transaction",
+        "D": "Create a table"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "GRANT assigns permissions (like SELECT, INSERT) to security principals."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "Which of the following is an 'Aggregate Function'?",
+      "options": {
+        "A": "LEN()",
+        "B": "SUBSTRING()",
+        "C": "AVG()",
+        "D": "GETDATE()"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "AVG() calculates the average of a set of values. The others are scalar functions acting on single values."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "In a database, 'Metadata' is:",
+      "options": {
+        "A": "Data about data",
+        "B": "Large binary data",
+        "C": "Encrypted data",
+        "D": "Redundant data"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Metadata describes the structure, constraints, and types of the stored data."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "Which type of failure is 'Loss of Volatile Memory' (RAM)?",
+      "options": {
+        "A": "Transaction Failure",
+        "B": "System Crash",
+        "C": "Disk Failure",
+        "D": "Media Failure"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A System Crash (e.g., power loss) clears RAM. Recovery uses logs to redo/undo transactions. Disk failure is Media Failure."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "To remove duplicate rows from the result of a SELECT query, use:",
+      "options": {
+        "A": "SELECT DIFFERENT",
+        "B": "SELECT UNIQUE",
+        "C": "SELECT DISTINCT",
+        "D": "SELECT NO_DUPLICATES"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "SELECT DISTINCT eliminates duplicate rows from the result set."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "A Stored Procedure is:",
+      "options": {
+        "A": "A query saved as a file on the client computer",
+        "B": "Pre-compiled SQL code stored in the database",
+        "C": "A backup of the database",
+        "D": "A temporary table"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Stored Procedures are compiled sets of SQL statements stored on the server, offering performance and security benefits."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "When mapping a 1:N relationship (e.g., Department has many Employees) to a Schema:",
+      "options": {
+        "A": "Put the DepartmentID in the Employee table",
+        "B": "Put the EmployeeID in the Department table",
+        "C": "Create a third table",
+        "D": "Merge them"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "In 1:N, the Foreign Key goes into the 'Many' side (Child). Employee is the 'Many', so it gets the DeptID."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "Which data type would be best for storing a 'True/False' value in SQL Server?",
+      "options": {
+        "A": "INT",
+        "B": "BIT",
+        "C": "VARCHAR(5)",
+        "D": "FLOAT"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "BIT is the SQL Server data type for boolean logic (0, 1, or NULL)."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "The `CASE` statement in SQL is similar to:",
+      "options": {
+        "A": "A Loop",
+        "B": "An IF-THEN-ELSE structure",
+        "C": "A Variable declaration",
+        "D": "A Join"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "CASE ... WHEN ... THEN ... ELSE ... END provides conditional logic within queries."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "What is 'Denormalization'?",
+      "options": {
+        "A": "Removing data to save space",
+        "B": "The process of adding redundancy to improve read performance",
+        "C": "Converting a table to 1NF",
+        "D": "Encrypting data"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Denormalization involves intentionally adding redundant columns or tables to avoid complex joins and speed up read operations (common in Data Warehousing)."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "In SQL, `NULL` represents:",
+      "options": {
+        "A": "Zero",
+        "B": "A space character",
+        "C": "An unknown or missing value",
+        "D": "Infinity"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "NULL is a marker for missing, unknown, or inapplicable information. It is not equal to 0 or empty string."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "Which constraint ensures that a column cannot have NULL values?",
+      "options": {
+        "A": "UNIQUE",
+        "B": "NOT NULL",
+        "C": "PRIMARY KEY",
+        "D": "CHECK"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The NOT NULL constraint explicitly prevents null values. (Primary Key also implies this, but NOT NULL is the specific constraint for the property)."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "What does `ROLLUP` do in a `GROUP BY` clause?",
+      "options": {
+        "A": "It sorts the groups",
+        "B": "It generates subtotals and a grand total",
+        "C": "It filters the groups",
+        "D": "It removes duplicates"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ROLLUP creates summary rows (super-aggregates), adding subtotals and a grand total to the result set."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "Which is a 'Set-Oriented' approach vs. a 'Procedural' approach?",
+      "options": {
+        "A": "Cursor vs. SQL SELECT",
+        "B": "SQL SELECT vs. Cursor",
+        "C": "While Loop vs. For Loop",
+        "D": "Trigger vs. Procedure"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Standard SQL (SELECT) operates on sets of data at once. Cursors operate procedurally (row-by-row)."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "A 'View' in SQL is:",
+      "options": {
+        "A": "A table that stores temporary data",
+        "B": "A virtual table defined by a query",
+        "C": "A backup of a table",
+        "D": "A graphical representation of the schema"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A View is a saved query that looks like a table. It does not store data itself (unless indexed/materialized)."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "The `UNION` operator:",
+      "options": {
+        "A": "Combines columns from two tables",
+        "B": "Combines rows from two query results and removes duplicates",
+        "C": "Combines rows and keeps duplicates",
+        "D": "Finds the intersection of two tables"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "UNION combines result sets vertically and removes duplicates by default. UNION ALL keeps duplicates."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "Which normal form requires that the table is in 1NF and has no partial dependencies?",
+      "options": {
+        "A": "2NF",
+        "B": "3NF",
+        "C": "BCNF",
+        "D": "4NF"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "This is the definition of 2NF."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "In T-SQL, how do you declare a variable?",
+      "options": {
+        "A": "VAR @name INT",
+        "B": "DECLARE @name INT",
+        "C": "SET @name INT",
+        "D": "INT @name"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Variables in T-SQL are declared using `DECLARE @VariableName DataType`."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "Which type of lock allows concurrent transactions to read but not update data?",
+      "options": {
+        "A": "Exclusive Lock",
+        "B": "Shared Lock",
+        "C": "Update Lock",
+        "D": "Schema Lock"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Shared (S) locks are used for read operations. Multiple transactions can hold shared locks simultaneously."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "What is a 'Deadlock'?",
+      "options": {
+        "A": "When the server crashes",
+        "B": "When two transactions are waiting for each other to release locks, blocking both indefinitely",
+        "C": "When a transaction fails to commit",
+        "D": "When the disk is full"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Deadlock is a circular dependency where Process A holds Resource X and wants Y, while Process B holds Y and wants X."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "Which SQL function removes leading and trailing spaces?",
+      "options": {
+        "A": "LTRIM()",
+        "B": "RTRIM()",
+        "C": "TRIM()",
+        "D": "STRIP()"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "TRIM() removes both leading and trailing spaces. LTRIM removes leading, RTRIM removes trailing."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "In the Relational Model, 'Domain Constraint' refers to:",
+      "options": {
+        "A": "The uniqueness of the Primary Key",
+        "B": "The valid set of values allowed for an attribute (e.g., Integer, Date)",
+        "C": "The relationship between tables",
+        "D": "The security access level"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Domain constraints ensure that data entered into a column matches the defined data type and format."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "Which of the following creates a 'Cartesian Product'?",
+      "options": {
+        "A": "A Join with a valid ON clause",
+        "B": "A Join without a ON clause (or Cross Join)",
+        "C": "A Union",
+        "D": "A Subquery"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Cartesian Product (Cross Join) combines every row of Table A with every row of Table B (M x N rows)."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "The 'Consistency' property in ACID implies:",
+      "options": {
+        "A": "The database remains available 99% of the time",
+        "B": "The transaction brings the database from one valid state to another valid state",
+        "C": "Transactions are saved to disk",
+        "D": "Users see the same interface"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Consistency ensures that a transaction satisfies all defined rules (constraints, cascades, triggers) upon completion."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "Which is a 'DDL' Trigger?",
+      "options": {
+        "A": "A trigger that fires on INSERT",
+        "B": "A trigger that fires on CREATE TABLE",
+        "C": "A trigger that fires on UPDATE",
+        "D": "A trigger that fires on DELETE"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "DDL Triggers respond to schema changes (Data Definition Language) like CREATE, ALTER, DROP."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "To speed up 'aggregations' on large datasets (e.g., Data Warehouse), you might use:",
+      "options": {
+        "A": "Highly Normalized Tables",
+        "B": "De-normalized Tables (Star Schema)",
+        "C": "More Foreign Keys",
+        "D": "Triggers"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "De-normalization reduces the number of joins required for reporting, improving read performance for aggregations."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "What is the result of `SELECT FLOOR(10.9)`?",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "10.9",
+        "D": "10.5"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "FLOOR() returns the largest integer less than or equal to the numeric expression (rounds down)."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "What does the `WITH CHECK OPTION` do in a View?",
+      "options": {
+        "A": "Checks for syntax errors",
+        "B": "Ensures that data inserted/updated through the view meets the view's WHERE criteria",
+        "C": "Checks user permissions",
+        "D": "Checks for duplicates"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "WITH CHECK OPTION prevents data modifications through the view that would cause the data to disappear from the view's scope."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "Which SQL Server system database stores temporary tables and intermediate results?",
+      "options": {
+        "A": "Master",
+        "B": "Model",
+        "C": "Msdb",
+        "D": "Tempdb"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Tempdb is the workspace for temporary objects, intermediate results, and cursors. It is recreated on every restart."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "A 'Self Join' is:",
+      "options": {
+        "A": "Joining a table to itself using aliases",
+        "B": "Joining a table to a view",
+        "C": "Joining a table to a temporary table",
+        "D": "Not supported in SQL"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "A self join is a regular join where the same table is used for both the left and right side, requiring aliases (e.g., Employee E1 JOIN Employee E2)."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "Which index type is best for columns with high uniqueness (like ID numbers)?",
+      "options": {
+        "A": "Bitmap Index",
+        "B": "Unique Index / B-Tree",
+        "C": "Full Text Index",
+        "D": "Spatial Index"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "B-Trees are highly efficient for high-cardinality (unique) data."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "The `REVOKE` command:",
+      "options": {
+        "A": "Deletes a user",
+        "B": "Removes previously granted permissions",
+        "C": "Denies access explicitly",
+        "D": "Changes a password"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "REVOKE takes back permissions that were previously GRANTed."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "Which represents a 'Generalization' hierarchy?",
+      "options": {
+        "A": "Car IS-A Vehicle",
+        "B": "Car HAS-A Engine",
+        "C": "Car USES Fuel",
+        "D": "Driver DRIVES Car"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Generalization/Specialization represents an 'IS-A' relationship (Inheritance)."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "What happens if you omit the `WHERE` clause in an `UPDATE` statement?",
+      "options": {
+        "A": "Nothing happens",
+        "B": "Only the first row is updated",
+        "C": "All rows in the table are updated",
+        "D": "An error is thrown"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Without a filter, the UPDATE applies to every row in the target table."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "Which is the correct order of clauses in a SELECT statement?",
+      "options": {
+        "A": "SELECT, WHERE, FROM, ORDER BY",
+        "B": "FROM, SELECT, WHERE, ORDER BY",
+        "C": "SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY",
+        "D": "SELECT, FROM, GROUP BY, WHERE, ORDER BY"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The syntactic order is SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "In T-SQL, `@@FETCH_STATUS = 0` implies:",
+      "options": {
+        "A": "The cursor fetch was successful",
+        "B": "The cursor has reached the end",
+        "C": "An error occurred",
+        "D": "The cursor is closed"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "0 means successful fetch. -1 means fetch failed/end of data. -2 means row missing."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "Which of the following is an example of 'Two-Factor Authentication'?",
+      "options": {
+        "A": "Password + PIN",
+        "B": "Password + Fingerprint (Something you know + Something you are)",
+        "C": "Retina Scan + Fingerprint",
+        "D": "Two different passwords"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "2FA requires two *different* types of factors (Knowledge, Possession, Inherence)."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "What does `CAST` do?",
+      "options": {
+        "A": "Converts a value from one data type to another",
+        "B": "Broadcasts a message",
+        "C": "Calculates a sum",
+        "D": "Creates a backup"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "CAST(expression AS type) converts data types (e.g., CAST('123' AS INT))."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "A 'Derived Table' is:",
+      "options": {
+        "A": "A table inherited from a superclass",
+        "B": "A subquery used in the FROM clause",
+        "C": "A view",
+        "D": "A system table"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A subquery placed in the FROM clause and given an alias is known as a Derived Table."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "To prevent 'SQL Injection', you should use:",
+      "options": {
+        "A": "String Concatenation",
+        "B": "Parameterized Queries (Prepared Statements)",
+        "C": "Longer passwords",
+        "D": "Hidden fields"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Parameterized queries treat user input as data, not executable code, preventing injection."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "What is the effect of `SET IMPLICIT_TRANSACTIONS ON`?",
+      "options": {
+        "A": "Transactions commit automatically",
+        "B": "A new transaction starts automatically when a DML statement is executed, but must be explicitly committed",
+        "C": "Transactions are disabled",
+        "D": "Errors are ignored"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Implicit transaction mode starts a transaction automatically but requires the user to issue COMMIT or ROLLBACK to finish it."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "Which join returns only rows where there is NO match in the other table (conceptually)?",
+      "options": {
+        "A": "Inner Join",
+        "B": "Anti-Join (implemented via Left Join + IS NULL)",
+        "C": "Equi-Join",
+        "D": "Natural Join"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "An Anti-Join finds records in Table A that do not exist in Table B."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "The `sys.objects` catalog view contains:",
+      "options": {
+        "A": "A row for each user-defined, schema-scoped object",
+        "B": "Hardware details",
+        "C": "Login passwords",
+        "D": "Deleted data"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "sys.objects is a key metadata view listing tables, views, procedures, etc."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "Which RAID level is often used for Database Transaction Logs for high write performance and redundancy (Mirroring)?",
+      "options": {
+        "A": "RAID 0",
+        "B": "RAID 1 (or 10)",
+        "C": "RAID 5",
+        "D": "JBOD"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "RAID 1 (Mirroring) is preferred for Logs because it offers redundancy without the write penalty of RAID 5 parity calculations."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "In Relational Algebra, if you perform R1 ∪ R2 (Union), the relations must be:",
+      "options": {
+        "A": "Joined by a foreign key",
+        "B": "Union Compatible (Same number of attributes and domains)",
+        "C": "Different sizes",
+        "D": "Indexed"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "For Set operations like Union, relations must have the same degree (column count) and compatible domains."
+    }
+  ]
+}

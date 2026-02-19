@@ -1,0 +1,1207 @@
+{
+  "courseName": "Computer Organization and Architecture",
+  "theme": "Architecture & OS",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Which logic gate is known as a \"Universal Gate\" because it can be used to construct any other logic gate?",
+      "options": {
+        "A": "AND",
+        "B": "XOR",
+        "C": "NAND",
+        "D": "NOT"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "NAND and NOR gates are universal because combinations of them can create AND, OR, and NOT functions, allowing any digital circuit to be built using only one gate type."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "In Boolean Algebra, the expression A + AB simplifies to:",
+      "options": {
+        "A": "B",
+        "B": "A",
+        "C": "AB",
+        "D": "A + B"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is the Absorption Law: A(1 + B) = A(1) = A."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "According to DeMorgan’s Law, the expression (A • B)’ is equal to:",
+      "options": {
+        "A": "A’ • B’",
+        "B": "A’ + B’",
+        "C": "A + B",
+        "D": "A’B"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "DeMorgan's first theorem states that the complement of a product is equal to the sum of the complements."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "A K-Map grouping allows wrapping around the edges. This implies that:",
+      "options": {
+        "A": "The leftmost column is adjacent to the rightmost column.",
+        "B": "The top row is adjacent to the bottom row.",
+        "C": "Corner cells can be grouped together.",
+        "D": "All of the above."
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "K-Maps are topologically toroids (doughnut shapes), meaning edges wrap around horizontally and vertically, allowing corner groupings."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Which circuit element is essential for creating \"Sequential\" logic (logic with memory)?",
+      "options": {
+        "A": "Multiplexer",
+        "B": "Decoder",
+        "C": "Flip-Flop",
+        "D": "ALU"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Flip-Flops are bistable multivibrators that can store 1 bit of data, forming the basis of memory in sequential circuits."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "The output of an XOR gate is HIGH (1) only when:",
+      "options": {
+        "A": "Both inputs are HIGH.",
+        "B": "Both inputs are LOW.",
+        "C": "The inputs are different.",
+        "D": "The inputs are the same."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "XOR (Exclusive OR) outputs true only when inputs differ (0,1 or 1,0)."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Which Boolean form is represented by a \"Sum of Products\" (SOP)?",
+      "options": {
+        "A": "(A+B)(C+D)",
+        "B": "AB + CD",
+        "C": "(AB)(CD)",
+        "D": "A+B+C+D"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SOP consists of product terms (ANDed variables) summed together (ORed)."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "In a K-Map, a group of 4 cells eliminates how many variables from the resulting expression?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A group of 2^n cells eliminates n variables. A group of 4 (2^2) eliminates 2 variables."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "A standard SOP expression where all variables appear in every term is called:",
+      "options": {
+        "A": "Minimal SOP",
+        "B": "Canonical SOP",
+        "C": "Simplified SOP",
+        "D": "Product of Sums"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Canonical forms include all variables in the domain in each minterm."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "The \"Race Condition\" or invalid state (Q=Q'=1) occurs in a basic SR Latch when:",
+      "options": {
+        "A": "S=0, R=0",
+        "B": "S=0, R=1",
+        "C": "S=1, R=0",
+        "D": "S=1, R=1"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "In a NOR-based SR latch, inputting 1 to both Set and Reset attempts to force both outputs to 0, which violates the logic complement rule."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which Flip-Flop is known as a \"Toggle\" flip-flop when both inputs are High?",
+      "options": {
+        "A": "SR Flip-Flop",
+        "B": "D Flip-Flop",
+        "C": "JK Flip-Flop",
+        "D": "T-Latch"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The JK Flip-Flop behaves like an SR flip-flop but toggles the output state when J=1 and K=1, resolving the invalid state of the SR latch."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "The D Flip-Flop is primarily used for:",
+      "options": {
+        "A": "Toggling states",
+        "B": "Data storage (Registers)",
+        "C": "Generating invalid states",
+        "D": "Asynchronous resets"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "D (Data/Delay) Flip-Flops capture the value of the D input at the clock edge, making them ideal for registers."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "In the Von Neumann architecture, which component holds the address of the *next* instruction to be executed?",
+      "options": {
+        "A": "IR (Instruction Register)",
+        "B": "MAR (Memory Address Register)",
+        "C": "PC (Program Counter)",
+        "D": "ALU (Arithmetic Logic Unit)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Program Counter (PC) tracks the memory address of the next instruction."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Which register is the interface between the CPU and the Data Bus?",
+      "options": {
+        "A": "PC",
+        "B": "MAR",
+        "C": "MDR (MBR)",
+        "D": "IR"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Memory Data Register (MDR) or Memory Buffer Register (MBR) holds the data being transferred to or from memory."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "The cycle of operations performed by the CPU is:",
+      "options": {
+        "A": "Decode -> Fetch -> Execute",
+        "B": "Execute -> Decode -> Fetch",
+        "C": "Fetch -> Decode -> Execute",
+        "D": "Fetch -> Execute -> Decode"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The standard instruction cycle is Fetch (get instruction), Decode (interpret it), and Execute (run it)."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "What is the primary bottleneck of the Von Neumann architecture?",
+      "options": {
+        "A": "The speed of the ALU.",
+        "B": "The shared bus for data and instructions (Memory Wall).",
+        "C": "The size of the registers.",
+        "D": "The complexity of the Control Unit."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The 'Von Neumann Bottleneck' refers to the limitation caused by the single bus transferring both data and instructions, limiting throughput."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Which addressing mode allows accessing an array element efficiently by adding a constant to a register value?",
+      "options": {
+        "A": "Immediate",
+        "B": "Register Direct",
+        "C": "Displacement/Indexed",
+        "D": "Stack"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Displacement or Indexed addressing adds an offset (array index) to a base address (start of array)."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "In \"Immediate Addressing\" mode (e.g., ADD #5), the operand is located:",
+      "options": {
+        "A": "In a register.",
+        "B": "In the instruction itself.",
+        "C": "At a memory address specified in the instruction.",
+        "D": "At the top of the stack."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Immediate addressing means the data is part of the instruction opcode/operand field, requiring no memory fetch."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Which addressing mode requires the most memory references to fetch an operand?",
+      "options": {
+        "A": "Immediate",
+        "B": "Register Direct",
+        "C": "Direct",
+        "D": "Indirect"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Indirect addressing requires two memory fetches: one to get the pointer, and the second to get the actual data."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "The conversion of the binary number 101101 to Hexadecimal is:",
+      "options": {
+        "A": "2D",
+        "B": "3D",
+        "C": "45",
+        "D": "2B"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Group binary into 4s from right: 0010 (2) and 1101 (D). Result: 2D."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "The 2’s complement of the binary number 1010 is:",
+      "options": {
+        "A": "0101",
+        "B": "0110",
+        "C": "1011",
+        "D": "0111"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Invert bits (0101) and add 1 (0110)."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "ASCII and Unicode are examples of:",
+      "options": {
+        "A": "Number Systems",
+        "B": "Character Encoding Standards",
+        "C": "Instruction Sets",
+        "D": "Operating Systems"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "They are standards used to represent text and symbols in computers."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Which component controls the flow of data inside the CPU and generates control signals?",
+      "options": {
+        "A": "ALU",
+        "B": "Registers",
+        "C": "Control Unit",
+        "D": "System Bus"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Control Unit (CU) interprets instructions and directs the operation of the other units."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "A \"Word\" in computer architecture refers to:",
+      "options": {
+        "A": "8 bits exactly.",
+        "B": "The natural data size the CPU handles (e.g., 32-bit or 64-bit).",
+        "C": "The size of the cache.",
+        "D": "The speed of the bus. "
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A word is the standard unit of data a specific processor design handles (32-bit CPU has a 32-bit word)."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Hardwired Control Units are generally _____ than Micro-programmed Control Units.",
+      "options": {
+        "A": "Slower and more flexible",
+        "B": "Faster and less flexible",
+        "C": "Slower and less flexible",
+        "D": "Faster and more flexible"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Hardwired units use physical logic gates for speed but are difficult to change (inflexible). Micro-programmed use software (firmware) which is slower but flexible."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Which register holds the current instruction while it is being decoded?",
+      "options": {
+        "A": "PC",
+        "B": "MAR",
+        "C": "IR/CIR",
+        "D": "Accumulator"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Instruction Register (IR) or Current Instruction Register (CIR) holds the instruction currently being processed."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "What happens during the \"Decode\" phase of the instruction cycle?",
+      "options": {
+        "A": "The instruction is read from memory.",
+        "B": "The ALU performs the calculation.",
+        "C": "The Control Unit interprets the Opcode.",
+        "D": "The result is written back to RAM."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Decoding involves analyzing the opcode to determine which control signals to generate."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "If a computer uses 16-bit addresses, how many unique memory locations can it address?",
+      "options": {
+        "A": "16",
+        "B": "16,000",
+        "C": "65,536 (2^16)",
+        "D": "32,768"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "2 to the power of 16 is 65,536 (64K)."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Which concept refers to the tendency of a program to access instructions sequentially in memory?",
+      "options": {
+        "A": "Spatial Locality",
+        "B": "Temporal Locality",
+        "C": "Associative Mapping",
+        "D": "Virtual Memory"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Spatial locality implies that if a location is accessed, nearby locations (sequential instructions/arrays) will likely be accessed soon."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "Which memory type is volatile?",
+      "options": {
+        "A": "ROM",
+        "B": "Flash Memory",
+        "C": "RAM",
+        "D": "Magnetic Disk"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Volatile memory (RAM) loses its data when power is turned off."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "The primary purpose of Cache memory is to:",
+      "options": {
+        "A": "Increase storage capacity.",
+        "B": "Bridge the speed gap between CPU and Main Memory.",
+        "C": "Store permanent BIOS data.",
+        "D": "Manage I/O peripherals."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Cache is fast memory located near the CPU to reduce the average time to access data from the slower Main Memory."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "In Direct Mapping cache, the formula i % N is used. What is a major disadvantage?",
+      "options": {
+        "A": "Complex hardware.",
+        "B": "Slow lookup time.",
+        "C": "High Conflict Misses.",
+        "D": "Large tag size."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Since a memory block maps to exactly one cache line, two frequently used blocks mapping to the same line will constantly evict each other (thrashing/conflict)."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Which Cache Mapping technique allows a block from main memory to be placed in *any* cache line?",
+      "options": {
+        "A": "Direct Mapping",
+        "B": "Fully Associative Mapping",
+        "C": "Set-Associative Mapping",
+        "D": "Indexed Mapping"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Fully Associative mapping provides the most flexibility but requires complex parallel search hardware."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "If a memory address is not found in the Cache, it is called a:",
+      "options": {
+        "A": "Cache Hit",
+        "B": "Cache Miss",
+        "C": "Page Fault",
+        "D": "Segmentation Fault"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Miss occurs when the data requested is not in the cache, requiring a fetch from a lower level of memory."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "The principle of \"Temporal Locality\" suggests that:",
+      "options": {
+        "A": "Items accessed recently are likely to be accessed again soon.",
+        "B": "Items near the current item are likely to be accessed.",
+        "C": "Old data should be deleted first.",
+        "D": "Data should be stored permanently."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Temporal (time) locality implies data used now (like a loop counter) will be used again very soon."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Which replacement algorithm is most effective for cache memory?",
+      "options": {
+        "A": "Random",
+        "B": "FIFO (First In First Out)",
+        "C": "LRU (Least Recently Used)",
+        "D": "LIFO (Last In First Out)"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "LRU assumes that data not used for the longest time is the least likely to be needed again (based on Locality of Reference)."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "What is \"Write-Back\" in cache policy?",
+      "options": {
+        "A": "Data is written to Main Memory immediately.",
+        "B": "Data is written to Main Memory only when the cache block is replaced.",
+        "C": "Data is never written to Main Memory.",
+        "D": "Data is written to Disk directly."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Write-Back writes only to the cache and marks the block 'dirty'. RAM is updated only when that dirty block is evicted. It saves bus bandwidth."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "Which level of the memory hierarchy is the fastest?",
+      "options": {
+        "A": "L1 Cache",
+        "B": "Main Memory",
+        "C": "CPU Registers",
+        "D": "L2 Cache"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Registers are located inside the CPU and operate at the CPU's clock speed."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "The \"Bandwidth\" of a memory system refers to:",
+      "options": {
+        "A": "The time it takes to access one word.",
+        "B": "The amount of data transferred per unit of time.",
+        "C": "The total storage capacity.",
+        "D": "The width of the address bus."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Bandwidth is a rate measure (e.g., GB/s)."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "Optical memory (like CD-ROM) uses what technology to read data?",
+      "options": {
+        "A": "Magnetic fields",
+        "B": "Lasers",
+        "C": "Transistors",
+        "D": "Capacitors"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Optical storage uses lasers to read pits and lands on the disc surface."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "Which I/O technique keeps the CPU in a \"busy-wait\" loop checking the device status?",
+      "options": {
+        "A": "Interrupt-Driven I/O",
+        "B": "DMA",
+        "C": "Programmed I/O",
+        "D": "Virtual I/O"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Programmed I/O wastes CPU cycles polling the device to see if it is ready."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "The main advantage of Interrupt-Driven I/O over Programmed I/O is:",
+      "options": {
+        "A": "It requires no software drivers.",
+        "B": "The CPU can do other work while waiting for the device.",
+        "C": "It is faster for large data transfers.",
+        "D": "It eliminates the need for buffers."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The CPU is free to execute other instructions and is only interrupted when the I/O device is ready."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "DMA stands for:",
+      "options": {
+        "A": "Direct Memory Access",
+        "B": "Dynamic Memory Allocation",
+        "C": "Digital Memory Array",
+        "D": "Data Management Access"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Direct Memory Access allows peripherals to access RAM without CPU intervention."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "During a DMA transfer, who controls the system bus?",
+      "options": {
+        "A": "The CPU",
+        "B": "The DMA Controller",
+        "C": "The Hard Disk",
+        "D": "The Operating System"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The DMA controller requests control from the CPU and becomes the bus master during the transfer."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "What is \"Cycle Stealing\" in the context of DMA?",
+      "options": {
+        "A": "The DMA controller uses the bus when the CPU is not using it.",
+        "B": "The CPU steals cycles from the DMA.",
+        "C": "The OS steals cycles from the User.",
+        "D": "The RAM refreshes its cycles."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The DMA controller takes control of the bus for a cycle to transfer a word, effectively 'stealing' a cycle from the CPU."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "An \"Interface\" module is required between the CPU and Peripherals because:",
+      "options": {
+        "A": "Peripherals are slower than the CPU.",
+        "B": "Peripherals have different data formats.",
+        "C": "Peripherals operate asynchronously.",
+        "D": "All of the above."
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Interfaces act as bridges/translators to handle speed, format, and timing differences."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "Which signal line indicates to the sender that the receiver has accepted the data?",
+      "options": {
+        "A": "Strobe",
+        "B": "Acknowledge",
+        "C": "Clock",
+        "D": "Interrupt"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In handshake protocols, the 'Acknowledge' signal confirms receipt."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "Instruction Pipelining improves performance by:",
+      "options": {
+        "A": "Reducing the clock cycle time.",
+        "B": "Overlapping the execution phases of multiple instructions.",
+        "C": "Increasing the number of registers.",
+        "D": "Eliminating the need for memory."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Pipelining increases throughput by having different stages process different instructions simultaneously."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "In a 5-stage pipeline, if the stages are IF, ID, OF, EX, WB, which hazard occurs if the result of Instruction 1 is needed by Instruction 2 immediately?",
+      "options": {
+        "A": "Structural Hazard",
+        "B": "Data Hazard",
+        "C": "Control Hazard",
+        "D": "Branch Hazard"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Data Hazard (Read-After-Write) occurs when an instruction depends on the result of a previous instruction that hasn't finished yet."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "What is a \"Control Hazard\" (or Branch Hazard) in pipelining?",
+      "options": {
+        "A": "Two instructions need the ALU at the same time.",
+        "B": "An operand is not available yet.",
+        "C": "The pipeline makes a wrong decision on which instruction to fetch next due to a conditional jump.",
+        "D": "The memory is full."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Control hazards arise from branch instructions where the pipeline doesn't know the next PC address until the branch is executed."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "Ideally, a pipeline with k stages provides a speedup of:",
+      "options": {
+        "A": "k^2",
+        "B": "k",
+        "C": "2k",
+        "D": "k-1"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In ideal conditions (no hazards), a k-stage pipeline increases throughput by a factor of k."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "What technique is used to resolve Control Hazards?",
+      "options": {
+        "A": "Operand Forwarding",
+        "B": "Branch Prediction",
+        "C": "Renaming Registers",
+        "D": "Increasing Cache"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Branch Prediction guesses the outcome of a branch to keep the pipeline full."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "Flynn's Taxonomy classifies standard single-core PCs as:",
+      "options": {
+        "A": "SIMD",
+        "B": "MIMD",
+        "C": "SISD",
+        "D": "MISD"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Single Instruction stream, Single Data stream (SISD) represents standard sequential Von Neumann computers."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "Graphics Processing Units (GPUs) typically utilize which architecture to process pixels?",
+      "options": {
+        "A": "SISD",
+        "B": "SIMD (Single Instruction, Multiple Data)",
+        "C": "MISD",
+        "D": "MIMD"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "GPUs apply the same operation (Instruction) to many pixels (Data) simultaneously."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "The \"speedup\" of a pipeline is limited by:",
+      "options": {
+        "A": "The fastest stage.",
+        "B": "The slowest stage (Bottleneck).",
+        "C": "The number of registers.",
+        "D": "The size of the cache."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The clock cycle must be long enough to accommodate the slowest stage, which dictates the overall speed."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "CISC stands for:",
+      "options": {
+        "A": "Complex Instruction Set Computer",
+        "B": "Calculated Instruction System Computer",
+        "C": "Central Instruction Set Chip",
+        "D": "Complete Integer Set Coding"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "CISC architectures (like x86) have complex instructions that can perform multiple low-level operations."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "RISC architectures typically feature:",
+      "options": {
+        "A": "Variable length instructions.",
+        "B": "Few registers.",
+        "C": "Simple, fixed-length instructions.",
+        "D": "Many complex addressing modes."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Reduced Instruction Set Computers (RISC) optimize for speed by using simple, uniform instructions that are easy to pipeline."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "(Code Trace) If Register R1 contains 10 and R2 contains 20, what is the value of R1 after `SUB R1, R2` (Assume format: Dest, Source)?",
+      "options": {
+        "A": "10",
+        "B": "-10",
+        "C": "20",
+        "D": "30"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "R1 = R1 - R2 -> 10 - 20 = -10."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "Which component converts AC power to DC power for the computer?",
+      "options": {
+        "A": "CPU",
+        "B": "Motherboard",
+        "C": "PSU (Power Supply Unit)",
+        "D": "Transducer"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The PSU converts mains AC electricity to low-voltage regulated DC power."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "The number of bits transmitted at one time over the data bus is known as:",
+      "options": {
+        "A": "Bus Width",
+        "B": "Bus Speed",
+        "C": "Bandwidth",
+        "D": "Latency"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Bus Width (e.g., 32-bit, 64-bit) determines how much data moves in one clock pulse."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "Which Boolean identity explains A+A = A?",
+      "options": {
+        "A": "Idempotent Law",
+        "B": "Identity Law",
+        "C": "Complement Law",
+        "D": "Associative Law"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Idempotence means applying the operation multiple times does not change the result."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "The \"Minterm\" for inputs A=1, B=0, C=1 is:",
+      "options": {
+        "A": "A+B+C",
+        "B": "A B' C",
+        "C": "A' B C'",
+        "D": "A' + B + C'"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Minterms use AND logic where 1 is the variable and 0 is the complement. So 1,0,1 -> A B' C."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "In Floating Point representation, a number consists of:",
+      "options": {
+        "A": "Mantissa and Exponent",
+        "B": "Numerator and Denominator",
+        "C": "Integer and Character",
+        "D": "Base and Height"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Standard floating point (IEEE 754) uses a Sign bit, Exponent, and Mantissa (Significand)."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "What is the result of applying an Arithmetic Right Shift to the binary number `1100` (assuming 2's complement)?",
+      "options": {
+        "A": "0110",
+        "B": "1110 (Sign extended)",
+        "C": "0011",
+        "D": "1000"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Arithmetic shifts preserve the sign bit. 1100 is negative, so shifting right drags the '1' along: 1110."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "A \"Bus Arbitration\" scheme is needed when:",
+      "options": {
+        "A": "Only one module uses the bus.",
+        "B": "Multiple modules wish to use the bus simultaneously.",
+        "C": "The bus is idle.",
+        "D": "The CPU is turned off."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Arbitration decides which device becomes the 'Bus Master' to prevent data collisions."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "In Assembly language, mnemonics represent:",
+      "options": {
+        "A": "Memory addresses",
+        "B": "Op-codes",
+        "C": "Operands",
+        "D": "Comments"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Mnemonics (like ADD, MOV) are human-readable representations of machine Op-codes."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "The process of converting Source Code to Object Code is done by:",
+      "options": {
+        "A": "Assembler (for Assembly) or Compiler (for HLL)",
+        "B": "Operating System",
+        "C": "Loader",
+        "D": "Linker"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Assemblers and Compilers perform the translation from code to machine language (object code)."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "Which of the following is NOT a benefit of High-Level Languages?",
+      "options": {
+        "A": "Readability",
+        "B": "Portability",
+        "C": "Direct hardware manipulation efficiency",
+        "D": "Ease of debugging"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Low-level languages (Assembly) are better for direct hardware manipulation; HLLs abstract this away."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "\"Handshaking\" in data transfer refers to:",
+      "options": {
+        "A": "Physical connection of cables.",
+        "B": "Agreement on transfer speed and acknowledgement signals.",
+        "C": "Manual data entry.",
+        "D": "Parallel processing."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Handshaking involves control signals (like Strobe and ACK) to coordinate data transfer between devices."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "Which is true about SRAM vs DRAM?",
+      "options": {
+        "A": "SRAM is slower and cheaper.",
+        "B": "SRAM is faster, more expensive, and used for Cache.",
+        "C": "DRAM does not need refreshing.",
+        "D": "DRAM is used for Registers."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SRAM uses flip-flops (fast/expensive). DRAM uses capacitors (slow/cheap/needs refresh)."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "The \"Hit Ratio\" is defined as:",
+      "options": {
+        "A": "Hits / (Hits + Misses)",
+        "B": "Misses / Hits",
+        "C": "Hits / Total Memory Size",
+        "D": "(Hits + Misses) / Hits"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The Hit Ratio is the percentage of memory accesses satisfied by the Cache."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "If a cache has a hit time of 5ns and a miss penalty of 100ns, and the hit ratio is 0.9, what is the Average Access Time?",
+      "options": {
+        "A": "5 + (0.1 * 100) = 15ns",
+        "B": "5 + 100 = 105ns",
+        "C": "0.9 * 5 = 4.5ns",
+        "D": "100ns"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Formula: HitTime + (MissRate * MissPenalty). 5 + (0.1 * 100) = 15ns."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "In a \"Write-Through\" cache policy:",
+      "options": {
+        "A": "Memory is updated every time the cache is updated.",
+        "B": "Memory is never updated.",
+        "C": "Memory is updated only on block replacement.",
+        "D": "The CPU halts during writes."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Write-Through ensures Main Memory is always consistent with Cache, though it is slower than Write-Back."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "What is \"Instruction Level Parallelism\" (ILP)?",
+      "options": {
+        "A": "Running code on multiple computers.",
+        "B": "Executing multiple instructions from the same stream simultaneously (e.g., using pipelining).",
+        "C": "Using multiple hard drives.",
+        "D": "Increasing the clock speed."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "ILP techniques (Pipelining, Superscalar) allow overlapping execution of instructions within a single CPU."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "Superscalar processors can:",
+      "options": {
+        "A": "Execute more than one instruction per clock cycle.",
+        "B": "Only execute floating point math.",
+        "C": "Operate without a clock.",
+        "D": "Store infinite data."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Superscalar architectures have multiple execution units (ALUs) to process multiple instructions at once."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "A \"Structural Hazard\" in a pipeline can be resolved by:",
+      "options": {
+        "A": "Adding NOPs (No Operations).",
+        "B": "Duplicating resources (e.g., separate Instruction and Data Caches).",
+        "C": "Branch Prediction.",
+        "D": "Lowering the voltage."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Structural hazards occur when hardware resources are insufficient. Adding more hardware (like split caches) solves this."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "The logical operation (A AND B) OR (A AND C) is equivalent to:",
+      "options": {
+        "A": "A(B+C)",
+        "B": "A+(BC)",
+        "C": "A(BC)",
+        "D": "A+B+C"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "This is the Distributive Law: A.B + A.C = A.(B+C)."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "Which number system is used specifically to shorten long binary strings for human readability?",
+      "options": {
+        "A": "Decimal",
+        "B": "Hexadecimal",
+        "C": "Roman Numerals",
+        "D": "Unary"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Hexadecimal (Base 16) condenses 4 binary bits into 1 character, making addressing easier to read."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "What is the function of the \"Transducer\" in an I/O device?",
+      "options": {
+        "A": "Converts electrical signals to/from other forms of energy (light, sound, pressure).",
+        "B": "Stores data permanently.",
+        "C": "Computes math.",
+        "D": "Manages the bus."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Transducers convert physical quantities (like a keystroke or sound) into electrical signals for the computer."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "\"Serial Interface\" transmits data:",
+      "options": {
+        "A": "8 bits at a time.",
+        "B": "1 bit at a time sequentially.",
+        "C": "32 bits at a time.",
+        "D": "Using wireless signals only."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Serial interfaces send data one bit at a time over a single channel."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "Which is a characteristic of \"Static RAM\" (SRAM)?",
+      "options": {
+        "A": "It uses capacitors.",
+        "B": "It needs constant refreshing.",
+        "C": "It uses Flip-Flops and is volatile.",
+        "D": "It is non-volatile."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "SRAM uses latching circuitry (flip-flops) to store each bit. It is fast but volatile."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "In K-Map simplification, \"Don't Care\" conditions (X):",
+      "options": {
+        "A": "Must be treated as 0.",
+        "B": "Must be treated as 1.",
+        "C": "Can be treated as 0 or 1, whichever helps simplify the group.",
+        "D": "Are errors in the circuit."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Don't Cares represent inputs that will never occur, so we can define them as 1 or 0 to maximize grouping size."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "A decoder with n inputs produces how many outputs?",
+      "options": {
+        "A": "n",
+        "B": "2^n",
+        "C": "n/2",
+        "D": "n^2"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A decoder activates one of 2^n output lines based on the n-bit input."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "Which is a \"Combinational\" circuit?",
+      "options": {
+        "A": "Register",
+        "B": "Counter",
+        "C": "Adder",
+        "D": "Flip-Flop"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Adders depend only on current inputs. Registers, Counters, and Flip-Flops use memory (Sequential)."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "A 32-bit address bus allows access to how much memory space?",
+      "options": {
+        "A": "32 KB",
+        "B": "1 GB",
+        "C": "4 GB",
+        "D": "16 MB"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "2^32 bytes = 4,294,967,296 bytes = 4 Gigabytes."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "In \"Stack Addressing\", the operand is implicitly found:",
+      "options": {
+        "A": "In the Accumulator.",
+        "B": "On the Top of the Stack.",
+        "C": "In the Instruction Register.",
+        "D": "At address 0."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Stack instructions (like PUSH/POP) imply the operand is the top of the stack structure."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "The \"Clock Cycle Time\" is the reciprocal of:",
+      "options": {
+        "A": "Latency",
+        "B": "Clock Frequency",
+        "C": "Throughput",
+        "D": "Bandwidth"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Time = 1 / Frequency. (e.g., 1 GHz frequency = 1 ns cycle time)."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "Which of the following is an example of an Auxiliary Memory?",
+      "options": {
+        "A": "Register",
+        "B": "Cache",
+        "C": "Magnetic Tape",
+        "D": "RAM"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Auxiliary memory refers to non-volatile secondary storage like Tapes or Disks."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "What does the \"Status Register\" (or Flag Register) hold?",
+      "options": {
+        "A": "The next instruction.",
+        "B": "Condition codes (Zero, Overflow, Sign) from the last ALU operation.",
+        "C": "The memory address.",
+        "D": "The system clock time."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The status register contains flags that indicate the outcome of arithmetic operations (e.g., did the result equal zero?)."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "If a pipeline stage is unbalanced (one stage takes much longer than others), what happens?",
+      "options": {
+        "A": "The clock speed must be set to the speed of the *slowest* stage.",
+        "B": "The pipeline speeds up.",
+        "C": "The fast stages skip ahead.",
+        "D": "Instructions are lost."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The pipeline clock is determined by the bottleneck (slowest) stage."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "Data Dependency (Read After Write) can be solved without stalling by using:",
+      "options": {
+        "A": "Branch Prediction",
+        "B": "Data Forwarding (Bypassing)",
+        "C": "Flushing",
+        "D": "Interrupts"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Forwarding moves the result from the ALU directly to the next instruction's input, bypassing the register write-back stage to save cycles."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "Which architecture class uses a single control unit to drive multiple processing units performing the same operation on different data?",
+      "options": {
+        "A": "SISD",
+        "B": "SIMD",
+        "C": "MISD",
+        "D": "MIMD"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SIMD (Single Instruction, Multiple Data) is used in vector processors and GPUs."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "The main difference between a Latch and a Flip-Flop is:",
+      "options": {
+        "A": "Latches are edge-triggered; Flip-flops are level-triggered.",
+        "B": "Latches are level-triggered; Flip-flops are edge-triggered.",
+        "C": "Latches have no memory.",
+        "D": "Flip-flops are combinational."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Latches change state whenever the enable input is active (level), whereas Flip-Flops change only on clock transitions (edges)."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "Standard forms of Boolean expressions are essential for:",
+      "options": {
+        "A": "Increasing circuit size.",
+        "B": "Simplifying hardware implementation and analysis.",
+        "C": "Slowing down the processor.",
+        "D": "Creating syntax errors."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Standard forms (like Canonical SOP) allow for systematic simplification and mapping to hardware gates."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "In a \"Set-Associative\" cache, if a set is full, which logic decides which block to remove?",
+      "options": {
+        "A": "The CPU",
+        "B": "Replacement Algorithm (e.g., LRU)",
+        "C": "The Operating System",
+        "D": "The Bus Arbiter"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Hardware replacement algorithms (like Least Recently Used) decide eviction when a specific set is full."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "Which interrupt type has the highest priority and cannot be ignored?",
+      "options": {
+        "A": "Maskable Interrupt",
+        "B": "Software Interrupt",
+        "C": "Non-Maskable Interrupt (NMI)",
+        "D": "I/O Interrupt"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "NMIs are used for critical errors (like power failure or memory corruption) and cannot be disabled by software."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "The logical \"product\" corresponds to which gate?",
+      "options": {
+        "A": "OR",
+        "B": "AND",
+        "C": "NOT",
+        "D": "XOR"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Boolean multiplication (Product) corresponds to the AND operation."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "Which of the following is NOT a step in the Assembler's First Pass?",
+      "options": {
+        "A": "Assign addresses to all statements.",
+        "B": "Save values of labels in the Symbol Table.",
+        "C": "Process assembler directives.",
+        "D": "Generate the binary Object Code. (This is Pass 2)."
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "Pass 1 builds the Symbol Table; Pass 2 generates the actual machine code."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "A \"Multiplexer\" (MUX) is used to:",
+      "options": {
+        "A": "Store one bit of data.",
+        "B": "Select one input from many inputs.",
+        "C": "Decode an address.",
+        "D": "Perform addition."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A MUX selects one of several input signals and forwards the selected input into a single line."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "Why is \"Locality of Reference\" critical for Cache performance?",
+      "options": {
+        "A": "It ensures the CPU always fetches new data.",
+        "B": "It predicts that programs access a relatively small portion of their address space at any instant.",
+        "C": "It allows random access to the hard drive.",
+        "D": "It increases the clock speed."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Without locality (programs accessing nearby data repeatedly), caches would have very low hit rates and provide no benefit."
+    }
+  ]
+}

@@ -1,0 +1,1207 @@
+{
+  "courseName": "Operating Systems & System Programming",
+  "theme": "Architecture & Operating Systems",
+  "totalQuestions": 100,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Which component of the computer system is responsible for loading the operating system into memory when the power is turned on?",
+      "options": {
+        "A": "The Kernel",
+        "B": "The Bootstrap Program",
+        "C": "The Command Interpreter",
+        "D": "The System Call"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The bootstrap program is stored in ROM/EEPROM and initializes all aspects of the system before loading the OS kernel into memory."
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "In a Dual-Mode operation system, what happens when a user application attempts to execute a privileged instruction?",
+      "options": {
+        "A": "The system switches to Kernel mode and executes it.",
+        "B": "The hardware traps to the OS and treats it as an illegal instruction.",
+        "C": "The instruction is ignored, and the process continues.",
+        "D": "The CPU automatically shuts down to protect hardware."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Privileged instructions can only be executed in Kernel mode. If attempted in User mode, the hardware generates a trap (exception) preventing the user from damaging the system."
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "A process is transitioning from the 'Running' state to the 'Ready' state. Which event most likely caused this?",
+      "options": {
+        "A": "The process finished execution.",
+        "B": "An I/O request was issued.",
+        "C": "An interrupt occurred (e.g., time quantum expired).",
+        "D": "The process is waiting for a child to terminate."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Running to Ready happens when the process is interrupted (preempted) by the scheduler, usually because its time slice expired. Running to Waiting happens on I/O requests."
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Consider the C++ memory layout. Where are local variables and function parameters stored during execution?",
+      "options": {
+        "A": "Heap",
+        "B": "Stack",
+        "C": "Data Section",
+        "D": "Text Section"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Stack is used for static memory allocation during function calls (local variables, return addresses). The Heap is for dynamic memory (`new`/`malloc`)."
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "What is the specific return value of `fork()` in the child process?",
+      "options": {
+        "A": "The Process ID of the parent.",
+        "B": "The Process ID of the child.",
+        "C": "Zero (0).",
+        "D": "A negative integer."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "`fork()` returns 0 to the newly created child process and returns the child's PID to the parent process. A negative value indicates failure."
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "A system is experiencing 'Thrashing.' What does this indicate about CPU utilization?",
+      "options": {
+        "A": "CPU utilization is at 100% doing useful work.",
+        "B": "CPU utilization is low because the system is busy swapping pages.",
+        "C": "CPU utilization is high due to Deadlock.",
+        "D": "The Long-Term Scheduler has admitted too few processes."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Thrashing occurs when memory is overcommitted, causing the OS to spend all its time paging (swapping) data in and out of disk rather than executing processes, leading to low CPU utilization."
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "In the context of Inter-Process Communication (IPC), which mechanism allows processes to communicate by reading and writing to a specified memory block?",
+      "options": {
+        "A": "Pipes",
+        "B": "Sockets",
+        "C": "Shared Memory",
+        "D": "Signals"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Shared Memory allows multiple processes to access the same portion of memory, making it the fastest IPC method but requiring synchronization."
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Which scheduling algorithm results in the minimum average waiting time for a given set of processes?",
+      "options": {
+        "A": "FCFS",
+        "B": "Priority Scheduling",
+        "C": "SJF (Shortest Job First)",
+        "D": "Round Robin"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "SJF is provably optimal for minimizing the average waiting time because it services short tasks first, reducing the queue for everyone else."
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "You execute the command `chmod 751 myfile.txt`. What permissions are assigned to the Group?",
+      "options": {
+        "A": "Read, Write, Execute",
+        "B": "Read and Execute",
+        "C": "Read and Write",
+        "D": "Execute only"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "751 breaks down to User: 7 (rwx), Group: 5 (r-x), Other: 1 (--x). 5 in octal is 101 binary (Read=4, Execute=1)."
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Internal Fragmentation is most commonly associated with which memory management technique?",
+      "options": {
+        "A": "Dynamic Partitioning",
+        "B": "Fixed Partitioning",
+        "C": "Segmentation",
+        "D": "Compaction"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In Fixed Partitioning, if a process is smaller than the fixed partition size, the remaining space inside that partition is wasted (Internal Fragmentation)."
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which hardware device is responsible for mapping Logical Addresses to Physical Addresses at runtime?",
+      "options": {
+        "A": "ALU",
+        "B": "MMU (Memory Management Unit)",
+        "C": "DMA Controller",
+        "D": "Cache Memory"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The MMU is the hardware component that adds the relocation register value to the logical address to generate the physical address."
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "In a Round Robin scheduler, what is the effect of making the Time Quantum extremely large (infinite)?",
+      "options": {
+        "A": "It behaves like SJF.",
+        "B": "It behaves like FCFS.",
+        "C": "Context switching overhead becomes maximum.",
+        "D": "Starvation occurs for short processes."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "If the time quantum is larger than the burst time of all processes, no preemption occurs, and processes execute in the order they arrived (FCFS)."
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "A process terminates, but its parent has not yet called `wait()`. The process entry remains in the process table. This process is known as a:",
+      "options": {
+        "A": "Orphan Process",
+        "B": "Zombie Process",
+        "C": "Daemon Process",
+        "D": "Thread"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Zombie process has completed execution via `exit()` but still has an entry in the process table because the parent hasn't read its exit status yet."
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Which condition must be met to solve the Critical Section Problem?",
+      "options": {
+        "A": "Mutual Exclusion",
+        "B": "CPU Utilization",
+        "C": "Throughput Maximization",
+        "D": "Non-preemption"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Mutual Exclusion is the primary requirement: if one process is executing in its critical section, no other process is allowed to execute in theirs."
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "What is the primary role of the Dispatcher?",
+      "options": {
+        "A": "Selecting which process to bring from disk to memory.",
+        "B": "Selecting which process runs next on the CPU.",
+        "C": "Giving control of the CPU to the process selected by the Short-Term Scheduler.",
+        "D": "Allocating memory for the process."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Scheduler *selects* the process; the Dispatcher *performs* the switch (loading registers, switching context) to give control to that process."
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Given the code snippet: `fork(); fork(); fork();` How many child processes are created total?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "7",
+        "D": "8"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The number of processes created is 2^n, where n is the number of forks. 2^3 = 8 total processes. Since the question asks for *child* processes (excluding the original parent), it is 8 - 1 = 7."
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Which Linux command provides a dynamic, real-time view of running processes?",
+      "options": {
+        "A": "ps",
+        "B": "top",
+        "C": "kill",
+        "D": "history"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`ps` provides a snapshot; `top` provides a dynamic, updating real-time view of system processes."
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "The 'Convoy Effect' is a major disadvantage of which scheduling algorithm?",
+      "options": {
+        "A": "Round Robin",
+        "B": "SJF",
+        "C": "FCFS",
+        "D": "Multilevel Queue"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Convoy Effect happens in FCFS when one long CPU-bound process holds the CPU, making many short I/O-bound processes wait, reducing utilization."
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "If a process tries to access a page that is not currently in main memory, what occurs?",
+      "options": {
+        "A": "Segmentation Fault",
+        "B": "Page Fault",
+        "C": "System Call",
+        "D": "Context Switch"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A Page Fault is an interrupt raised by the hardware when a running program accesses a memory page that is mapped in the virtual address space but not loaded in physical RAM."
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Which of the following is NOT contained in the Process Control Block (PCB)?",
+      "options": {
+        "A": "Program Counter",
+        "B": "CPU Registers",
+        "C": "List of Open Files",
+        "D": "The actual code of the program"
+      },
+      "correctAnswer": "D",
+      "answer_explanation": "The PCB stores metadata about the process (state, ID, registers). The actual code is stored in the Text Section of memory, not the PCB."
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "User-Level Threads (ULT) have which advantage over Kernel-Level Threads (KLT)?",
+      "options": {
+        "A": "They can take advantage of multiprocessors better.",
+        "B": "If one ULT blocks, the others continue running.",
+        "C": "Context switching between ULTs is faster (no kernel mode switch).",
+        "D": "The kernel is fully aware of them."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Switching ULTs does not require a system call or a switch to kernel mode, making it much faster than KLT switching."
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "The address generated by the CPU is referred to as the:",
+      "options": {
+        "A": "Physical Address",
+        "B": "Logical (Virtual) Address",
+        "C": "Relocatable Address",
+        "D": "Absolute Address"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The CPU generates logical addresses. The MMU converts these into physical addresses which correspond to actual locations in RAM."
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "Which memory allocation strategy picks the largest hole that is big enough for the process?",
+      "options": {
+        "A": "First-Fit",
+        "B": "Best-Fit",
+        "C": "Worst-Fit",
+        "D": "Next-Fit"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Worst-Fit allocates the largest available hole. Ideally, this leaves a leftover hole big enough to be useful, though it often leads to fragmentation."
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Starvation (Indefinite Blocking) is a common problem in Priority Scheduling. What is the standard solution?",
+      "options": {
+        "A": "Compaction",
+        "B": "Aging",
+        "C": "Swapping",
+        "D": "Paging"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Aging involves gradually increasing the priority of a process the longer it waits, ensuring it eventually becomes high enough priority to execute."
+    },
+    {
+      "questionNumber": 25,
+      "questionText": "Calculate Waiting Time for P2 using FCFS. Order: P1, P2, P3. Burst Times: P1=10, P2=5, P3=2. Arrival Time for all = 0.",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "10",
+        "D": "15"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "In FCFS, P2 waits for P1 to finish. P1 takes 10ms. Since Arrival Time is 0, P2 waits 10ms."
+    },
+    {
+      "questionNumber": 26,
+      "questionText": "Which system call is used to replace the process's memory space with a new program?",
+      "options": {
+        "A": "fork()",
+        "B": "exec()",
+        "C": "wait()",
+        "D": "exit()"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`fork()` duplicates the process; `exec()` (and its variants) replaces the current process image with a new program from disk."
+    },
+    {
+      "questionNumber": 27,
+      "questionText": "What is the main function of the Long-Term Scheduler?",
+      "options": {
+        "A": "Context switching the CPU.",
+        "B": "Controlling the Degree of Multiprogramming.",
+        "C": "Swapping processes in and out of memory.",
+        "D": "Handling interrupts."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Long-Term scheduler selects jobs from the job pool and loads them into memory, effectively deciding how many processes stay in the ready queue (degree of multiprogramming)."
+    },
+    {
+      "questionNumber": 28,
+      "questionText": "In Linux, what does the command `ls -l` display?",
+      "options": {
+        "A": "Hidden files only.",
+        "B": "Detailed list including permissions, owner, and size.",
+        "C": "A tree view of directories.",
+        "D": "The current working directory."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The `-l` flag stands for 'long format', which displays detailed information about files including permissions, ownership, size, and modification date."
+    },
+    {
+      "questionNumber": 29,
+      "questionText": "Which component stores dynamically allocated memory (e.g., using `new` or `malloc`)?",
+      "options": {
+        "A": "Stack",
+        "B": "Heap",
+        "C": "Text",
+        "D": "Registers"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Heap is the segment of memory used for dynamic memory allocation during runtime."
+    },
+    {
+      "questionNumber": 30,
+      "questionText": "What is a 'Race Condition'?",
+      "options": {
+        "A": "When two processes try to occupy the CPU simultaneously.",
+        "B": "When the outcome of execution depends on the order of access to shared data.",
+        "C": "When a process runs faster than the OS expects.",
+        "D": "When a parent process kills a child process."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A race condition occurs when multiple processes access shared data concurrently and the final result depends on the specific order of execution."
+    },
+    {
+      "questionNumber": 31,
+      "questionText": "In paging, where is the mapping between page number and frame number stored?",
+      "options": {
+        "A": "The Page Table",
+        "B": "The TLB only",
+        "C": "The Hard Disk",
+        "D": "The PCB"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "The Page Table contains the base address of each page in physical memory (the frame number). The TLB is a cache for this, but the mapping essentially lives in the Page Table."
+    },
+    {
+      "questionNumber": 32,
+      "questionText": "A parent process terminates without waiting for its child, leaving the child running. The child is now called:",
+      "options": {
+        "A": "A Zombie",
+        "B": "An Orphan",
+        "C": "A Daemon",
+        "D": "A Kernel Thread"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "An Orphan process is a running process whose parent has terminated. In UNIX, these are usually adopted by the `init` process."
+    },
+    {
+      "questionNumber": 33,
+      "questionText": "Which permission set is equivalent to the octal number 644?",
+      "options": {
+        "A": "rw-r--r--",
+        "B": "rwx-r-x-r-x",
+        "C": "rw-rw-rw-",
+        "D": "r-xr-xr-x"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "6 (User: rw-) = 4+2. 4 (Group: r--) = 4. 4 (Other: r--) = 4. Combined: rw-r--r--."
+    },
+    {
+      "questionNumber": 34,
+      "questionText": "Preemptive Scheduling is required for which type of system?",
+      "options": {
+        "A": "Batch Systems",
+        "B": "Real-Time Systems and Time-Sharing Systems",
+        "C": "Simple Sequential Systems",
+        "D": "BIOS"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Time-sharing requires rapid switching (preemption) to give users the illusion of simultaneity. Real-time requires preemption to meet strict deadlines."
+    },
+    {
+      "questionNumber": 35,
+      "questionText": "The time it takes for the dispatcher to stop one process and start another running is known as:",
+      "options": {
+        "A": "Dispatch Latency",
+        "B": "Turnaround Time",
+        "C": "Waiting Time",
+        "D": "Throughput"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Dispatch Latency is the overhead time required for the dispatcher to stop one process and start another."
+    },
+    {
+      "questionNumber": 36,
+      "questionText": "Which of the following is true about 'Best-Fit' memory allocation?",
+      "options": {
+        "A": "It allocates the first hole that is big enough.",
+        "B": "It allocates the smallest hole that is big enough.",
+        "C": "It produces the largest leftover hole.",
+        "D": "It requires no searching of the list."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Best-Fit searches the entire list to find the hole that is closest in size to the request, leaving the smallest leftover hole."
+    },
+    {
+      "questionNumber": 37,
+      "questionText": "What is the purpose of the `pwd` command in Linux?",
+      "options": {
+        "A": "Change password.",
+        "B": "Print Working Directory.",
+        "C": "Print Word Document.",
+        "D": "Previous Working Directory."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`pwd` stands for Print Working Directory, displaying the absolute path of the current location."
+    },
+    {
+      "questionNumber": 38,
+      "questionText": "A situation where process A waits for process B, and process B waits for process A, is called:",
+      "options": {
+        "A": "Starvation",
+        "B": "Deadlock",
+        "C": "Aging",
+        "D": "Race Condition"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Deadlock occurs when two or more processes are waiting for each other to release resources, resulting in none of them proceeding."
+    },
+    {
+      "questionNumber": 39,
+      "questionText": "In the Multilevel Feedback Queue algorithm, processes can:",
+      "options": {
+        "A": "Only stay in one queue.",
+        "B": "Move between queues based on CPU behavior (burst history).",
+        "C": "Only move to lower priority queues.",
+        "D": "Never be preempted."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The defining feature of Multilevel *Feedback* Queue is that processes can migrate between queues (e.g., moving to lower priority if they consume too much CPU, or higher if they wait too long)."
+    },
+    {
+      "questionNumber": 40,
+      "questionText": "External Fragmentation can be solved by:",
+      "options": {
+        "A": "Paging",
+        "B": "Using smaller fixed partitions.",
+        "C": "Increasing the time quantum.",
+        "D": "Using Worst-Fit allocation."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Paging solves external fragmentation by allowing a process's memory to be non-contiguous, so any available frame can be used."
+    },
+    {
+      "questionNumber": 41,
+      "questionText": "Which C++ header is commonly used for implementing vectors in the scheduling lab code?",
+      "options": {
+        "A": "<iostream>",
+        "B": "<vector>",
+        "C": "<conio.h>",
+        "D": "<stdio.h>"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The standard C++ library header `<vector>` is required to use the dynamic array class `std::vector`."
+    },
+    {
+      "questionNumber": 42,
+      "questionText": "The 'Medium-Term Scheduler' is primarily responsible for:",
+      "options": {
+        "A": "CPU scheduling.",
+        "B": "Job scheduling.",
+        "C": "Swapping (Moving processes between RAM and Disk).",
+        "D": "Interrupt handling."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Medium-Term scheduling handles swapping processes out to disk to free up memory (reducing degree of multiprogramming) and bringing them back later."
+    },
+    {
+      "questionNumber": 43,
+      "questionText": "If a process is 'I/O Bound', it means:",
+      "options": {
+        "A": "It spends more time doing computations than I/O.",
+        "B": "It spends more time doing I/O than computations.",
+        "C": "It never performs I/O.",
+        "D": "It causes a deadlock."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "I/O Bound processes have short CPU bursts and spend most of their time waiting for I/O operations."
+    },
+    {
+      "questionNumber": 44,
+      "questionText": "Which register holds the address of the next instruction to be executed?",
+      "options": {
+        "A": "Accumulator",
+        "B": "Instruction Register",
+        "C": "Program Counter (PC)",
+        "D": "Stack Pointer"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Program Counter (PC) is the specialized register that points to the next instruction to be fetched and executed."
+    },
+    {
+      "questionNumber": 45,
+      "questionText": "What is the main advantage of Threads over Processes?",
+      "options": {
+        "A": "Threads do not share memory.",
+        "B": "Threads are more secure.",
+        "C": "Threads are faster to create and switch between (lower overhead).",
+        "D": "Threads run in kernel mode only."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Threads share the same address space (code/data), so creating them and switching between them requires less overhead than full processes."
+    },
+    {
+      "questionNumber": 46,
+      "questionText": "In Linux, `grep` is used for:",
+      "options": {
+        "A": "Changing file permissions.",
+        "B": "Searching for a pattern in a file.",
+        "C": "Compressing files.",
+        "D": "Creating directories."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`grep` (Global Regular Expression Print) searches text using patterns."
+    },
+    {
+      "questionNumber": 47,
+      "questionText": "Calculating Turnaround Time (TAT) for a process:",
+      "options": {
+        "A": "TAT = Waiting Time + Burst Time",
+        "B": "TAT = Waiting Time - Burst Time",
+        "C": "TAT = Arrival Time + Burst Time",
+        "D": "TAT = Response Time + Burst Time"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Turnaround time is the total time from arrival to completion, which is the sum of time spent waiting and time spent executing (burst)."
+    },
+    {
+      "questionNumber": 48,
+      "questionText": "Which OS type is designed for rigid time constraints (e.g., air traffic control)?",
+      "options": {
+        "A": "Batch OS",
+        "B": "Time-Sharing OS",
+        "C": "Real-Time OS",
+        "D": "Distributed OS"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Real-Time Operating Systems (RTOS) are designed to process data within strict, fixed time constraints."
+    },
+    {
+      "questionNumber": 49,
+      "questionText": "In the lab manual code for FCFS, how are processes usually sorted before calculation?",
+      "options": {
+        "A": "By Burst Time.",
+        "B": "By Priority.",
+        "C": "By Arrival Time.",
+        "D": "Randomly."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "For First-Come First-Served, processes must be processed in the order they arrived, so sorting by Arrival Time is necessary."
+    },
+    {
+      "questionNumber": 50,
+      "questionText": "The `sudo` command stands for:",
+      "options": {
+        "A": "Super User Do",
+        "B": "Switch User Directory Only",
+        "C": "System User Do",
+        "D": "Standard User Do"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "`sudo` allows a permitted user to execute a command as the superuser (administrator) or another user."
+    },
+    {
+      "questionNumber": 51,
+      "questionText": "Logical address space is 2^m and page size is 2^n. The offset is:",
+      "options": {
+        "A": "m bits",
+        "B": "n bits",
+        "C": "m - n bits",
+        "D": "m + n bits"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The page offset is determined by the page size. If page size is 2^n, the lower n bits of the address are the offset."
+    },
+    {
+      "questionNumber": 52,
+      "questionText": "A 'Trap' is:",
+      "options": {
+        "A": "A hardware interrupt.",
+        "B": "A software-generated interrupt (exception).",
+        "C": "A virus.",
+        "D": "A mode switch error."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A trap is a synchronous interrupt caused by the software (e.g., division by zero, system call)."
+    },
+    {
+      "questionNumber": 53,
+      "questionText": "Using `cat > file.txt` does what?",
+      "options": {
+        "A": "Displays the file content.",
+        "B": "Appends to the file.",
+        "C": "Creates (or overwrites) a file and accepts user input.",
+        "D": "Deletes the file."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The `>` operator redirects output to overwrite the file. `cat` taking input from stdin allows the user to type content into the file."
+    },
+    {
+      "questionNumber": 54,
+      "questionText": "Which scheduler is invoked most frequently?",
+      "options": {
+        "A": "Long-Term Scheduler",
+        "B": "Medium-Term Scheduler",
+        "C": "Short-Term Scheduler",
+        "D": "Job Scheduler"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Short-Term scheduler (CPU scheduler) runs every few milliseconds to decide which process to run next."
+    },
+    {
+      "questionNumber": 55,
+      "questionText": "If the mode bit is 0, the system is in:",
+      "options": {
+        "A": "User Mode",
+        "B": "Kernel Mode",
+        "C": "Safe Mode",
+        "D": "Sleep Mode"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "By convention in most systems described in the texts, Mode Bit 0 = Kernel Mode and Mode Bit 1 = User Mode."
+    },
+    {
+      "questionNumber": 56,
+      "questionText": "Compaction is possible only if relocation is:",
+      "options": {
+        "A": "Static",
+        "B": "Dynamic (at execution time)",
+        "C": "Done at compile time",
+        "D": "Done at load time"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "To move programs around in memory (compact them), addresses must be resolved at execution time (dynamic relocation), not fixed at compile or load time."
+    },
+    {
+      "questionNumber": 57,
+      "questionText": "In a Multithreaded server, if one kernel-level thread blocks on I/O:",
+      "options": {
+        "A": "All threads in the process block.",
+        "B": "The OS can schedule another thread from the same process.",
+        "C": "The process terminates.",
+        "D": "The thread becomes a zombie."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "This is a key advantage of Kernel-Level Threads. Since the kernel manages them, if one blocks, the kernel can switch to another thread in the same process."
+    },
+    {
+      "questionNumber": 58,
+      "questionText": "The specific area of memory used to store global variables is:",
+      "options": {
+        "A": "Stack",
+        "B": "Heap",
+        "C": "Data Section",
+        "D": "Text Section"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Data section (specifically the Initialized and Uninitialized/BSS segments) holds global and static variables."
+    },
+    {
+      "questionNumber": 59,
+      "questionText": "Which command removes a directory in Linux?",
+      "options": {
+        "A": "rmdir",
+        "B": "del",
+        "C": "remove",
+        "D": "erase"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "`rmdir` is the specific command to remove empty directories. `rm -r` removes non-empty ones."
+    },
+    {
+      "questionNumber": 60,
+      "questionText": "SJF Scheduling is a special case of:",
+      "options": {
+        "A": "FIFO",
+        "B": "Priority Scheduling (where priority = burst time).",
+        "C": "Round Robin",
+        "D": "Multilevel Queue"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "SJF is effectively Priority Scheduling where the priority is inversely proportional to the burst time (shortest burst = highest priority)."
+    },
+    {
+      "questionNumber": 61,
+      "questionText": "Which symbol is used to redirect output to a file in Linux (e.g., `ls -l > out.txt`)?",
+      "options": {
+        "A": "|",
+        "B": ">",
+        "C": ">>",
+        "D": "<"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`>` redirects standard output to a file (overwriting). `>>` appends."
+    },
+    {
+      "questionNumber": 62,
+      "questionText": "If `fork()` returns a negative value, what happened?",
+      "options": {
+        "A": "The child process was created successfully.",
+        "B": "The process is a zombie.",
+        "C": "The creation of the child process failed.",
+        "D": "It is the parent process."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "A negative return value from `fork()` indicates an error occurred and the child process was not created."
+    },
+    {
+      "questionNumber": 63,
+      "questionText": "What is the formula for Throughput?",
+      "options": {
+        "A": "Total Time / Number of Processes",
+        "B": "Number of Processes Completed / Time Unit",
+        "C": "Waiting Time / Burst Time",
+        "D": "CPU Busy Time / Total Time"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Throughput is defined as the number of processes that complete execution per unit of time."
+    },
+    {
+      "questionNumber": 64,
+      "questionText": "Which allocation algorithm produces the most external fragmentation?",
+      "options": {
+        "A": "Best-Fit",
+        "B": "First-Fit",
+        "C": "Worst-Fit",
+        "D": "Compaction"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Counter-intuitively, while Best-Fit creates tiny unusable holes, Worst-Fit is often cited in texts (including this context) as creating fragmentation issues or simply not being as efficient as First-Fit/Best-Fit in simulation, but strictly speaking, all dynamic contiguous allocations suffer from it. However, in many contexts, Worst-Fit leaves large holes that might be broken up later, but statistical analysis often shows First/Best fit are better."
+    },
+    {
+      "questionNumber": 65,
+      "questionText": "A 'Context Switch' happens when:",
+      "options": {
+        "A": "A process creates a thread.",
+        "B": "A process calls a function.",
+        "C": "The CPU switches from one process to another.",
+        "D": "A variable is moved from Stack to Heap."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Context switching is the process of storing the state of the current process so that it can be resumed later and restoring the state of a different process."
+    },
+    {
+      "questionNumber": 66,
+      "questionText": "In the Lab Manual C++ code for Priority Scheduling, what data structure is often used to sort processes?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Array/Vector with a sorting algorithm (like Selection Sort).",
+        "D": "Tree"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The manual uses basic C++ arrays or vectors and manually sorts them (often using a nested loop/selection sort) based on priority before executing."
+    },
+    {
+      "questionNumber": 67,
+      "questionText": "Memory protection in paging is achieved by:",
+      "options": {
+        "A": "Protection bits (Valid-Invalid) associated with each frame.",
+        "B": "The Program Counter.",
+        "C": "The Mode Bit.",
+        "D": "The Base Register only."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Each entry in the page table has associated bits (like Valid/Invalid) that define if the page is in the process's logical address space."
+    },
+    {
+      "questionNumber": 68,
+      "questionText": "Which Linux command allows you to view the history of commands used?",
+      "options": {
+        "A": "mem",
+        "B": "past",
+        "C": "history",
+        "D": "log"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "`history` displays the list of previously executed commands."
+    },
+    {
+      "questionNumber": 69,
+      "questionText": "'Aging' increases the priority of a process based on:",
+      "options": {
+        "A": "Its burst time.",
+        "B": "How long it has been waiting in the queue.",
+        "C": "Its memory usage.",
+        "D": "The user who owns it."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Aging solves starvation by gradually increasing priority over time, ensuring even low-priority jobs eventually run."
+    },
+    {
+      "questionNumber": 70,
+      "questionText": "Which is a non-preemptive scheduling algorithm?",
+      "options": {
+        "A": "Round Robin",
+        "B": "Standard FCFS",
+        "C": "SRTF (Shortest Remaining Time First)",
+        "D": "Multilevel Feedback Queue"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "FCFS (First-Come First-Served) is inherently non-preemptive. Once a CPU is allocated, the process keeps it until it terminates or blocks."
+    },
+    {
+      "questionNumber": 71,
+      "questionText": "The command `rm -r` is used to:",
+      "options": {
+        "A": "Remove a file silently.",
+        "B": "Remove a directory and its contents recursively.",
+        "C": "Rename a file.",
+        "D": "Read a file."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The `-r` (recursive) flag allows `rm` to delete directories and the files inside them."
+    },
+    {
+      "questionNumber": 72,
+      "questionText": "What does the Base Register hold in contiguous memory allocation?",
+      "options": {
+        "A": "The size of the process.",
+        "B": "The starting physical address of the process.",
+        "C": "The logical address of the process.",
+        "D": "The number of pages."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Base Register holds the smallest physical address (start) of the process, which is added to logical addresses for relocation."
+    },
+    {
+      "questionNumber": 73,
+      "questionText": "When a process calls `exit()`, what happens to its resources?",
+      "options": {
+        "A": "They are kept for future use.",
+        "B": "They are de-allocated and reclaimed by the OS.",
+        "C": "They are transferred to the child process.",
+        "D": "They become zombies."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Upon termination via `exit()`, the OS reclaims memory, open files, and other resources held by the process."
+    },
+    {
+      "questionNumber": 74,
+      "questionText": "In Round Robin, if the time quantum is 10ms and a process takes 4ms to complete:",
+      "options": {
+        "A": "The process waits for 6ms.",
+        "B": "The process releases the CPU immediately after 4ms.",
+        "C": "The system crashes.",
+        "D": "The timer interrupt forces a switch at 10ms regardless."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "A process releases the CPU voluntarily if it finishes (or blocks) before the time quantum expires."
+    },
+    {
+      "questionNumber": 75,
+      "questionText": "Which command is used to create a new directory?",
+      "options": {
+        "A": "mkfile",
+        "B": "mkdir",
+        "C": "newdir",
+        "D": "creat"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`mkdir` (Make Directory) is the standard command."
+    },
+    {
+      "questionNumber": 76,
+      "questionText": "Which of the following is an example of a Client-Server IPC implementation?",
+      "options": {
+        "A": "Sockets",
+        "B": "Semaphores",
+        "C": "Critical Sections",
+        "D": "Registers"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Sockets are endpoints for communication and are the standard mechanism for Client-Server architectures (even on the same machine)."
+    },
+    {
+      "questionNumber": 77,
+      "questionText": "What is the 'Limit Register' used for?",
+      "options": {
+        "A": "To point to the beginning of memory.",
+        "B": "To define the size/range of the process to prevent illegal access.",
+        "C": "To count the number of processes.",
+        "D": "To limit the CPU speed."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Limit Register contains the range of logical addresses. If the logical address > Limit, the CPU traps to the OS (protection error)."
+    },
+    {
+      "questionNumber": 78,
+      "questionText": "In C++, `cin >> n` is used for:",
+      "options": {
+        "A": "Printing output.",
+        "B": "Taking input from the user.",
+        "C": "Declaring a variable.",
+        "D": "Ending the program."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`cin` is the standard input stream, and `>>` is the extraction operator."
+    },
+    {
+      "questionNumber": 79,
+      "questionText": "A 'System Call' is essentially:",
+      "options": {
+        "A": "A function call from a user program to the kernel.",
+        "B": "A call between two user programs.",
+        "C": "A hardware failure.",
+        "D": "A compiler directive."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "System calls provide the interface between a process and the operating system, allowing user-level processes to request kernel services."
+    },
+    {
+      "questionNumber": 80,
+      "questionText": "What is the primary benefit of Dynamic Loading?",
+      "options": {
+        "A": "Faster execution.",
+        "B": "Better memory-space utilization (unused routines are never loaded).",
+        "C": "Less CPU usage.",
+        "D": "No internal fragmentation."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "With dynamic loading, a routine is not loaded until it is called, saving memory for code that handles infrequent cases (like error handling)."
+    },
+    {
+      "questionNumber": 81,
+      "questionText": "Which command combines (concatenates) files and displays them?",
+      "options": {
+        "A": "paste",
+        "B": "cat",
+        "C": "comb",
+        "D": "join"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`cat` stands for concatenate. It reads files sequentially and writes them to standard output."
+    },
+    {
+      "questionNumber": 82,
+      "questionText": "If a process is in the 'Waiting' state, it is likely waiting for:",
+      "options": {
+        "A": "The CPU.",
+        "B": "Memory allocation.",
+        "C": "I/O completion or an event.",
+        "D": "Compilation."
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "The Waiting (or Blocked) state means the process cannot proceed until an external event (like I/O) occurs."
+    },
+    {
+      "questionNumber": 83,
+      "questionText": "In the PCB, 'Accounting Information' includes:",
+      "options": {
+        "A": "CPU time used and time limits.",
+        "B": "Register contents.",
+        "C": "Program Counter value.",
+        "D": "Page table pointer."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Accounting info tracks resource usage for billing or statistics (CPU usage, time limits, account numbers)."
+    },
+    {
+      "questionNumber": 84,
+      "questionText": "Which algorithm suffers from 'Belady's Anomaly'?",
+      "options": {
+        "A": "FIFO Page Replacement",
+        "B": "LRU",
+        "C": "Optimal",
+        "D": "Stack-based algorithms"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "Belady's Anomaly is the phenomenon where increasing the number of page frames results in *more* page faults. This is unique to FIFO."
+    },
+    {
+      "questionNumber": 85,
+      "questionText": "The command `mv file1 file2` does what?",
+      "options": {
+        "A": "Copies file1 to file2.",
+        "B": "Renames file1 to file2 (or moves it).",
+        "C": "Deletes file1.",
+        "D": "Merges file1 and file2."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`mv` is used for moving files, which also serves as the rename command in Linux."
+    },
+    {
+      "questionNumber": 86,
+      "questionText": "What is the definition of 'Response Time' in interactive systems?",
+      "options": {
+        "A": "Time from submission to completion.",
+        "B": "Time from submission until the first response is produced.",
+        "C": "Time spent in the ready queue.",
+        "D": "Time spent in the CPU."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Response time is the time from the submission of a request until the first output is produced (important for UI responsiveness)."
+    },
+    {
+      "questionNumber": 87,
+      "questionText": "Which memory management scheme supports the user view of memory (functions, objects, stack)?",
+      "options": {
+        "A": "Paging",
+        "B": "Segmentation",
+        "C": "Contiguous Allocation",
+        "D": "Hashing"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Segmentation divides memory into logical units (segments) that match the programmer's view (Main, Stack, Symbol Table, etc.)."
+    },
+    {
+      "questionNumber": 88,
+      "questionText": "The specific code that looks up the interrupt handler in memory is called:",
+      "options": {
+        "A": "The Dispatcher",
+        "B": "The Interrupt Vector",
+        "C": "The PCB",
+        "D": "The Stack"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Interrupt Vector is a table of pointers to interrupt service routines."
+    },
+    {
+      "questionNumber": 89,
+      "questionText": "When using `chmod`, what does the letter `u` stand for?",
+      "options": {
+        "A": "Unix",
+        "B": "User (Owner)",
+        "C": "Update",
+        "D": "Upload"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "In permission settings, u=User, g=Group, o=Other, a=All."
+    },
+    {
+      "questionNumber": 90,
+      "questionText": "A 'Stub' in dynamic linking is:",
+      "options": {
+        "A": "A small code piece that locates the memory-resident library routine.",
+        "B": "A virus.",
+        "C": "A compiler error.",
+        "D": "A part of the hard disk."
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "A stub is a small routine that replaces itself with the address of the dynamically linked routine when executed."
+    },
+    {
+      "questionNumber": 91,
+      "questionText": "What is the main purpose of the `df` command?",
+      "options": {
+        "A": "Delete File.",
+        "B": "Disk Free (show available disk space).",
+        "C": "Display File.",
+        "D": "Directory Find."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`df` reports file system disk space usage."
+    },
+    {
+      "questionNumber": 92,
+      "questionText": "In Process Creation, the parent and child execute:",
+      "options": {
+        "A": "Sequentially.",
+        "B": "Concurrently.",
+        "C": "In kernel mode only.",
+        "D": "In reverse order."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "Once `fork()` is called, the child is a separate process and the OS schedules both parent and child to run concurrently."
+    },
+    {
+      "questionNumber": 93,
+      "questionText": "Which process state transition is invalid?",
+      "options": {
+        "A": "Ready -> Running",
+        "B": "Running -> Ready",
+        "C": "Waiting -> Running",
+        "D": "Running -> Terminated"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "A process cannot go directly from Waiting to Running. It must go Waiting -> Ready -> Running."
+    },
+    {
+      "questionNumber": 94,
+      "questionText": "The 'Working Set' model is used to prevent:",
+      "options": {
+        "A": "Deadlock",
+        "B": "Thrashing",
+        "C": "Fragmentation",
+        "D": "Security breaches"
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The Working Set model tracks the set of pages a process is actively using to ensure they stay in memory, preventing Thrashing."
+    },
+    {
+      "questionNumber": 95,
+      "questionText": "Using `alias c='clear'` allows you to:",
+      "options": {
+        "A": "Clear the file c.",
+        "B": "Use the letter 'c' to run the clear command.",
+        "C": "Copy files to c.",
+        "D": "Change permissions."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "An alias creates a shortcut name for a command."
+    },
+    {
+      "questionNumber": 96,
+      "questionText": "Which header file is required for `getch()` or `clrscr()` in the lab examples (though outdated in modern C++)?",
+      "options": {
+        "A": "<conio.h>",
+        "B": "<math.h>",
+        "C": "<vector>",
+        "D": "<fstream>"
+      },
+      "correctAnswer": "A",
+      "answer_explanation": "`<conio.h>` is a non-standard header used in MS-DOS compilers (like Turbo C++) for console input/output, used in the provided lab manual."
+    },
+    {
+      "questionNumber": 97,
+      "questionText": "If the CPU receives an interrupt while executing a process, it must:",
+      "options": {
+        "A": "Ignore it.",
+        "B": "Save the current state of the process before handling the interrupt.",
+        "C": "Terminate the process immediately.",
+        "D": "Reboot."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "To resume the process later, the CPU must save the state (PC, registers) before loading the interrupt handler."
+    },
+    {
+      "questionNumber": 98,
+      "questionText": "Which of the following is a non-contiguous memory allocation method?",
+      "options": {
+        "A": "Single Partition",
+        "B": "Fixed Partition",
+        "C": "Paging",
+        "D": "Dynamic Partitioning"
+      },
+      "correctAnswer": "C",
+      "answer_explanation": "Paging (and Segmentation) allows a process to be scattered across different frames in memory, unlike contiguous partition methods."
+    },
+    {
+      "questionNumber": 99,
+      "questionText": "The `touch` command is used to:",
+      "options": {
+        "A": "Feel the screen.",
+        "B": "Create an empty file or update timestamps.",
+        "C": "Delete a file.",
+        "D": "Change ownership."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "`touch` updates access/modification times, but if the file doesn't exist, it creates an empty one."
+    },
+    {
+      "questionNumber": 100,
+      "questionText": "In the C++ Lab code for 'Round Robin', what logic handles the cyclic nature of the queue?",
+      "options": {
+        "A": "Recursion.",
+        "B": "A loop that checks if `remain != 0` and iterates through processes.",
+        "C": "A stack data structure.",
+        "D": "Sorting by arrival time only."
+      },
+      "correctAnswer": "B",
+      "answer_explanation": "The standard implementation uses a `while` loop that continues as long as remaining processes exist, iterating through the process array and decrementing burst times by the quantum."
+    }
+  ]
+}
